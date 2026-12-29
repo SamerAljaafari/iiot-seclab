@@ -30,10 +30,10 @@ Das Vagrantfile erzeugt alle VMs, installiert Mosquitto und den asyncua-OPC-UA-S
 
 ## Inhalt
 
-- `Vagrantfile` — vollständige Labordefinition inkl. Provisionierung (Baseline und Härtung).
-- `opcua-tests/` — Skripte für die OPC-UA-Testfälle: `tf09_replay.py` (Replay), `tf10_flood.py` / `tf10_probe.py` (Session-Flooding und Verfügbarkeitsmessung), `annotate.py` (Hilfsskript für Screenshots).
-- `mqtt-hardening/`, `opcua-hardening/` — öffentliche Zertifikate der gehärteten Konfiguration.
-- `sbom/` — Software Bill of Materials (CycloneDX) des Brokers sowie die Grype-Schwachstellenberichte.
+- `Vagrantfile`: vollständige Labordefinition inkl. Provisionierung (Baseline und Härtung).
+- `opcua-tests/`: Skripte für die OPC-UA-Testfälle: `tf09_replay.py` (Replay), `tf10_flood.py` / `tf10_probe.py` (Session-Flooding und Verfügbarkeitsmessung), `annotate.py` (Hilfsskript für Screenshots).
+- `mqtt-hardening/`, `opcua-hardening/`: öffentliche Zertifikate der gehärteten Konfiguration.
+- `sbom/`: Software Bill of Materials (CycloneDX) des Brokers sowie die Grype-Schwachstellenberichte.
 
 ## Hinweis
 
