@@ -1,0 +1,9 @@
+.vagrant/
+*.bak
+*.log
+*~
+.DS_Store
+# Private keys never belong in this repo (the Vagrantfile generates them at 'vagrant up')
+*.key
+*_key.pem
+id_rsa*

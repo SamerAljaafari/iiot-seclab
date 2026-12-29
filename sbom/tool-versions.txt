@@ -1,0 +1,36 @@
+Datum (UTC): 2026-12-25T03:30:25Z
+== syft version
+Application:   syft
+Version:       1.58.0
+BuildDate:     2026-12-16T19:32:41Z
+GitCommit:     0849d9ac0695f61ecbfa508ae7371db90d35ddea
+GitDescription: v1.58.0
+Platform:      linux/amd64
+GoVersion:     go1.27.5
+Compiler:      gc
+SchemaVersion: 16.1.13
+== grype version
+Application:         grype
+Version:             0.124.0
+BuildDate:           2026-12-17T13:49:00Z
+GitCommit:           f28c64817b91de352e6ecc6e90303b644c627b70
+GitDescription:      v0.124.0
+Platform:            linux/amd64
+GoVersion:           go1.27.5
+Compiler:            gc
+Syft Version:        v1.58.0
+Supported DB Schema: 6
+== grype db status
+Path:      /root/.cache/grype/db/6/vulnerability.db
+Schema:    v6.1.11
+Built:     2026-12-24T06:22:58Z
+From:      https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.11_2026-12-23T00:18:54Z_1798093378.tar.zst?checksum=sha256%3A201570a2b35b41bea692b4e9aa0a059a1c0dc154f2cc0e4448985db0d04fe11f
+Status:    valid
+== Kernkomponenten (dpkg)
+libssl3 3.0.2-0ubuntu1.30
+mosquitto 2.0.11-1ubuntu1.2
+openssl 3.0.2-0ubuntu1.30
+python3 3.10.6-1~22.04.1
+== asyncua (pip)
+Name: asyncua
+Version: 1.1.5
