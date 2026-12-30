@@ -1,0 +1,230 @@
+13:45:11 rc=0 ms=115
+13:45:12 rc=0 ms=98
+13:45:13 rc=0 ms=97
+13:45:14 rc=0 ms=124
+13:45:15 rc=0 ms=86
+13:45:17 rc=0 ms=282
+13:45:18 rc=0 ms=93
+13:45:19 rc=0 ms=91
+13:45:20 rc=0 ms=103
+13:45:21 rc=0 ms=88
+13:45:22 rc=0 ms=91
+13:45:23 rc=0 ms=101
+13:45:24 rc=0 ms=100
+13:45:26 rc=0 ms=100
+13:45:27 rc=0 ms=96
+13:45:28 rc=0 ms=98
+13:45:29 rc=0 ms=157
+13:45:30 rc=0 ms=89
+13:45:31 rc=0 ms=93
+13:45:32 rc=0 ms=98
+13:45:33 rc=0 ms=93
+13:45:34 rc=0 ms=100
+13:45:36 rc=0 ms=95
+13:45:37 rc=0 ms=88
+13:45:38 rc=0 ms=115
+13:45:39 rc=0 ms=97
+13:45:40 rc=0 ms=82
+13:45:41 rc=0 ms=105
+13:45:42 rc=0 ms=90
+13:45:43 rc=0 ms=102
+13:45:44 rc=0 ms=184
+13:45:46 rc=0 ms=130
+13:45:47 rc=0 ms=167
+13:45:48 rc=0 ms=94
+13:45:49 rc=0 ms=86
+13:45:50 rc=0 ms=103
+13:45:51 rc=0 ms=89
+13:45:52 rc=0 ms=99
+13:45:53 rc=0 ms=91
+13:45:54 rc=0 ms=82
+13:45:56 rc=0 ms=99
+13:45:57 rc=0 ms=85
+13:45:58 rc=0 ms=85
+13:45:59 rc=0 ms=113
+13:46:00 rc=0 ms=96
+13:46:01 rc=0 ms=99
+13:46:02 rc=0 ms=101
+13:46:03 rc=0 ms=90
+13:46:04 rc=0 ms=107
+13:46:06 rc=0 ms=82
+13:46:07 rc=0 ms=93
+13:46:08 rc=0 ms=117
+13:46:09 rc=0 ms=99
+13:46:10 rc=0 ms=112
+13:46:11 rc=0 ms=203
+13:46:12 rc=0 ms=163
+13:46:14 rc=0 ms=140
+13:46:15 rc=0 ms=122
+13:46:16 rc=0 ms=143
+13:46:17 rc=0 ms=192
+13:46:18 rc=0 ms=123
+13:46:19 rc=0 ms=125
+13:46:21 rc=0 ms=394
+13:46:22 rc=0 ms=126
+13:46:23 rc=0 ms=260
+13:46:24 rc=0 ms=160
+13:46:26 rc=0 ms=359
+13:46:27 rc=0 ms=119
+13:46:28 rc=0 ms=157
+13:46:29 rc=0 ms=228
+13:46:30 rc=0 ms=218
+13:46:32 rc=0 ms=280
+13:46:33 rc=0 ms=97
+13:46:34 rc=0 ms=174
+13:46:35 rc=0 ms=134
+13:46:36 rc=0 ms=111
+13:46:37 rc=0 ms=102
+13:46:39 rc=0 ms=336
+13:46:40 rc=0 ms=113
+13:46:41 rc=0 ms=173
+13:46:42 rc=0 ms=159
+13:46:43 rc=0 ms=96
+13:46:44 rc=0 ms=148
+13:46:46 rc=0 ms=115
+13:46:48 rc=0 ms=1070
+13:46:49 rc=0 ms=108
+13:46:50 rc=0 ms=329
+13:46:51 rc=0 ms=143
+13:46:52 rc=0 ms=114
+13:46:54 rc=0 ms=258
+13:46:55 rc=0 ms=107
+13:46:56 rc=0 ms=242
+13:46:57 rc=0 ms=101
+13:46:58 rc=0 ms=113
+13:46:59 rc=0 ms=203
+13:47:01 rc=0 ms=148
+13:47:02 rc=0 ms=234
+13:47:03 rc=0 ms=131
+13:47:04 rc=0 ms=381
+13:47:06 rc=0 ms=112
+13:47:07 rc=0 ms=110
+13:47:08 rc=0 ms=621
+13:47:09 rc=0 ms=117
+13:47:11 rc=0 ms=119
+13:47:12 rc=0 ms=278
+13:47:13 rc=0 ms=631
+13:47:15 rc=0 ms=343
+13:47:16 rc=0 ms=371
+13:47:17 rc=0 ms=182
+13:47:18 rc=0 ms=120
+13:47:20 rc=0 ms=626
+13:47:21 rc=0 ms=116
+13:47:23 rc=0 ms=643
+13:47:24 rc=0 ms=375
+13:47:26 rc=0 ms=258
+13:47:27 rc=0 ms=143
+13:47:28 rc=0 ms=143
+13:47:29 rc=0 ms=203
+13:47:30 rc=0 ms=105
+13:47:31 rc=0 ms=126
+13:47:33 rc=0 ms=724
+13:47:34 rc=0 ms=142
+13:47:35 rc=0 ms=168
+13:47:37 rc=0 ms=124
+13:47:39 rc=0 ms=1098
+13:47:41 rc=0 ms=1420
+13:47:42 rc=0 ms=123
+13:47:43 rc=0 ms=123
+13:47:45 rc=0 ms=441
+13:47:46 rc=0 ms=281
+13:47:48 rc=0 ms=1093
+13:47:49 rc=0 ms=224
+13:47:51 rc=0 ms=323
+13:47:52 rc=0 ms=115
+13:47:54 rc=0 ms=1175
+13:47:57 rc=0 ms=1920
+13:48:00 rc=0 ms=2407
+13:48:02 rc=0 ms=942
+13:48:04 rc=0 ms=529
+13:48:09 rc=0 ms=3960
+13:48:10 rc=0 ms=357
+13:48:12 rc=0 ms=443
+13:48:13 rc=0 ms=211
+13:48:16 rc=0 ms=2013
+13:48:19 rc=0 ms=1652
+13:48:21 rc=0 ms=1344
+13:48:22 rc=0 ms=146
+13:48:25 rc=0 ms=1611
+13:48:31 rc=1 ms=5181 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:48:32 rc=1 ms=231 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:48:38 rc=1 ms=5302 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:48:46 rc=1 ms=6292 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:48:52 rc=1 ms=5432 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:48:57 rc=1 ms=3818 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:49:03 rc=1 ms=5462 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:49:07 rc=1 ms=2700 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:49:12 rc=1 ms=3881 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:49:15 rc=1 ms=1571 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:49:16 rc=1 ms=142 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:49:17 rc=1 ms=535 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:49:21 rc=1 ms=3034 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:49:24 rc=1 ms=2024 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:49:28 rc=1 ms=2072 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:49:31 rc=1 ms=2456 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:49:34 rc=1 ms=1814 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:49:36 rc=1 ms=1547 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:49:40 rc=1 ms=2917 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:49:43 rc=1 ms=1253 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:49:45 rc=1 ms=1589 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:49:47 rc=1 ms=530 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:49:48 rc=1 ms=503 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:49:52 rc=1 ms=2607 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:49:57 rc=1 ms=4441 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:50:00 rc=1 ms=1895 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:50:03 rc=1 ms=1485 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:50:04 rc=1 ms=118 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:50:05 rc=1 ms=227 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:50:08 rc=1 ms=2152 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:50:15 rc=1 ms=5738 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:50:17 rc=0 ms=582
+13:50:18 rc=0 ms=103
+13:50:19 rc=0 ms=125
+13:50:20 rc=0 ms=86
+13:50:21 rc=0 ms=84
+13:50:22 rc=0 ms=84
+13:50:23 rc=0 ms=90
+13:50:24 rc=0 ms=106
+13:50:25 rc=0 ms=100
+13:50:26 rc=0 ms=87
+13:50:28 rc=0 ms=107
+13:50:29 rc=0 ms=89
+13:50:30 rc=0 ms=102
+13:50:31 rc=0 ms=104
+13:50:32 rc=0 ms=86
+13:50:33 rc=0 ms=108
+13:50:34 rc=0 ms=91
+13:50:36 rc=0 ms=333
+13:50:37 rc=0 ms=157
+13:50:38 rc=0 ms=266
+13:50:39 rc=0 ms=120
+13:50:40 rc=0 ms=129
+13:50:41 rc=0 ms=174
+13:50:43 rc=0 ms=161
+13:50:44 rc=0 ms=89
+13:50:45 rc=0 ms=90
+13:50:46 rc=0 ms=115
+13:50:47 rc=0 ms=91
+13:50:48 rc=0 ms=125
+13:50:49 rc=0 ms=98
+13:50:50 rc=0 ms=91
+13:50:52 rc=0 ms=114
+13:50:53 rc=0 ms=87
+13:50:54 rc=0 ms=94
+13:50:55 rc=0 ms=98
+13:50:56 rc=0 ms=89
+13:50:57 rc=0 ms=88
+13:50:58 rc=0 ms=86
+13:50:59 rc=0 ms=90
+13:51:00 rc=0 ms=101
+13:51:01 rc=0 ms=101
+13:51:03 rc=0 ms=90
+13:51:04 rc=0 ms=117
+13:51:05 rc=0 ms=95
+13:51:06 rc=0 ms=90
+13:51:07 rc=0 ms=96
+13:51:08 rc=0 ms=96
+13:51:09 rc=0 ms=92
+13:51:10 rc=0 ms=84
+13:51:11 rc=0 ms=98
+13:51:13 rc=0 ms=110

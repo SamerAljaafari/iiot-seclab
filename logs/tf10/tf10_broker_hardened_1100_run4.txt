@@ -1,0 +1,337 @@
+13:45:10 rss=115600 cpu=57.2 conns=0
+13:45:11 rss=116220 cpu=48.0 conns=0
+13:45:12 rss=116704 cpu=36.3 conns=0
+13:45:13 rss=116704 cpu=32.5 conns=0
+13:45:14 rss=116704 cpu=29.8 conns=1
+13:45:16 rss=116704 cpu=27.1 conns=1
+13:45:17 rss=116704 cpu=25.4 conns=1
+13:45:18 rss=116704 cpu=23.5 conns=2
+13:45:19 rss=116704 cpu=22.0 conns=2
+13:45:20 rss=116704 cpu=20.7 conns=1
+13:45:21 rss=116704 cpu=19.6 conns=1
+13:45:22 rss=116704 cpu=18.5 conns=1
+13:45:23 rss=116704 cpu=17.6 conns=1
+13:45:24 rss=116704 cpu=16.8 conns=1
+13:45:25 rss=116704 cpu=16.2 conns=1
+13:45:26 rss=116704 cpu=15.5 conns=1
+13:45:27 rss=116704 cpu=14.9 conns=1
+13:45:29 rss=116704 cpu=13.7 conns=1
+13:45:30 rss=116968 cpu=13.4 conns=1
+13:45:31 rss=116968 cpu=13.0 conns=1
+13:45:32 rss=116968 cpu=12.6 conns=1
+13:45:33 rss=116968 cpu=12.2 conns=1
+13:45:34 rss=116968 cpu=11.9 conns=1
+13:45:35 rss=116968 cpu=11.6 conns=1
+13:45:36 rss=116968 cpu=11.3 conns=1
+13:45:37 rss=116968 cpu=11.0 conns=1
+13:45:38 rss=116968 cpu=10.8 conns=1
+13:45:39 rss=116968 cpu=10.5 conns=1
+13:45:40 rss=116968 cpu=10.3 conns=1
+13:45:41 rss=116968 cpu=10.1 conns=1
+13:45:42 rss=116968 cpu= 9.9 conns=1
+13:45:43 rss=116968 cpu= 9.7 conns=1
+13:45:44 rss=116968 cpu= 9.3 conns=1
+13:45:45 rss=116968 cpu= 9.1 conns=1
+13:45:47 rss=116968 cpu= 9.0 conns=1
+13:45:48 rss=116968 cpu= 8.8 conns=1
+13:45:49 rss=116968 cpu= 8.7 conns=1
+13:45:50 rss=116968 cpu= 8.5 conns=1
+13:45:51 rss=116968 cpu= 8.4 conns=1
+13:45:52 rss=116968 cpu= 8.2 conns=1
+13:45:53 rss=116968 cpu= 8.1 conns=1
+13:45:54 rss=116968 cpu= 8.0 conns=1
+13:45:55 rss=116968 cpu= 7.9 conns=1
+13:45:56 rss=117232 cpu= 7.8 conns=1
+13:45:57 rss=117232 cpu= 7.7 conns=1
+13:45:58 rss=117232 cpu= 7.5 conns=1
+13:46:00 rss=117232 cpu= 7.4 conns=1
+13:46:01 rss=117232 cpu= 7.3 conns=1
+13:46:02 rss=117232 cpu= 7.2 conns=1
+13:46:03 rss=117232 cpu= 7.1 conns=1
+13:46:04 rss=117232 cpu= 7.0 conns=1
+13:46:05 rss=117232 cpu= 7.0 conns=1
+13:46:06 rss=117232 cpu= 6.9 conns=1
+13:46:07 rss=117232 cpu= 6.8 conns=1
+13:46:08 rss=117232 cpu= 6.9 conns=5
+13:46:09 rss=117232 cpu= 6.8 conns=20
+13:46:10 rss=117496 cpu= 7.2 conns=33
+13:46:11 rss=117760 cpu= 7.8 conns=42
+13:46:12 rss=117760 cpu= 7.9 conns=57
+13:46:13 rss=118024 cpu= 8.4 conns=69
+13:46:14 rss=118024 cpu= 8.7 conns=87
+13:46:15 rss=118288 cpu= 9.0 conns=94
+13:46:16 rss=118816 cpu= 9.3 conns=106
+13:46:17 rss=118816 cpu= 9.6 conns=120
+13:46:18 rss=119080 cpu=10.1 conns=131
+13:46:19 rss=119344 cpu=10.5 conns=148
+13:46:21 rss=119344 cpu=10.8 conns=160
+13:46:22 rss=119608 cpu=11.2 conns=169
+13:46:23 rss=119608 cpu=11.8 conns=183
+13:46:24 rss=119872 cpu=12.4 conns=187
+13:46:25 rss=120136 cpu=12.8 conns=202
+13:46:26 rss=120136 cpu=13.7 conns=209
+13:46:27 rss=120400 cpu=14.0 conns=222
+13:46:28 rss=120664 cpu=14.3 conns=241
+13:46:29 rss=120928 cpu=15.1 conns=252
+13:46:30 rss=121192 cpu=15.4 conns=265
+13:46:31 rss=121456 cpu=16.1 conns=274
+13:46:32 rss=121720 cpu=16.5 conns=288
+13:46:33 rss=121984 cpu=16.9 conns=292
+13:46:34 rss=122248 cpu=17.3 conns=310
+13:46:35 rss=122248 cpu=17.8 conns=317
+13:46:36 rss=122512 cpu=18.2 conns=329
+13:46:37 rss=123040 cpu=18.2 conns=342
+13:46:38 rss=123040 cpu=18.7 conns=356
+13:46:39 rss=123304 cpu=19.4 conns=361
+13:46:41 rss=123568 cpu=19.7 conns=374
+13:46:42 rss=123832 cpu=20.0 conns=384
+13:46:43 rss=124096 cpu=20.4 conns=394
+13:46:44 rss=124360 cpu=20.7 conns=404
+13:46:45 rss=124624 cpu=21.2 conns=417
+13:46:46 rss=124888 cpu=21.6 conns=427
+13:46:47 rss=125152 cpu=22.2 conns=435
+13:46:48 rss=125416 cpu=22.7 conns=443
+13:46:49 rss=125944 cpu=23.2 conns=466
+13:46:50 rss=126208 cpu=23.4 conns=469
+13:46:51 rss=126208 cpu=23.9 conns=488
+13:46:52 rss=126472 cpu=24.4 conns=483
+13:46:53 rss=126472 cpu=24.6 conns=494
+13:46:54 rss=127000 cpu=24.9 conns=505
+13:46:56 rss=127264 cpu=25.2 conns=510
+13:46:57 rss=127528 cpu=25.5 conns=528
+13:46:58 rss=127528 cpu=25.8 conns=527
+13:46:59 rss=127792 cpu=26.2 conns=533
+13:47:00 rss=128056 cpu=26.5 conns=548
+13:47:01 rss=128056 cpu=26.7 conns=548
+13:47:02 rss=128584 cpu=27.2 conns=557
+13:47:03 rss=128584 cpu=27.7 conns=566
+13:47:04 rss=128848 cpu=28.0 conns=578
+13:47:05 rss=129376 cpu=28.7 conns=587
+13:47:06 rss=129640 cpu=28.9 conns=597
+13:47:07 rss=129904 cpu=29.1 conns=611
+13:47:08 rss=129904 cpu=29.4 conns=608
+13:47:09 rss=130168 cpu=29.6 conns=616
+13:47:10 rss=130432 cpu=30.0 conns=630
+13:47:12 rss=130696 cpu=30.4 conns=632
+13:47:13 rss=130960 cpu=30.8 conns=638
+13:47:14 rss=130960 cpu=31.2 conns=646
+13:47:15 rss=131224 cpu=31.6 conns=654
+13:47:16 rss=131488 cpu=31.9 conns=667
+13:47:17 rss=131752 cpu=32.2 conns=670
+13:47:18 rss=132016 cpu=32.7 conns=673
+13:47:19 rss=132016 cpu=33.0 conns=679
+13:47:20 rss=132280 cpu=33.5 conns=691
+13:47:21 rss=132544 cpu=33.8 conns=689
+13:47:22 rss=132808 cpu=33.9 conns=700
+13:47:23 rss=133072 cpu=34.4 conns=709
+13:47:25 rss=133336 cpu=34.7 conns=715
+13:47:26 rss=133600 cpu=35.0 conns=729
+13:47:27 rss=133864 cpu=35.2 conns=728
+13:47:28 rss=134128 cpu=35.5 conns=739
+13:47:29 rss=134392 cpu=35.9 conns=746
+13:47:30 rss=134656 cpu=36.3 conns=752
+13:47:31 rss=134920 cpu=36.5 conns=759
+13:47:32 rss=134920 cpu=36.7 conns=761
+13:47:33 rss=135184 cpu=37.0 conns=769
+13:47:34 rss=135448 cpu=37.2 conns=780
+13:47:35 rss=135712 cpu=37.2 conns=781
+13:47:36 rss=135712 cpu=37.6 conns=782
+13:47:37 rss=135976 cpu=37.9 conns=790
+13:47:39 rss=135976 cpu=38.3 conns=802
+13:47:40 rss=136240 cpu=38.6 conns=806
+13:47:41 rss=136240 cpu=39.0 conns=807
+13:47:42 rss=136504 cpu=39.3 conns=816
+13:47:43 rss=136504 cpu=39.6 conns=814
+13:47:44 rss=136768 cpu=39.7 conns=822
+13:47:45 rss=136768 cpu=40.1 conns=820
+13:47:46 rss=137032 cpu=40.2 conns=828
+13:47:47 rss=137032 cpu=40.6 conns=836
+13:47:48 rss=137296 cpu=40.7 conns=852
+13:47:49 rss=137824 cpu=41.0 conns=852
+13:47:50 rss=137824 cpu=41.2 conns=857
+13:47:52 rss=137824 cpu=41.4 conns=860
+13:47:53 rss=138088 cpu=41.6 conns=871
+13:47:54 rss=138352 cpu=42.0 conns=865
+13:47:55 rss=138352 cpu=42.1 conns=874
+13:47:56 rss=138616 cpu=42.4 conns=881
+13:47:57 rss=138880 cpu=42.8 conns=888
+13:47:58 rss=139144 cpu=43.1 conns=900
+13:47:59 rss=139408 cpu=43.5 conns=902
+13:48:00 rss=139672 cpu=43.6 conns=899
+13:48:01 rss=139936 cpu=43.9 conns=913
+13:48:03 rss=139936 cpu=44.3 conns=910
+13:48:04 rss=140200 cpu=44.6 conns=916
+13:48:05 rss=140200 cpu=44.8 conns=922
+13:48:06 rss=140464 cpu=45.1 conns=922
+13:48:07 rss=140728 cpu=45.4 conns=937
+13:48:08 rss=140728 cpu=45.8 conns=938
+13:48:09 rss=140992 cpu=46.1 conns=934
+13:48:10 rss=140992 cpu=46.3 conns=929
+13:48:11 rss=140992 cpu=46.4 conns=938
+13:48:12 rss=141256 cpu=46.6 conns=940
+13:48:13 rss=141520 cpu=46.8 conns=954
+13:48:14 rss=141784 cpu=47.1 conns=958
+13:48:15 rss=142048 cpu=47.4 conns=962
+13:48:16 rss=142048 cpu=47.4 conns=962
+13:48:17 rss=142312 cpu=47.7 conns=967
+13:48:19 rss=142840 cpu=48.0 conns=974
+13:48:20 rss=143104 cpu=48.3 conns=984
+13:48:21 rss=143368 cpu=48.6 conns=989
+13:48:22 rss=143632 cpu=48.8 conns=992
+13:48:23 rss=143632 cpu=49.0 conns=995
+13:48:24 rss=143896 cpu=49.3 conns=1000
+13:48:25 rss=144160 cpu=49.5 conns=1008
+13:48:26 rss=144424 cpu=49.7 conns=1020
+13:48:28 rss=144688 cpu=50.0 conns=1019
+13:48:29 rss=144688 cpu=50.3 conns=1019
+13:48:30 rss=144688 cpu=50.6 conns=1017
+13:48:31 rss=144952 cpu=50.7 conns=1013
+13:48:32 rss=144952 cpu=50.9 conns=1014
+13:48:33 rss=144952 cpu=51.0 conns=1013
+13:48:35 rss=144952 cpu=51.3 conns=1016
+13:48:36 rss=145216 cpu=51.6 conns=1021
+13:48:37 rss=145480 cpu=51.9 conns=1020
+13:48:38 rss=145480 cpu=52.1 conns=1021
+13:48:39 rss=145744 cpu=52.4 conns=1020
+13:48:40 rss=146008 cpu=52.6 conns=1014
+13:48:41 rss=146008 cpu=52.8 conns=1021
+13:48:42 rss=146272 cpu=52.9 conns=1021
+13:48:44 rss=146536 cpu=53.1 conns=1014
+13:48:45 rss=146536 cpu=53.3 conns=1018
+13:48:46 rss=146800 cpu=53.6 conns=1021
+13:48:47 rss=146800 cpu=53.7 conns=1021
+13:48:48 rss=147064 cpu=53.9 conns=1021
+13:48:49 rss=147328 cpu=53.9 conns=1021
+13:48:50 rss=147592 cpu=54.2 conns=1021
+13:48:51 rss=147592 cpu=54.4 conns=1020
+13:48:52 rss=147856 cpu=54.6 conns=1019
+13:48:53 rss=148120 cpu=54.8 conns=1018
+13:48:54 rss=148120 cpu=55.1 conns=1020
+13:48:55 rss=148120 cpu=55.0 conns=1021
+13:48:56 rss=148384 cpu=55.3 conns=1015
+13:48:58 rss=148384 cpu=55.5 conns=1020
+13:48:59 rss=148648 cpu=55.7 conns=1020
+13:49:00 rss=148648 cpu=55.9 conns=1019
+13:49:01 rss=148912 cpu=56.2 conns=1014
+13:49:02 rss=148912 cpu=56.4 conns=1020
+13:49:03 rss=149176 cpu=56.4 conns=1021
+13:49:04 rss=149176 cpu=56.6 conns=1021
+13:49:06 rss=149176 cpu=56.8 conns=1020
+13:49:07 rss=149440 cpu=56.9 conns=1021
+13:49:08 rss=149440 cpu=57.0 conns=1017
+13:49:09 rss=149704 cpu=57.2 conns=1006
+13:49:10 rss=149704 cpu=57.4 conns=1018
+13:49:11 rss=149704 cpu=57.6 conns=1017
+13:49:12 rss=149704 cpu=57.7 conns=1016
+13:49:13 rss=149704 cpu=57.7 conns=1002
+13:49:15 rss=149704 cpu=57.9 conns=1001
+13:49:16 rss=149704 cpu=58.0 conns=1000
+13:49:17 rss=149704 cpu=58.2 conns=1001
+13:49:18 rss=149704 cpu=58.3 conns=1000
+13:49:19 rss=149704 cpu=58.4 conns=1001
+13:49:20 rss=149704 cpu=58.6 conns=1001
+13:49:21 rss=149704 cpu=58.8 conns=1001
+13:49:22 rss=149704 cpu=59.0 conns=1000
+13:49:23 rss=149704 cpu=59.0 conns=1001
+13:49:25 rss=149704 cpu=59.2 conns=1000
+13:49:26 rss=149704 cpu=59.4 conns=1001
+13:49:27 rss=149704 cpu=59.6 conns=1001
+13:49:28 rss=149704 cpu=59.8 conns=1000
+13:49:29 rss=149704 cpu=60.0 conns=1001
+13:49:30 rss=149704 cpu=60.2 conns=1001
+13:49:31 rss=149704 cpu=60.1 conns=1000
+13:49:32 rss=149704 cpu=60.3 conns=1001
+13:49:34 rss=149704 cpu=60.5 conns=1001
+13:49:35 rss=149704 cpu=60.6 conns=1000
+13:49:36 rss=149704 cpu=60.8 conns=1001
+13:49:37 rss=149704 cpu=61.0 conns=1000
+13:49:38 rss=149704 cpu=61.2 conns=1001
+13:49:39 rss=149704 cpu=61.4 conns=1001
+13:49:40 rss=149704 cpu=61.4 conns=1000
+13:49:42 rss=149704 cpu=61.6 conns=1001
+13:49:43 rss=149704 cpu=61.8 conns=1000
+13:49:44 rss=149704 cpu=62.0 conns=1001
+13:49:45 rss=149704 cpu=62.2 conns=1001
+13:49:46 rss=149704 cpu=62.3 conns=1001
+13:49:47 rss=149704 cpu=62.3 conns=1000
+13:49:49 rss=149704 cpu=62.4 conns=1000
+13:49:50 rss=149704 cpu=62.7 conns=1001
+13:49:51 rss=149704 cpu=62.8 conns=1001
+13:49:52 rss=149704 cpu=63.0 conns=1000
+13:49:53 rss=149704 cpu=63.2 conns=1001
+13:49:54 rss=149704 cpu=63.1 conns=1001
+13:49:55 rss=149704 cpu=63.3 conns=1001
+13:49:57 rss=149704 cpu=63.4 conns=1001
+13:49:58 rss=149704 cpu=63.6 conns=1000
+13:49:59 rss=149704 cpu=63.8 conns=1001
+13:50:00 rss=149704 cpu=64.0 conns=1001
+13:50:01 rss=149704 cpu=64.0 conns=1001
+13:50:02 rss=149704 cpu=64.2 conns=1001
+13:50:03 rss=149704 cpu=64.0 conns=1000
+13:50:04 rss=149704 cpu=64.1 conns=1000
+13:50:05 rss=149704 cpu=64.2 conns=1000
+13:50:07 rss=149968 cpu=64.3 conns=1001
+13:50:08 rss=149968 cpu=64.4 conns=1000
+13:50:09 rss=149968 cpu=64.6 conns=1000
+13:50:10 rss=149968 cpu=64.7 conns=1001
+13:50:11 rss=149968 cpu=64.8 conns=1001
+13:50:12 rss=149968 cpu=65.0 conns=1001
+13:50:13 rss=149968 cpu=65.1 conns=1001
+13:50:14 rss=149968 cpu=65.3 conns=1001
+13:50:15 rss=149968 cpu=65.2 conns=1000
+13:50:16 rss=149968 cpu=65.3 conns=1001
+13:50:18 rss=149968 cpu=65.3 conns=569
+13:50:19 rss=149968 cpu=65.3 conns=1
+13:50:20 rss=149968 cpu=65.1 conns=1
+13:50:21 rss=149968 cpu=64.9 conns=1
+13:50:22 rss=149968 cpu=64.7 conns=1
+13:50:23 rss=149968 cpu=64.5 conns=1
+13:50:24 rss=149968 cpu=64.3 conns=1
+13:50:25 rss=149968 cpu=64.1 conns=1
+13:50:26 rss=149968 cpu=63.9 conns=1
+13:50:27 rss=149968 cpu=63.8 conns=1
+13:50:28 rss=149968 cpu=63.6 conns=1
+13:50:29 rss=149968 cpu=63.4 conns=1
+13:50:30 rss=149968 cpu=63.2 conns=1
+13:50:31 rss=149968 cpu=63.0 conns=1
+13:50:32 rss=149968 cpu=62.8 conns=1
+13:50:33 rss=149968 cpu=62.6 conns=1
+13:50:34 rss=149968 cpu=62.5 conns=1
+13:50:35 rss=149968 cpu=62.3 conns=1
+13:50:36 rss=149968 cpu=62.2 conns=1
+13:50:37 rss=149968 cpu=61.8 conns=1
+13:50:38 rss=149968 cpu=61.6 conns=1
+13:50:40 rss=149968 cpu=61.4 conns=1
+13:50:41 rss=149968 cpu=61.3 conns=1
+13:50:42 rss=149968 cpu=61.1 conns=1
+13:50:43 rss=149968 cpu=60.9 conns=1
+13:50:44 rss=149968 cpu=60.8 conns=1
+13:50:45 rss=149968 cpu=60.6 conns=2
+13:50:46 rss=149968 cpu=60.4 conns=1
+13:50:47 rss=149968 cpu=60.2 conns=1
+13:50:48 rss=149968 cpu=60.1 conns=1
+13:50:49 rss=149968 cpu=59.9 conns=1
+13:50:50 rss=149968 cpu=59.7 conns=1
+13:50:51 rss=149968 cpu=59.6 conns=1
+13:50:52 rss=149968 cpu=59.4 conns=1
+13:50:53 rss=149968 cpu=59.2 conns=1
+13:50:54 rss=149968 cpu=59.1 conns=1
+13:50:55 rss=149968 cpu=58.9 conns=1
+13:50:56 rss=149968 cpu=58.6 conns=1
+13:50:57 rss=149968 cpu=58.4 conns=1
+13:50:58 rss=149968 cpu=58.3 conns=1
+13:50:59 rss=149968 cpu=58.1 conns=1
+13:51:01 rss=149968 cpu=58.0 conns=1
+13:51:02 rss=149968 cpu=57.8 conns=1
+13:51:03 rss=149968 cpu=57.6 conns=1
+13:51:04 rss=149968 cpu=57.5 conns=2
+13:51:05 rss=149968 cpu=57.3 conns=1
+13:51:06 rss=149968 cpu=57.2 conns=1
+13:51:07 rss=149968 cpu=57.0 conns=1
+13:51:08 rss=149968 cpu=56.9 conns=1
+13:51:09 rss=149968 cpu=56.7 conns=1
+13:51:10 rss=149968 cpu=56.6 conns=1
+13:51:11 rss=149968 cpu=56.4 conns=1
+13:51:12 rss=149968 cpu=56.3 conns=1
+13:51:13 rss=149968 cpu=56.1 conns=1
+13:51:14 rss=149968 cpu=56.0 conns=1

@@ -1,0 +1,164 @@
+13:20:53 rc=0 ms=26
+13:20:54 rc=0 ms=23
+13:20:55 rc=0 ms=22
+13:20:56 rc=0 ms=21
+13:20:57 rc=0 ms=20
+13:20:58 rc=0 ms=20
+13:20:59 rc=0 ms=22
+13:21:01 rc=0 ms=20
+13:21:02 rc=0 ms=20
+13:21:03 rc=0 ms=20
+13:21:04 rc=0 ms=19
+13:21:05 rc=0 ms=22
+13:21:06 rc=0 ms=21
+13:21:07 rc=0 ms=22
+13:21:08 rc=0 ms=19
+13:21:09 rc=0 ms=20
+13:21:10 rc=0 ms=20
+13:21:11 rc=0 ms=22
+13:21:12 rc=0 ms=22
+13:21:13 rc=0 ms=30
+13:21:14 rc=0 ms=18
+13:21:15 rc=0 ms=23
+13:21:16 rc=0 ms=19
+13:21:17 rc=0 ms=21
+13:21:18 rc=0 ms=22
+13:21:19 rc=0 ms=20
+13:21:20 rc=0 ms=21
+13:21:21 rc=0 ms=23
+13:21:22 rc=0 ms=20
+13:21:23 rc=0 ms=21
+13:21:24 rc=0 ms=18
+13:21:25 rc=0 ms=22
+13:21:26 rc=0 ms=20
+13:21:27 rc=0 ms=20
+13:21:28 rc=0 ms=25
+13:21:29 rc=0 ms=20
+13:21:30 rc=0 ms=21
+13:21:31 rc=0 ms=20
+13:21:32 rc=0 ms=21
+13:21:33 rc=0 ms=18
+13:21:36 rc=0 ms=22
+13:21:37 rc=0 ms=19
+13:21:38 rc=0 ms=22
+13:21:39 rc=0 ms=21
+13:21:40 rc=0 ms=18
+13:21:41 rc=0 ms=19
+13:21:42 rc=0 ms=22
+13:21:43 rc=0 ms=22
+13:21:44 rc=0 ms=21
+13:21:45 rc=0 ms=19
+13:21:46 rc=0 ms=17
+13:21:47 rc=0 ms=22
+13:21:48 rc=0 ms=42
+13:21:49 rc=0 ms=22
+13:21:50 rc=0 ms=21
+13:21:51 rc=0 ms=20
+13:21:52 rc=0 ms=21
+13:21:53 rc=0 ms=25
+13:21:54 rc=0 ms=18
+13:21:55 rc=0 ms=83
+13:21:56 rc=0 ms=100
+13:21:58 rc=0 ms=354
+13:21:59 rc=0 ms=272
+13:22:01 rc=0 ms=1181
+13:22:04 rc=1 ms=1466 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:07 rc=1 ms=2724 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:12 rc=1 ms=3572 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:13 rc=1 ms=492 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:15 rc=1 ms=826 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:16 rc=1 ms=168 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:18 rc=1 ms=170 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:19 rc=1 ms=57 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:20 rc=1 ms=158 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:21 rc=1 ms=76 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:22 rc=1 ms=238 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:23 rc=1 ms=32 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:25 rc=1 ms=596 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:26 rc=1 ms=20 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:27 rc=1 ms=38 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:28 rc=1 ms=409 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:29 rc=1 ms=26 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:30 rc=1 ms=21 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:31 rc=1 ms=22 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:32 rc=1 ms=22 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:34 rc=1 ms=345 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:35 rc=1 ms=25 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:36 rc=1 ms=26 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:37 rc=1 ms=22 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:38 rc=1 ms=26 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:39 rc=1 ms=518 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:43 rc=1 ms=2197 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:44 rc=1 ms=49 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:45 rc=1 ms=136 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:46 rc=1 ms=184 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:51 rc=1 ms=3491 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:53 rc=1 ms=1439 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:56 rc=1 ms=2127 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:22:58 rc=1 ms=976 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:23:00 rc=1 ms=517 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:23:03 rc=1 ms=2245 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:23:05 rc=1 ms=1439 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:23:06 rc=1 ms=27 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:23:07 rc=1 ms=20 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:23:12 rc=1 ms=3744 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:23:13 rc=1 ms=21 BadMaxConnectionsReached:The operation could not be finished because all available co
+13:23:14 rc=0 ms=20
+13:23:15 rc=0 ms=18
+13:23:16 rc=0 ms=22
+13:23:17 rc=0 ms=22
+13:23:18 rc=0 ms=18
+13:23:19 rc=0 ms=19
+13:23:20 rc=0 ms=20
+13:23:21 rc=0 ms=20
+13:23:22 rc=0 ms=20
+13:23:23 rc=0 ms=20
+13:23:25 rc=0 ms=22
+13:23:26 rc=0 ms=21
+13:23:27 rc=0 ms=21
+13:23:28 rc=0 ms=22
+13:23:29 rc=0 ms=21
+13:23:30 rc=0 ms=21
+13:23:31 rc=0 ms=23
+13:23:32 rc=0 ms=19
+13:23:33 rc=0 ms=22
+13:23:34 rc=0 ms=19
+13:23:35 rc=0 ms=18
+13:23:36 rc=0 ms=18
+13:23:37 rc=0 ms=23
+13:23:38 rc=0 ms=22
+13:23:39 rc=0 ms=20
+13:23:40 rc=0 ms=21
+13:23:41 rc=0 ms=21
+13:23:42 rc=0 ms=18
+13:23:43 rc=0 ms=23
+13:23:44 rc=0 ms=20
+13:23:45 rc=0 ms=31
+13:23:46 rc=0 ms=21
+13:23:47 rc=0 ms=24
+13:23:48 rc=0 ms=20
+13:23:49 rc=0 ms=20
+13:23:50 rc=0 ms=21
+13:23:51 rc=0 ms=19
+13:23:52 rc=0 ms=18
+13:23:53 rc=0 ms=19
+13:23:54 rc=0 ms=18
+13:23:55 rc=0 ms=19
+13:23:56 rc=0 ms=19
+13:23:57 rc=0 ms=21
+13:23:58 rc=0 ms=19
+13:24:00 rc=0 ms=24
+13:24:01 rc=0 ms=21
+13:24:02 rc=0 ms=20
+13:24:03 rc=0 ms=20
+13:24:04 rc=0 ms=18
+13:24:05 rc=0 ms=21
+13:24:06 rc=0 ms=20
+13:24:07 rc=0 ms=18
+13:24:08 rc=0 ms=19
+13:24:09 rc=0 ms=21
+13:24:10 rc=0 ms=21
+13:24:11 rc=0 ms=19
+13:24:12 rc=0 ms=21
+13:24:13 rc=0 ms=23
+13:24:14 rc=0 ms=21

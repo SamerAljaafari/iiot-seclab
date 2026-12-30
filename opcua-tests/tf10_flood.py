@@ -17,11 +17,11 @@ SEC  = "Basic256Sha256,SignAndEncrypt,/tmp/atk/client.der,/tmp/atk/client_key.pe
 async def open_one(sem, ok, errs):
     async with sem:
         c = Client(URL, timeout=10)
-        if HARD:
-            c.application_uri = "urn:lab:opcua:attacker"
-            await c.set_security_string(SEC)
-            c.set_user("leitstand"); c.set_password("Leit5tandPass")
         try:
+            if HARD:
+                c.application_uri = "urn:lab:opcua:attacker"
+                await c.set_security_string(SEC)
+                c.set_user("leitstand"); c.set_password("Leit5tandPass")
             await c.connect(); ok.append(c)
         except Exception as e:
             errs[type(e).__name__ + ":" + str(e)[:50]] += 1

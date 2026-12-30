@@ -1,0 +1,17 @@
+2026-12-26T02:33:30+0000 broker systemd[1]: systemd-timedated.service: Deactivated successfully.
+2026-12-26T02:34:24+0000 broker sshd[1102]: Accepted publickey for vagrant from 10.0.2.2 port 49798 ssh2: ED25519 SHA256:C5uICQNq1WJ8mpOMbX0CnPpAooZd0MFrk5JyCcAr3h8
+2026-12-26T02:34:24+0000 broker sshd[1102]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+2026-12-26T02:34:24+0000 broker systemd-logind[662]: New session 3 of user vagrant.
+2026-12-26T02:34:24+0000 broker systemd[1]: Started Session 3 of User vagrant.
+2026-12-26T02:37:59+0000 broker systemd[1]: Starting Download data for packages that failed at package install time...
+2026-12-26T02:37:59+0000 broker systemd[1]: update-notifier-download.service: Deactivated successfully.
+2026-12-26T02:37:59+0000 broker systemd[1]: Finished Download data for packages that failed at package install time.
+2026-12-26T02:38:04+0000 broker sudo[1178]:  vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/journalctl -f -o short-iso
+2026-12-26T02:38:04+0000 broker sudo[1178]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+2026-12-26T02:47:28+0000 broker sshd[1185]: Accepted publickey for vagrant from 10.0.2.2 port 58380 ssh2: ED25519 SHA256:C5uICQNq1WJ8mpOMbX0CnPpAooZd0MFrk5JyCcAr3h8
+2026-12-26T02:47:28+0000 broker sshd[1185]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+2026-12-26T02:47:28+0000 broker systemd-logind[662]: New session 4 of user vagrant.
+2026-12-26T02:47:28+0000 broker systemd[1]: Started Session 4 of User vagrant.
+2026-12-26T02:47:35+0000 broker sudo[1256]:  vagrant : TTY=pts/2 ; PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/awk -v t=1798252980 '$1+0>=t && /New client connected from 192.168.56.20/' /var/log/mosquitto/mosquitto.log
+2026-12-26T02:47:35+0000 broker sudo[1256]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+2026-12-26T02:47:35+0000 broker sudo[1256]: pam_unix(sudo:session): session closed for user root

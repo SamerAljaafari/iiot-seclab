@@ -1,0 +1,4 @@
+13:21:57 FLOOD-START: 1100 Sitzungen
+13:22:16 OFFEN: 999 von 1100, Fehler: 101
+    101 x BadMaxConnectionsReached:The operation could not be finished because all av
+13:23:16 FLOOD-ENDE

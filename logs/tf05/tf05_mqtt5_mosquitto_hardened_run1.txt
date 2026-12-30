@@ -1,0 +1,1027 @@
+1798635484: New connection from 192.168.56.30:53132 on port 8883.
+1798635484: New client connected from 192.168.56.30:53132 as auto-340D48D7-DF14-CC04-1C6E-A4BDC70165EC (p5, c1, k60, u'sensor01').
+1798635484: Client auto-340D48D7-DF14-CC04-1C6E-A4BDC70165EC disconnected.
+1798635485: New connection from 192.168.56.30:53142 on port 8883.
+1798635485: New client connected from 192.168.56.30:53142 as auto-14C288EC-16D5-1631-8C9B-F3E9533A1B13 (p5, c1, k60, u'sensor01').
+1798635485: Client auto-14C288EC-16D5-1631-8C9B-F3E9533A1B13 disconnected.
+1798635486: New connection from 192.168.56.30:41942 on port 8883.
+1798635486: New client connected from 192.168.56.30:41942 as auto-E7FACF27-BD2D-1172-9FBB-7B3D2F485A83 (p5, c1, k60, u'sensor01').
+1798635486: Client auto-E7FACF27-BD2D-1172-9FBB-7B3D2F485A83 disconnected.
+1798635487: New connection from 192.168.56.30:41944 on port 8883.
+1798635488: New client connected from 192.168.56.30:41944 as auto-7EA1434E-24CB-89B1-A43E-4741E9227BD1 (p5, c1, k60, u'sensor01').
+1798635488: Client auto-7EA1434E-24CB-89B1-A43E-4741E9227BD1 disconnected.
+1798635489: New connection from 192.168.56.30:41952 on port 8883.
+1798635489: New client connected from 192.168.56.30:41952 as auto-07BC1441-9D7D-3793-1F2C-CB76ECF2D118 (p5, c1, k60, u'sensor01').
+1798635489: Client auto-07BC1441-9D7D-3793-1F2C-CB76ECF2D118 disconnected.
+1798635490: New connection from 192.168.56.30:41958 on port 8883.
+1798635490: New client connected from 192.168.56.30:41958 as auto-130E60F3-9FBC-A7A2-719F-DFEBBDAC5A03 (p5, c1, k60, u'sensor01').
+1798635490: Client auto-130E60F3-9FBC-A7A2-719F-DFEBBDAC5A03 disconnected.
+1798635491: New connection from 192.168.56.30:41962 on port 8883.
+1798635491: New client connected from 192.168.56.30:41962 as auto-1C230054-E1EE-D988-25E4-67DF85C27B27 (p5, c1, k60, u'sensor01').
+1798635491: Client auto-1C230054-E1EE-D988-25E4-67DF85C27B27 disconnected.
+1798635492: New connection from 192.168.56.30:41970 on port 8883.
+1798635492: New client connected from 192.168.56.30:41970 as auto-0D27FC2B-CED2-F4F0-8C08-71440D575D8E (p5, c1, k60, u'sensor01').
+1798635492: Client auto-0D27FC2B-CED2-F4F0-8C08-71440D575D8E disconnected.
+1798635493: New connection from 192.168.56.30:41976 on port 8883.
+1798635493: New client connected from 192.168.56.30:41976 as auto-A70775B7-75AA-8359-D00C-89A39F8FB71D (p5, c1, k60, u'sensor01').
+1798635493: Client auto-A70775B7-75AA-8359-D00C-89A39F8FB71D disconnected.
+1798635494: New connection from 192.168.56.30:41986 on port 8883.
+1798635494: New client connected from 192.168.56.30:41986 as auto-B3B1A610-654E-2113-3F8A-BB764B8FDC2C (p5, c1, k60, u'sensor01').
+1798635494: Client auto-B3B1A610-654E-2113-3F8A-BB764B8FDC2C disconnected.
+1798635495: New connection from 192.168.56.30:41998 on port 8883.
+1798635495: New client connected from 192.168.56.30:41998 as auto-C5C6B376-F179-4C5F-4D13-6ACF2D129B5F (p5, c1, k60, u'sensor01').
+1798635495: Client auto-C5C6B376-F179-4C5F-4D13-6ACF2D129B5F disconnected.
+1798635496: New connection from 192.168.56.30:59602 on port 8883.
+1798635496: New client connected from 192.168.56.30:59602 as auto-79E12882-36FD-63C0-7593-13DB966056F9 (p5, c1, k60, u'sensor01').
+1798635496: Client auto-79E12882-36FD-63C0-7593-13DB966056F9 disconnected.
+1798635497: New connection from 192.168.56.30:59606 on port 8883.
+1798635497: New client connected from 192.168.56.30:59606 as auto-D9FC5A20-C9F9-77A2-5C3B-01545E822E8C (p5, c1, k60, u'sensor01').
+1798635497: Client auto-D9FC5A20-C9F9-77A2-5C3B-01545E822E8C disconnected.
+1798635499: New connection from 192.168.56.30:59620 on port 8883.
+1798635499: New client connected from 192.168.56.30:59620 as auto-68B20235-E338-D320-8DC8-30B877C8123B (p5, c1, k60, u'sensor01').
+1798635499: Client auto-68B20235-E338-D320-8DC8-30B877C8123B disconnected.
+1798635500: New connection from 192.168.56.30:59636 on port 8883.
+1798635500: New client connected from 192.168.56.30:59636 as auto-1F044652-FC27-65BA-8F69-F693649FEED8 (p5, c1, k60, u'sensor01').
+1798635500: Client auto-1F044652-FC27-65BA-8F69-F693649FEED8 disconnected.
+1798635501: New connection from 192.168.56.30:59638 on port 8883.
+1798635501: New client connected from 192.168.56.30:59638 as auto-2EBC0FF3-6E6D-2B68-855A-C2E4C56400F1 (p5, c1, k60, u'sensor01').
+1798635501: Client auto-2EBC0FF3-6E6D-2B68-855A-C2E4C56400F1 disconnected.
+1798635502: New connection from 192.168.56.30:59642 on port 8883.
+1798635502: New client connected from 192.168.56.30:59642 as auto-A7B7BB4D-4824-5985-4934-7F43476519FF (p5, c1, k60, u'sensor01').
+1798635502: Client auto-A7B7BB4D-4824-5985-4934-7F43476519FF disconnected.
+1798635503: New connection from 192.168.56.30:59656 on port 8883.
+1798635503: New client connected from 192.168.56.30:59656 as auto-EFBF9F25-349F-63E8-CA14-3CC241240459 (p5, c1, k60, u'sensor01').
+1798635503: Client auto-EFBF9F25-349F-63E8-CA14-3CC241240459 disconnected.
+1798635504: New connection from 192.168.56.30:59658 on port 8883.
+1798635504: New client connected from 192.168.56.30:59658 as auto-A134A655-22A5-4A01-6708-1180187E769A (p5, c1, k60, u'sensor01').
+1798635504: Client auto-A134A655-22A5-4A01-6708-1180187E769A disconnected.
+1798635505: New connection from 192.168.56.30:59666 on port 8883.
+1798635505: New client connected from 192.168.56.30:59666 as auto-C58B7D6A-229F-5202-7BDC-3ADF38DBB42B (p5, c1, k60, u'sensor01').
+1798635505: Client auto-C58B7D6A-229F-5202-7BDC-3ADF38DBB42B disconnected.
+1798635506: New connection from 192.168.56.30:59674 on port 8883.
+1798635506: New client connected from 192.168.56.30:59674 as auto-CF8BDB7E-14CF-9A2D-C8B8-AAD1E7040010 (p5, c1, k60, u'sensor01').
+1798635506: Client auto-CF8BDB7E-14CF-9A2D-C8B8-AAD1E7040010 disconnected.
+1798635507: New connection from 192.168.56.30:51812 on port 8883.
+1798635507: New client connected from 192.168.56.30:51812 as auto-425278A1-9885-1FBD-07E2-E07E06D85F45 (p5, c1, k60, u'sensor01').
+1798635507: Client auto-425278A1-9885-1FBD-07E2-E07E06D85F45 disconnected.
+1798635508: New connection from 192.168.56.30:51816 on port 8883.
+1798635508: New client connected from 192.168.56.30:51816 as auto-B0686CD2-0D62-8F28-A162-6129F5818593 (p5, c1, k60, u'sensor01').
+1798635508: Client auto-B0686CD2-0D62-8F28-A162-6129F5818593 disconnected.
+1798635509: New connection from 192.168.56.30:51830 on port 8883.
+1798635509: New client connected from 192.168.56.30:51830 as auto-F95D50A2-7D26-7CB9-15A6-09C3A8556008 (p5, c1, k60, u'sensor01').
+1798635509: Client auto-F95D50A2-7D26-7CB9-15A6-09C3A8556008 disconnected.
+1798635510: New connection from 192.168.56.30:51840 on port 8883.
+1798635510: New client connected from 192.168.56.30:51840 as auto-B47DBB58-F1A5-D6CE-2865-C60DBD94DCEF (p5, c1, k60, u'sensor01').
+1798635511: Client auto-B47DBB58-F1A5-D6CE-2865-C60DBD94DCEF disconnected.
+1798635512: New connection from 192.168.56.30:51856 on port 8883.
+1798635512: New client connected from 192.168.56.30:51856 as auto-76DB04C9-0A79-9259-B68B-3739CC2633E3 (p5, c1, k60, u'sensor01').
+1798635512: Client auto-76DB04C9-0A79-9259-B68B-3739CC2633E3 disconnected.
+1798635513: New connection from 192.168.56.30:51870 on port 8883.
+1798635513: New client connected from 192.168.56.30:51870 as auto-DA53C47B-0A23-F94E-726D-27A17B8E74A8 (p5, c1, k60, u'sensor01').
+1798635513: Client auto-DA53C47B-0A23-F94E-726D-27A17B8E74A8 disconnected.
+1798635514: New connection from 192.168.56.30:51886 on port 8883.
+1798635514: New client connected from 192.168.56.30:51886 as auto-7835E8AE-AF5B-F03A-FF0B-42711707FECD (p5, c1, k60, u'sensor01').
+1798635514: Client auto-7835E8AE-AF5B-F03A-FF0B-42711707FECD disconnected.
+1798635515: New connection from 192.168.56.30:51900 on port 8883.
+1798635515: New client connected from 192.168.56.30:51900 as auto-37F652FF-160A-1780-9BE8-C8F5A1FC7C6D (p5, c1, k60, u'sensor01').
+1798635515: Client auto-37F652FF-160A-1780-9BE8-C8F5A1FC7C6D disconnected.
+1798635516: New connection from 192.168.56.30:51908 on port 8883.
+1798635516: New client connected from 192.168.56.30:51908 as auto-2E7F3E02-C944-D7F3-D939-DCEC1A8AF2D8 (p5, c1, k60, u'sensor01').
+1798635516: Client auto-2E7F3E02-C944-D7F3-D939-DCEC1A8AF2D8 disconnected.
+1798635517: New connection from 192.168.56.30:48830 on port 8883.
+1798635517: New client connected from 192.168.56.30:48830 as auto-E082888E-268E-34FD-E241-85FBE265EC91 (p5, c1, k60, u'sensor01').
+1798635517: Client auto-E082888E-268E-34FD-E241-85FBE265EC91 disconnected.
+1798635518: New connection from 192.168.56.30:48834 on port 8883.
+1798635518: New client connected from 192.168.56.30:48834 as auto-8C25E117-FBDF-A086-8D8A-4F03DC550EEB (p5, c1, k60, u'sensor01').
+1798635518: Client auto-8C25E117-FBDF-A086-8D8A-4F03DC550EEB disconnected.
+1798635519: New connection from 192.168.56.30:48838 on port 8883.
+1798635519: New client connected from 192.168.56.30:48838 as auto-517EE9A5-58F0-1213-D10A-9AD776958A20 (p5, c1, k60, u'sensor01').
+1798635519: Client auto-517EE9A5-58F0-1213-D10A-9AD776958A20 disconnected.
+1798635520: New connection from 192.168.56.30:48854 on port 8883.
+1798635520: New client connected from 192.168.56.30:48854 as auto-6141A268-0664-F75B-94E9-1C60A87BE9A7 (p5, c1, k60, u'sensor01').
+1798635520: Client auto-6141A268-0664-F75B-94E9-1C60A87BE9A7 disconnected.
+1798635521: New connection from 192.168.56.30:48860 on port 8883.
+1798635521: New client connected from 192.168.56.30:48860 as auto-2B4A3434-C3E9-8043-2052-7812E698E1A1 (p5, c1, k60, u'sensor01').
+1798635521: Client auto-2B4A3434-C3E9-8043-2052-7812E698E1A1 disconnected.
+1798635522: New connection from 192.168.56.30:48872 on port 8883.
+1798635522: New client connected from 192.168.56.30:48872 as auto-AE24BBE2-FB19-2EF3-3D50-EB4B8CF27DC9 (p5, c1, k60, u'sensor01').
+1798635523: Client auto-AE24BBE2-FB19-2EF3-3D50-EB4B8CF27DC9 disconnected.
+1798635524: New connection from 192.168.56.30:48884 on port 8883.
+1798635524: New client connected from 192.168.56.30:48884 as auto-8A294617-0FE6-E441-DC71-AED01F501442 (p5, c1, k60, u'sensor01').
+1798635524: Client auto-8A294617-0FE6-E441-DC71-AED01F501442 disconnected.
+1798635525: New connection from 192.168.56.30:48900 on port 8883.
+1798635525: New client connected from 192.168.56.30:48900 as auto-F03B048F-3F64-633E-2082-A76C0FE25C92 (p5, c1, k60, u'sensor01').
+1798635525: Client auto-F03B048F-3F64-633E-2082-A76C0FE25C92 disconnected.
+1798635526: New connection from 192.168.56.30:48906 on port 8883.
+1798635526: New client connected from 192.168.56.30:48906 as auto-7652B4D5-D869-D503-07EA-562CE46AA443 (p5, c1, k60, u'sensor01').
+1798635526: Client auto-7652B4D5-D869-D503-07EA-562CE46AA443 disconnected.
+1798635527: New connection from 192.168.56.30:39000 on port 8883.
+1798635527: New client connected from 192.168.56.30:39000 as auto-7DE81155-2F01-D463-C561-594355567CD3 (p5, c1, k60, u'sensor01').
+1798635527: Client auto-7DE81155-2F01-D463-C561-594355567CD3 disconnected.
+1798635528: New connection from 192.168.56.30:39014 on port 8883.
+1798635528: New client connected from 192.168.56.30:39014 as auto-E6103A0A-449C-1562-96D9-C37A75F24DE8 (p5, c1, k60, u'sensor01').
+1798635528: Client auto-E6103A0A-449C-1562-96D9-C37A75F24DE8 disconnected.
+1798635529: New connection from 192.168.56.30:39026 on port 8883.
+1798635529: New client connected from 192.168.56.30:39026 as auto-886FC6FE-886B-D886-0419-05A5893615EA (p5, c1, k60, u'sensor01').
+1798635529: Client auto-886FC6FE-886B-D886-0419-05A5893615EA disconnected.
+1798635530: New connection from 192.168.56.30:39030 on port 8883.
+1798635530: New client connected from 192.168.56.30:39030 as auto-9258C568-EDBB-527A-D68F-BA0DA1F324D0 (p5, c1, k60, u'sensor01').
+1798635530: Client auto-9258C568-EDBB-527A-D68F-BA0DA1F324D0 disconnected.
+1798635531: New connection from 192.168.56.30:39042 on port 8883.
+1798635531: New client connected from 192.168.56.30:39042 as auto-C83FC428-76BE-C6C1-42B6-580F8E1E2422 (p5, c1, k60, u'sensor01').
+1798635531: Client auto-C83FC428-76BE-C6C1-42B6-580F8E1E2422 disconnected.
+1798635532: New connection from 192.168.56.30:39048 on port 8883.
+1798635532: New client connected from 192.168.56.30:39048 as auto-97BB5D6C-5167-D331-326B-D1FD29BEFD86 (p5, c1, k60, u'sensor01').
+1798635532: Client auto-97BB5D6C-5167-D331-326B-D1FD29BEFD86 disconnected.
+1798635533: New connection from 192.168.56.30:39058 on port 8883.
+1798635533: New client connected from 192.168.56.30:39058 as auto-9B9F9E99-6355-D46D-EFF4-690726FAB406 (p5, c1, k60, u'sensor01').
+1798635533: Client auto-9B9F9E99-6355-D46D-EFF4-690726FAB406 disconnected.
+1798635534: New connection from 192.168.56.30:39072 on port 8883.
+1798635534: New client connected from 192.168.56.30:39072 as auto-D9125450-26EF-57B1-3114-F1D2CCA396E7 (p5, c1, k60, u'sensor01').
+1798635534: Client auto-D9125450-26EF-57B1-3114-F1D2CCA396E7 disconnected.
+1798635535: New connection from 192.168.56.30:39084 on port 8883.
+1798635535: New client connected from 192.168.56.30:39084 as auto-332A6DF8-C124-8133-4A0C-C93E36D3CFC8 (p5, c1, k60, u'sensor01').
+1798635536: Client auto-332A6DF8-C124-8133-4A0C-C93E36D3CFC8 disconnected.
+1798635537: New connection from 192.168.56.30:60792 on port 8883.
+1798635537: New client connected from 192.168.56.30:60792 as auto-F3753D90-C5FF-EC98-16DC-137C5C67ED3A (p5, c1, k60, u'sensor01').
+1798635537: Client auto-F3753D90-C5FF-EC98-16DC-137C5C67ED3A disconnected.
+1798635538: New connection from 192.168.56.30:60804 on port 8883.
+1798635538: New client connected from 192.168.56.30:60804 as auto-10EB90E0-F9BA-CA8E-3A5F-14BCBC3593B0 (p5, c1, k60, u'sensor01').
+1798635538: Client auto-10EB90E0-F9BA-CA8E-3A5F-14BCBC3593B0 disconnected.
+1798635539: New connection from 192.168.56.30:60814 on port 8883.
+1798635539: New client connected from 192.168.56.30:60814 as auto-9B1A0345-0BEB-3B53-21C4-7685EC92E748 (p5, c1, k60, u'sensor01').
+1798635539: Client auto-9B1A0345-0BEB-3B53-21C4-7685EC92E748 disconnected.
+1798635540: New connection from 192.168.56.30:60828 on port 8883.
+1798635540: New client connected from 192.168.56.30:60828 as auto-2A74AD26-65F4-C75A-E5B2-11F6D739F2A3 (p5, c1, k60, u'sensor01').
+1798635540: Client auto-2A74AD26-65F4-C75A-E5B2-11F6D739F2A3 disconnected.
+1798635541: New connection from 192.168.56.30:60836 on port 8883.
+1798635541: New client connected from 192.168.56.30:60836 as auto-7757B032-E463-8E3D-D418-2D65912E0684 (p5, c1, k60, u'sensor01').
+1798635541: Client auto-7757B032-E463-8E3D-D418-2D65912E0684 disconnected.
+1798635542: New connection from 192.168.56.30:60850 on port 8883.
+1798635542: New client connected from 192.168.56.30:60850 as auto-A6FAE5BB-8536-5563-20A2-DFF2CAF80C7E (p5, c1, k60, u'sensor01').
+1798635542: Client auto-A6FAE5BB-8536-5563-20A2-DFF2CAF80C7E disconnected.
+1798635543: New connection from 192.168.56.30:60858 on port 8883.
+1798635543: New client connected from 192.168.56.30:60858 as auto-2FED01B1-28C2-73A5-7C82-AEE43833E5DC (p5, c1, k60, u'sensor01').
+1798635543: Client auto-2FED01B1-28C2-73A5-7C82-AEE43833E5DC disconnected.
+1798635544: New connection from 192.168.56.30:60872 on port 8883.
+1798635544: New client connected from 192.168.56.30:60872 as auto-50BB6C64-CD92-8C72-F68B-9B4AF82ED279 (p5, c1, k60, u'sensor01').
+1798635544: Client auto-50BB6C64-CD92-8C72-F68B-9B4AF82ED279 disconnected.
+1798635545: New connection from 192.168.56.30:60884 on port 8883.
+1798635545: New client connected from 192.168.56.30:60884 as auto-171B1E89-C689-56A4-A1C4-17D44D17956E (p5, c1, k60, u'sensor01').
+1798635545: Client auto-171B1E89-C689-56A4-A1C4-17D44D17956E disconnected.
+1798635546: New connection from 192.168.56.30:47164 on port 8883.
+1798635546: New client connected from 192.168.56.30:47164 as auto-D90DE132-136B-5DB4-49AA-6A6795FD8B99 (p5, c1, k60, u'sensor01').
+1798635546: Client auto-D90DE132-136B-5DB4-49AA-6A6795FD8B99 disconnected.
+1798635547: New connection from 192.168.56.30:47172 on port 8883.
+1798635547: New client connected from 192.168.56.30:47172 as auto-CCB3F24C-8625-8CBD-F33B-16F4C43172EE (p5, c1, k60, u'sensor01').
+1798635548: Client auto-CCB3F24C-8625-8CBD-F33B-16F4C43172EE disconnected.
+1798635549: New connection from 192.168.56.30:47180 on port 8883.
+1798635549: New client connected from 192.168.56.30:47180 as auto-87668BC5-C179-A719-0285-7E493506D5CF (p5, c1, k60, u'sensor01').
+1798635549: Client auto-87668BC5-C179-A719-0285-7E493506D5CF disconnected.
+1798635550: New connection from 192.168.56.30:47192 on port 8883.
+1798635550: New client connected from 192.168.56.30:47192 as auto-981448D8-20F7-BC11-054D-6D2F635CF75A (p5, c1, k60, u'sensor01').
+1798635550: Client auto-981448D8-20F7-BC11-054D-6D2F635CF75A disconnected.
+1798635551: New connection from 192.168.56.30:47202 on port 8883.
+1798635551: New client connected from 192.168.56.30:47202 as auto-B1FF6E6F-5E11-356E-0687-CD0B4CB5172F (p5, c1, k60, u'sensor01').
+1798635551: Client auto-B1FF6E6F-5E11-356E-0687-CD0B4CB5172F disconnected.
+1798635552: New connection from 192.168.56.30:47212 on port 8883.
+1798635552: New client connected from 192.168.56.30:47212 as auto-172DA490-C945-7257-E6F0-768474F42DD3 (p5, c1, k60, u'sensor01').
+1798635552: Client auto-172DA490-C945-7257-E6F0-768474F42DD3 disconnected.
+1798635553: New connection from 192.168.56.30:47220 on port 8883.
+1798635553: New client connected from 192.168.56.30:47220 as auto-3DDE09FA-921C-516B-B992-9471801AA37A (p5, c1, k60, u'sensor01').
+1798635553: Client auto-3DDE09FA-921C-516B-B992-9471801AA37A disconnected.
+1798635554: New connection from 192.168.56.30:47222 on port 8883.
+1798635554: New client connected from 192.168.56.30:47222 as auto-67E7D8C2-AEFC-B162-B2E6-EE4C1E835ED1 (p5, c1, k60, u'sensor01').
+1798635554: Client auto-67E7D8C2-AEFC-B162-B2E6-EE4C1E835ED1 disconnected.
+1798635555: New connection from 192.168.56.30:47234 on port 8883.
+1798635555: New client connected from 192.168.56.30:47234 as auto-44B5D8A9-45D4-83A2-F683-B6B61011F55E (p5, c1, k60, u'sensor01').
+1798635555: Client auto-44B5D8A9-45D4-83A2-F683-B6B61011F55E disconnected.
+1798635556: New connection from 192.168.56.30:59034 on port 8883.
+1798635556: New client connected from 192.168.56.30:59034 as auto-130C4330-B09F-8388-67D3-4E2A262B7FD0 (p5, c1, k60, u'sensor01').
+1798635556: Client auto-130C4330-B09F-8388-67D3-4E2A262B7FD0 disconnected.
+1798635557: New connection from 192.168.56.30:59040 on port 8883.
+1798635557: New client connected from 192.168.56.30:59040 as auto-F1AD4265-0156-D4F8-8B1E-7E22BFA1DBCD (p5, c1, k60, u'sensor01').
+1798635557: Client auto-F1AD4265-0156-D4F8-8B1E-7E22BFA1DBCD disconnected.
+1798635558: New connection from 192.168.56.30:59046 on port 8883.
+1798635558: New client connected from 192.168.56.30:59046 as auto-53B70B7D-5042-27E6-F020-80F44777DAE0 (p5, c1, k60, u'sensor01').
+1798635558: Client auto-53B70B7D-5042-27E6-F020-80F44777DAE0 disconnected.
+1798635559: New connection from 192.168.56.30:59052 on port 8883.
+1798635559: New client connected from 192.168.56.30:59052 as auto-C52FE2A4-7688-5511-B57D-2611D77E5A29 (p5, c1, k60, u'sensor01').
+1798635560: Client auto-C52FE2A4-7688-5511-B57D-2611D77E5A29 disconnected.
+1798635561: New connection from 192.168.56.30:59064 on port 8883.
+1798635561: New client connected from 192.168.56.30:59064 as auto-4D98A841-C9D7-A01B-264E-8AFB2E84969C (p5, c1, k60, u'sensor01').
+1798635561: Client auto-4D98A841-C9D7-A01B-264E-8AFB2E84969C disconnected.
+1798635562: New connection from 192.168.56.30:59074 on port 8883.
+1798635562: New client connected from 192.168.56.30:59074 as auto-DC15058A-8221-7741-FB96-174409E7AEED (p5, c1, k60, u'sensor01').
+1798635562: Client auto-DC15058A-8221-7741-FB96-174409E7AEED disconnected.
+1798635563: New connection from 192.168.56.30:59090 on port 8883.
+1798635563: New client connected from 192.168.56.30:59090 as auto-FD29C460-57E3-1420-36B1-FD57D0BDFCB2 (p5, c1, k60, u'sensor01').
+1798635563: Client auto-FD29C460-57E3-1420-36B1-FD57D0BDFCB2 disconnected.
+1798635564: New connection from 192.168.56.30:59102 on port 8883.
+1798635564: New client connected from 192.168.56.30:59102 as auto-B37DE216-BBF8-0BDE-7E45-D4C21E2DC49A (p5, c1, k60, u'sensor01').
+1798635564: Client auto-B37DE216-BBF8-0BDE-7E45-D4C21E2DC49A disconnected.
+1798635565: New connection from 192.168.56.30:59112 on port 8883.
+1798635565: New client connected from 192.168.56.30:59112 as auto-8884BF9E-319F-CCBE-AFF0-05E05C1E8BD8 (p5, c1, k60, u'sensor01').
+1798635565: Client auto-8884BF9E-319F-CCBE-AFF0-05E05C1E8BD8 disconnected.
+1798635565: New connection from 192.168.56.20:39630 on port 8883.
+1798635565: New connection from 192.168.56.20:39646 on port 8883.
+1798635565: New connection from 192.168.56.20:39660 on port 8883.
+1798635565: New connection from 192.168.56.20:39674 on port 8883.
+1798635565: New connection from 192.168.56.20:39684 on port 8883.
+1798635565: New connection from 192.168.56.20:39686 on port 8883.
+1798635565: New connection from 192.168.56.20:39700 on port 8883.
+1798635565: New connection from 192.168.56.20:39706 on port 8883.
+1798635565: New connection from 192.168.56.20:39708 on port 8883.
+1798635566: New connection from 192.168.56.20:39724 on port 8883.
+1798635566: New connection from 192.168.56.20:39736 on port 8883.
+1798635566: New connection from 192.168.56.20:39742 on port 8883.
+1798635566: New connection from 192.168.56.20:39756 on port 8883.
+1798635566: New connection from 192.168.56.20:39772 on port 8883.
+1798635566: New connection from 192.168.56.20:39784 on port 8883.
+1798635566: New connection from 192.168.56.20:39800 on port 8883.
+1798635566: New connection from 192.168.56.20:39812 on port 8883.
+1798635566: New connection from 192.168.56.20:39818 on port 8883.
+1798635566: New client connected from 192.168.56.20:39706 as auto-E8B99DB0-E377-D750-B8D1-F226B12EDDD3 (p5, c1, k60, u'sensor02').
+1798635566: New connection from 192.168.56.20:39832 on port 8883.
+1798635566: New connection from 192.168.56.20:39844 on port 8883.
+1798635566: New connection from 192.168.56.20:39860 on port 8883.
+1798635566: New connection from 192.168.56.20:39870 on port 8883.
+1798635566: New connection from 192.168.56.20:39886 on port 8883.
+1798635566: New connection from 192.168.56.20:39902 on port 8883.
+1798635566: New connection from 192.168.56.20:39912 on port 8883.
+1798635566: New connection from 192.168.56.20:39926 on port 8883.
+1798635566: New connection from 192.168.56.20:39938 on port 8883.
+1798635566: New connection from 192.168.56.20:39952 on port 8883.
+1798635566: New connection from 192.168.56.20:39966 on port 8883.
+1798635566: New connection from 192.168.56.20:39974 on port 8883.
+1798635566: New connection from 192.168.56.20:39976 on port 8883.
+1798635566: New connection from 192.168.56.20:39982 on port 8883.
+1798635566: New client connected from 192.168.56.20:39742 as auto-9CD1F665-8D5F-7E59-E235-BBAB0BC8967B (p5, c1, k60, u'sensor02').
+1798635566: New connection from 192.168.56.20:39996 on port 8883.
+1798635566: New connection from 192.168.56.30:59122 on port 8883.
+1798635566: New connection from 192.168.56.20:40012 on port 8883.
+1798635566: New connection from 192.168.56.20:40018 on port 8883.
+1798635566: New client connected from 192.168.56.30:59122 as auto-15FA0477-C10F-CEA3-2E47-E7DE2D835810 (p5, c1, k60, u'sensor01').
+1798635566: New connection from 192.168.56.20:40032 on port 8883.
+1798635566: New connection from 192.168.56.20:40042 on port 8883.
+1798635566: New connection from 192.168.56.20:40048 on port 8883.
+1798635566: Client auto-15FA0477-C10F-CEA3-2E47-E7DE2D835810 disconnected.
+1798635566: New connection from 192.168.56.20:40056 on port 8883.
+1798635566: New connection from 192.168.56.20:40068 on port 8883.
+1798635566: New connection from 192.168.56.20:40084 on port 8883.
+1798635566: New client connected from 192.168.56.20:39800 as auto-004FBCE7-FB04-F81A-891F-18E4CBCAFC04 (p5, c1, k60, u'sensor02').
+1798635566: New connection from 192.168.56.20:40086 on port 8883.
+1798635566: New connection from 192.168.56.20:40100 on port 8883.
+1798635566: New connection from 192.168.56.20:40112 on port 8883.
+1798635566: New connection from 192.168.56.20:40118 on port 8883.
+1798635566: New client connected from 192.168.56.20:39646 as auto-98526C96-2EB5-CBC5-DA53-66CFDEA3ACE0 (p5, c1, k60, u'sensor02').
+1798635566: New connection from 192.168.56.20:40120 on port 8883.
+1798635566: New client connected from 192.168.56.20:39630 as auto-A9B88F27-C041-C6D8-C5C5-E26D1C00D460 (p5, c1, k60, u'sensor02').
+1798635566: New client connected from 192.168.56.20:39700 as auto-9A8D26A0-E2C9-1E9C-77CF-14A7BE2F3E41 (p5, c1, k60, u'sensor02').
+1798635566: New client connected from 192.168.56.20:40120 as auto-D0290099-C8B7-6203-4E47-B831DD78EBF2 (p5, c1, k60, u'sensor02').
+1798635566: New connection from 192.168.56.20:40122 on port 8883.
+1798635566: New connection from 192.168.56.20:40134 on port 8883.
+1798635566: New client connected from 192.168.56.20:39686 as auto-2AD5B718-34D0-AC3F-5E4A-70679E665A82 (p5, c1, k60, u'sensor02').
+1798635566: New connection from 192.168.56.20:40138 on port 8883.
+1798635566: New connection from 192.168.56.20:40146 on port 8883.
+1798635566: New connection from 192.168.56.20:40150 on port 8883.
+1798635566: New connection from 192.168.56.20:40160 on port 8883.
+1798635566: New connection from 192.168.56.20:40162 on port 8883.
+1798635566: New connection from 192.168.56.20:40168 on port 8883.
+1798635566: New connection from 192.168.56.20:40184 on port 8883.
+1798635566: New client connected from 192.168.56.20:39660 as auto-7675E999-96A7-677D-7412-CE30CF469090 (p5, c1, k60, u'sensor02').
+1798635566: New connection from 192.168.56.20:40200 on port 8883.
+1798635566: New connection from 192.168.56.20:40204 on port 8883.
+1798635566: New client connected from 192.168.56.20:39674 as auto-486601A2-AC94-413A-8E2F-9D4953AA82A9 (p5, c1, k60, u'sensor02').
+1798635566: New client connected from 192.168.56.20:39684 as auto-CA694AF8-22A2-19E8-63D5-959EC22ED0D3 (p5, c1, k60, u'sensor02').
+1798635566: New connection from 192.168.56.20:40206 on port 8883.
+1798635566: New connection from 192.168.56.20:40216 on port 8883.
+1798635566: New connection from 192.168.56.20:40228 on port 8883.
+1798635567: New connection from 192.168.56.20:40234 on port 8883.
+1798635567: New connection from 192.168.56.20:40246 on port 8883.
+1798635567: New connection from 192.168.56.20:40256 on port 8883.
+1798635567: New connection from 192.168.56.20:40258 on port 8883.
+1798635567: New connection from 192.168.56.20:40262 on port 8883.
+1798635567: New connection from 192.168.56.20:40278 on port 8883.
+1798635567: New connection from 192.168.56.20:40284 on port 8883.
+1798635567: New connection from 192.168.56.20:40288 on port 8883.
+1798635567: New connection from 192.168.56.20:40302 on port 8883.
+1798635567: New connection from 192.168.56.20:40304 on port 8883.
+1798635567: New connection from 192.168.56.20:40314 on port 8883.
+1798635567: New connection from 192.168.56.20:40326 on port 8883.
+1798635567: New connection from 192.168.56.20:40338 on port 8883.
+1798635567: New connection from 192.168.56.20:40344 on port 8883.
+1798635567: New connection from 192.168.56.20:40356 on port 8883.
+1798635567: New connection from 192.168.56.20:40358 on port 8883.
+1798635567: New connection from 192.168.56.20:40372 on port 8883.
+1798635567: New connection from 192.168.56.20:40378 on port 8883.
+1798635567: New connection from 192.168.56.20:40390 on port 8883.
+1798635567: New client connected from 192.168.56.20:39708 as auto-1BC898CB-F15B-60D7-928D-4DFFA48F0ADD (p5, c1, k60, u'sensor02').
+1798635567: New connection from 192.168.56.20:40404 on port 8883.
+1798635567: New connection from 192.168.56.20:40418 on port 8883.
+1798635567: New connection from 192.168.56.20:40434 on port 8883.
+1798635567: New connection from 192.168.56.20:40438 on port 8883.
+1798635567: New connection from 192.168.56.20:40448 on port 8883.
+1798635567: New client connected from 192.168.56.20:39832 as auto-A4044A46-5465-9A7F-DA73-A2C131ED5472 (p5, c1, k60, u'sensor02').
+1798635567: New connection from 192.168.56.20:40450 on port 8883.
+1798635567: New connection from 192.168.56.20:40452 on port 8883.
+1798635567: New connection from 192.168.56.20:40464 on port 8883.
+1798635567: New connection from 192.168.56.20:40468 on port 8883.
+1798635567: New client connected from 192.168.56.20:39724 as auto-9CAD05B9-7D66-4E6B-8E23-C6614F42EB37 (p5, c1, k60, u'sensor02').
+1798635567: New connection from 192.168.56.20:40482 on port 8883.
+1798635567: New connection from 192.168.56.20:40484 on port 8883.
+1798635567: New client connected from 192.168.56.20:39938 as auto-88B86F9B-A0C7-1B88-2362-F1214A38F371 (p5, c1, k60, u'sensor02').
+1798635567: New connection from 192.168.56.20:40494 on port 8883.
+1798635567: New connection from 192.168.56.20:40498 on port 8883.
+1798635567: New connection from 192.168.56.20:40512 on port 8883.
+1798635567: New connection from 192.168.56.20:40516 on port 8883.
+1798635567: New connection from 192.168.56.20:40528 on port 8883.
+1798635567: New connection from 192.168.56.20:40532 on port 8883.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: New client connected from 192.168.56.20:39952 as auto-7F942E70-DE0D-734E-74E9-6E55FBD569D2 (p5, c1, k60, u'sensor02').
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: New client connected from 192.168.56.20:39756 as auto-AAE86BC6-AB56-C8F9-E1F6-CEE7DFEECA21 (p5, c1, k60, u'sensor02').
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: New client connected from 192.168.56.20:39784 as auto-21582228-858A-B19A-A52B-7AD2021B1D27 (p5, c1, k60, u'sensor02').
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: New client connected from 192.168.56.20:40288 as auto-490455C9-E5FC-F24A-3E62-E9B07B580B33 (p5, c1, k60, u'sensor02').
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: New client connected from 192.168.56.20:40084 as auto-E565ACB2-1FDB-B43B-9694-671963C25AA8 (p5, c1, k60, u'sensor02').
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: New client connected from 192.168.56.20:39812 as auto-92D4CCDA-3AAC-3712-2C17-B0C6D42046C4 (p5, c1, k60, u'sensor02').
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: New client connected from 192.168.56.20:40122 as auto-2E19735F-6E8D-D59C-AA39-24FDFEAF37A5 (p5, c1, k60, u'sensor02').
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635567: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:39818 as auto-95BE660B-A6E8-297E-11E8-EE843D5B0A3C (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:40434 as auto-A3634D8D-D698-E0E8-6AA2-2B79A7A799F1 (p5, c1, k60, u'sensor02').
+1798635568: New client connected from 192.168.56.20:40160 as auto-C03E3478-00AB-BD4A-17D1-F7B4489FE004 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:39860 as auto-1F2FB439-73CE-408C-F6BE-2E844313CAFD (p5, c1, k60, u'sensor02').
+1798635568: New client connected from 192.168.56.20:39844 as auto-05941B87-471E-78CE-F73D-62D3943C9E76 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:39886 as auto-7923EA7E-DD5D-13DE-E84D-F763D0CAA906 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:39902 as auto-D186ED2D-3C67-D5E0-1F6E-DC36DA3ED40E (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:39870 as auto-D50D8B7A-686B-6FFB-24C1-F9577B169C6A (p5, c1, k60, u'sensor02').
+1798635568: New client connected from 192.168.56.20:39912 as auto-A7C8A27E-0316-0E63-0F40-6A2F164C0BEF (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:39926 as auto-81499A63-666A-A295-C0E3-2250D8C657D3 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:40494 as auto-58092AA1-9371-7345-AFAE-3857C0D0D7EB (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:40200 as auto-53C7BA89-7C5D-CA5B-6832-C3D96DE9B15E (p5, c1, k60, u'sensor02').
+1798635568: New client connected from 192.168.56.20:39966 as auto-92BC0698-4D91-732A-39EB-88A9BD143149 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:39974 as auto-B5DDE4F4-286D-F907-7958-C87FED75FA4F (p5, c1, k60, u'sensor02').
+1798635568: New client connected from 192.168.56.20:39976 as auto-85AD9BA2-9915-3C85-B115-250722A91DFC (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:39982 as auto-D7AAC8C5-A66F-77F8-B3D1-B3539B6D43B3 (p5, c1, k60, u'sensor02').
+1798635568: New client connected from 192.168.56.20:39736 as auto-667785B2-6769-2066-3E8D-B4CB67BF5761 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:39772 as auto-2F6CB008-BE72-19A5-453D-52D8E0A67DD5 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:40206 as auto-4C11919A-5E33-54C0-1DEC-29ECCC1ADCE8 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:40234 as auto-ED467377-9DF4-56B1-13BC-738464B16FC5 (p5, c1, k60, u'sensor02').
+1798635568: New client connected from 192.168.56.20:39996 as auto-FEF19E2C-7F69-7E7C-8065-478067ADB0C4 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:40012 as auto-F6E42BE6-F00E-3B5F-1CEE-CBD5BDAB3C02 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:40246 as auto-DCA92A68-622D-8C03-FF19-D0ADC42D5732 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:40018 as auto-9A169095-C829-5F84-B708-A233597F78F3 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:40258 as auto-32242848-D6E6-1309-E7C4-285C897C8519 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:40056 as auto-E04D683B-D562-55C5-69B5-9F6F53A3A1F5 (p5, c1, k60, u'sensor02').
+1798635568: New client connected from 192.168.56.20:40048 as auto-BA8FFA59-7A1B-112B-F94D-31C7E3E916D9 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:40042 as auto-D39F80DF-0DCE-F9DD-C0E2-E6178398318E (p5, c1, k60, u'sensor02').
+1798635568: New client connected from 192.168.56.20:40262 as auto-1414EE03-EC12-C110-0EC4-53E45BAD4112 (p5, c1, k60, u'sensor02').
+1798635568: New client connected from 192.168.56.20:40068 as auto-EEE29F92-825E-DA38-D1D9-3C6C1B8DEE20 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:40344 as auto-20D713F4-BD68-05B8-4531-39E86D61F78F (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:40100 as auto-0B362796-1F10-B7ED-7C81-542F4F55BF58 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:40112 as auto-768A3663-B3E9-6BBB-BB6A-03B7F7DDF642 (p5, c1, k60, u'sensor02').
+1798635568: New client connected from 192.168.56.20:40086 as auto-87995543-C431-2226-044F-B5EBB0A8851B (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:40134 as auto-849CC0B3-66D0-1978-88D7-AE38F2C3F79A (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:40146 as auto-D5736A12-FAD1-7760-159E-D8924ACFC3B1 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:40150 as auto-73B39E9F-1F0A-0B5F-3493-8C82A379F6E7 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:40162 as auto-54FA02A6-D5E8-DCBC-6395-C40B918A55A6 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:40168 as auto-09733DE3-35F3-7B5D-30EB-4980EEBF1109 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:40452 as auto-6F14F92F-74EB-C848-8B99-211AF8CF8154 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635568: New client connected from 192.168.56.20:40464 as auto-3EDA16F0-8702-86A5-D8CD-113583E7BFB4 (p5, c1, k60, u'sensor02').
+1798635568: New client connected from 192.168.56.20:40184 as auto-7314F84A-237A-5BFA-250E-A06817D16BC3 (p5, c1, k60, u'sensor02').
+1798635568: New client connected from 192.168.56.20:40532 as auto-000B7D1A-B28B-E1A4-BDF1-17DF46F783A7 (p5, c1, k60, u'sensor02').
+1798635568: Client connection from 192.168.56.20 denied: max_connections exceeded.
+1798635569: New client connected from 192.168.56.20:40204 as auto-1AFB8469-4A85-06FA-450B-EA5BB069E2D2 (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40216 as auto-8D48A81E-31CB-9B6F-DCBC-25EFD5B3958E (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40228 as auto-A6B29836-B638-56CC-A5E6-D4F9B3940AE6 (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40256 as auto-59B5AA8C-9A53-65E0-10E7-FD710C16D740 (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40032 as auto-CEFCA007-7507-5C6E-B29A-B07924DEAB4C (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40278 as auto-1F2D2B41-0DBB-8611-697F-B596C6DE9CF9 (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40284 as auto-92C9E004-1ADA-68B4-4B68-4AF35567B3BB (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40304 as auto-72D7B7CD-6064-2C49-6F3B-ADE87B23B7F2 (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40326 as auto-CFE4AB20-144D-7F61-4B08-32334B760D2B (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40338 as auto-AC5F5B48-462D-CEC7-8B66-1A579FF3805E (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40356 as auto-5FC756BA-79D3-0E57-0EFA-CEBF9C41793B (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40372 as auto-248878F1-F0B8-C54D-DEF8-880AE780D0B8 (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40378 as auto-E948143A-6594-9E05-E52B-8FB35E8BD01C (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40358 as auto-A4EF8E6B-5299-34B1-1AAD-085CDD108DC4 (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40390 as auto-08B99842-EE53-77B7-1632-E4207FD22F50 (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40118 as auto-B6BC91A8-D060-A667-55B1-146EDAAB3ABC (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40404 as auto-434AE29A-F88B-88D5-45DB-05038D4A1FF7 (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40138 as auto-F669D0A4-0DD9-0042-A791-AC42FEE8272A (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40418 as auto-09961D3A-DE72-90CF-2701-DDBB0EBD46AD (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40438 as auto-C0FCF662-8F1E-D5BE-3228-FAD52148E486 (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40448 as auto-D3228AD0-0A64-C041-3BB7-7EACFEF52B86 (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40450 as auto-BE55D1BE-300D-3679-1DB5-2168A729BD78 (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40468 as auto-25CCE2FC-E310-3C34-E1CF-912441E204C0 (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40498 as auto-ECC03539-673F-EC2A-F39E-165F99C791A7 (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40512 as auto-3A1B6A75-2D96-4EC3-92E0-F5CD19332122 (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40528 as auto-5098EF5D-C819-36F9-CDDF-43E6E46D1320 (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40516 as auto-F4F3D0F6-816E-5C22-4BA1-F455613571E4 (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40302 as auto-06393EC0-0082-4BC3-1235-645E6E1041DE (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40314 as auto-2F0A9EFC-7201-A21E-0224-2C00FBBFE5AF (p5, c1, k60, u'sensor02').
+1798635569: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635569: New client connected from 192.168.56.20:40482 as auto-6F6829C3-1A16-19E8-9C7C-92F33C10FD28 (p5, c1, k60, u'sensor02').
+1798635569: New client connected from 192.168.56.20:40484 as auto-DB5740AE-5F68-B34E-FD53-0A4FE49252EC (p5, c1, k60, u'sensor02').
+1798635570: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635571: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635572: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635573: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635574: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635575: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635576: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635577: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635579: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635580: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635581: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635582: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635583: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635584: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635585: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635586: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635587: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635588: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635589: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635590: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635591: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635592: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635593: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635594: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635595: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635596: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635597: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635598: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635599: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635600: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635601: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635602: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635603: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635604: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635605: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635606: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635607: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635609: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635610: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635611: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635612: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635613: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635614: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635615: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635616: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635617: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635618: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635619: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635620: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635621: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635622: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635623: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635624: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635625: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635626: Client connection from 192.168.56.30 denied: max_connections exceeded.
+1798635626: Client auto-A9B88F27-C041-C6D8-C5C5-E26D1C00D460 disconnected.
+1798635626: Client auto-7675E999-96A7-677D-7412-CE30CF469090 disconnected.
+1798635626: Client auto-486601A2-AC94-413A-8E2F-9D4953AA82A9 disconnected.
+1798635626: Client auto-9CAD05B9-7D66-4E6B-8E23-C6614F42EB37 disconnected.
+1798635626: Client auto-98526C96-2EB5-CBC5-DA53-66CFDEA3ACE0 disconnected.
+1798635626: Client auto-D50D8B7A-686B-6FFB-24C1-F9577B169C6A disconnected.
+1798635626: Client auto-A4044A46-5465-9A7F-DA73-A2C131ED5472 disconnected.
+1798635626: Client auto-004FBCE7-FB04-F81A-891F-18E4CBCAFC04 disconnected.
+1798635626: Client auto-1BC898CB-F15B-60D7-928D-4DFFA48F0ADD disconnected.
+1798635626: Client auto-95BE660B-A6E8-297E-11E8-EE843D5B0A3C disconnected.
+1798635626: Client auto-B5DDE4F4-286D-F907-7958-C87FED75FA4F disconnected.
+1798635626: Client auto-CA694AF8-22A2-19E8-63D5-959EC22ED0D3 disconnected.
+1798635626: Client auto-53C7BA89-7C5D-CA5B-6832-C3D96DE9B15E disconnected.
+1798635626: Client auto-21582228-858A-B19A-A52B-7AD2021B1D27 disconnected.
+1798635626: Client auto-87995543-C431-2226-044F-B5EBB0A8851B disconnected.
+1798635626: Client auto-2AD5B718-34D0-AC3F-5E4A-70679E665A82 disconnected.
+1798635626: Client auto-9CD1F665-8D5F-7E59-E235-BBAB0BC8967B disconnected.
+1798635626: Client auto-EEE29F92-825E-DA38-D1D9-3C6C1B8DEE20 disconnected.
+1798635626: Client auto-09961D3A-DE72-90CF-2701-DDBB0EBD46AD disconnected.
+1798635626: Client auto-A3634D8D-D698-E0E8-6AA2-2B79A7A799F1 disconnected.
+1798635626: Client auto-7F942E70-DE0D-734E-74E9-6E55FBD569D2 disconnected.
+1798635626: Client auto-09733DE3-35F3-7B5D-30EB-4980EEBF1109 disconnected.
+1798635626: Client auto-85AD9BA2-9915-3C85-B115-250722A91DFC disconnected.
+1798635626: Client auto-667785B2-6769-2066-3E8D-B4CB67BF5761 disconnected.
+1798635626: Client auto-1F2FB439-73CE-408C-F6BE-2E844313CAFD disconnected.
+1798635626: Client auto-D5736A12-FAD1-7760-159E-D8924ACFC3B1 disconnected.
+1798635626: Client auto-9A8D26A0-E2C9-1E9C-77CF-14A7BE2F3E41 disconnected.
+1798635626: Client auto-58092AA1-9371-7345-AFAE-3857C0D0D7EB disconnected.
+1798635626: Client auto-7923EA7E-DD5D-13DE-E84D-F763D0CAA906 disconnected.
+1798635626: Client auto-DCA92A68-622D-8C03-FF19-D0ADC42D5732 disconnected.
+1798635626: Client auto-000B7D1A-B28B-E1A4-BDF1-17DF46F783A7 disconnected.
+1798635626: Client auto-A4EF8E6B-5299-34B1-1AAD-085CDD108DC4 disconnected.
+1798635626: Client auto-32242848-D6E6-1309-E7C4-285C897C8519 disconnected.
+1798635626: Client auto-ED467377-9DF4-56B1-13BC-738464B16FC5 disconnected.
+1798635626: Client auto-D7AAC8C5-A66F-77F8-B3D1-B3539B6D43B3 disconnected.
+1798635626: Client auto-8D48A81E-31CB-9B6F-DCBC-25EFD5B3958E disconnected.
+1798635626: Client auto-AAE86BC6-AB56-C8F9-E1F6-CEE7DFEECA21 disconnected.
+1798635626: Client auto-ECC03539-673F-EC2A-F39E-165F99C791A7 disconnected.
+1798635626: Client auto-768A3663-B3E9-6BBB-BB6A-03B7F7DDF642 disconnected.
+1798635626: Client auto-25CCE2FC-E310-3C34-E1CF-912441E204C0 disconnected.
+1798635626: Client auto-C0FCF662-8F1E-D5BE-3228-FAD52148E486 disconnected.
+1798635626: Client auto-05941B87-471E-78CE-F73D-62D3943C9E76 disconnected.
+1798635626: Client auto-2E19735F-6E8D-D59C-AA39-24FDFEAF37A5 disconnected.
+1798635626: Client auto-F669D0A4-0DD9-0042-A791-AC42FEE8272A disconnected.
+1798635626: Client auto-6F6829C3-1A16-19E8-9C7C-92F33C10FD28 disconnected.
+1798635626: Client auto-5FC756BA-79D3-0E57-0EFA-CEBF9C41793B disconnected.
+1798635626: Client auto-D186ED2D-3C67-D5E0-1F6E-DC36DA3ED40E disconnected.
+1798635626: Client auto-81499A63-666A-A295-C0E3-2250D8C657D3 disconnected.
+1798635626: Client auto-E565ACB2-1FDB-B43B-9694-671963C25AA8 disconnected.
+1798635627: Client auto-7314F84A-237A-5BFA-250E-A06817D16BC3 disconnected.
+1798635627: Client auto-1F2D2B41-0DBB-8611-697F-B596C6DE9CF9 disconnected.
+1798635627: Client auto-1AFB8469-4A85-06FA-450B-EA5BB069E2D2 disconnected.
+1798635627: Client auto-2F6CB008-BE72-19A5-453D-52D8E0A67DD5 disconnected.
+1798635627: Client auto-CFE4AB20-144D-7F61-4B08-32334B760D2B disconnected.
+1798635627: Client auto-AC5F5B48-462D-CEC7-8B66-1A579FF3805E disconnected.
+1798635627: Client auto-A6B29836-B638-56CC-A5E6-D4F9B3940AE6 disconnected.
+1798635627: Client auto-D39F80DF-0DCE-F9DD-C0E2-E6178398318E disconnected.
+1798635627: Client auto-E04D683B-D562-55C5-69B5-9F6F53A3A1F5 disconnected.
+1798635627: Client auto-E948143A-6594-9E05-E52B-8FB35E8BD01C disconnected.
+1798635627: Client auto-9A169095-C829-5F84-B708-A233597F78F3 disconnected.
+1798635627: Client auto-1414EE03-EC12-C110-0EC4-53E45BAD4112 disconnected.
+1798635627: Client auto-B6BC91A8-D060-A667-55B1-146EDAAB3ABC disconnected.
+1798635627: Client auto-2F0A9EFC-7201-A21E-0224-2C00FBBFE5AF disconnected.
+1798635627: Client auto-06393EC0-0082-4BC3-1235-645E6E1041DE disconnected.
+1798635627: Client auto-F4F3D0F6-816E-5C22-4BA1-F455613571E4 disconnected.
+1798635627: Client auto-490455C9-E5FC-F24A-3E62-E9B07B580B33 disconnected.
+1798635627: Client auto-72D7B7CD-6064-2C49-6F3B-ADE87B23B7F2 disconnected.
+1798635627: Client auto-88B86F9B-A0C7-1B88-2362-F1214A38F371 disconnected.
+1798635627: Client auto-20D713F4-BD68-05B8-4531-39E86D61F78F disconnected.
+1798635627: Client auto-DB5740AE-5F68-B34E-FD53-0A4FE49252EC disconnected.
+1798635627: Client auto-08B99842-EE53-77B7-1632-E4207FD22F50 disconnected.
+1798635627: Client auto-54FA02A6-D5E8-DCBC-6395-C40B918A55A6 disconnected.
+1798635627: Client auto-0B362796-1F10-B7ED-7C81-542F4F55BF58 disconnected.
+1798635627: Client auto-73B39E9F-1F0A-0B5F-3493-8C82A379F6E7 disconnected.
+1798635627: Client auto-BE55D1BE-300D-3679-1DB5-2168A729BD78 disconnected.
+1798635627: Client auto-F6E42BE6-F00E-3B5F-1CEE-CBD5BDAB3C02 disconnected.
+1798635627: Client auto-BA8FFA59-7A1B-112B-F94D-31C7E3E916D9 disconnected.
+1798635627: Client auto-92BC0698-4D91-732A-39EB-88A9BD143149 disconnected.
+1798635627: Client auto-D0290099-C8B7-6203-4E47-B831DD78EBF2 disconnected.
+1798635627: Client auto-59B5AA8C-9A53-65E0-10E7-FD710C16D740 disconnected.
+1798635627: Client auto-FEF19E2C-7F69-7E7C-8065-478067ADB0C4 disconnected.
+1798635627: Client auto-4C11919A-5E33-54C0-1DEC-29ECCC1ADCE8 disconnected.
+1798635627: Client auto-6F14F92F-74EB-C848-8B99-211AF8CF8154 disconnected.
+1798635627: Client auto-5098EF5D-C819-36F9-CDDF-43E6E46D1320 disconnected.
+1798635627: Client auto-3EDA16F0-8702-86A5-D8CD-113583E7BFB4 disconnected.
+1798635627: Client auto-D3228AD0-0A64-C041-3BB7-7EACFEF52B86 disconnected.
+1798635627: Client auto-A7C8A27E-0316-0E63-0F40-6A2F164C0BEF disconnected.
+1798635627: Client auto-3A1B6A75-2D96-4EC3-92E0-F5CD19332122 disconnected.
+1798635627: Client auto-434AE29A-F88B-88D5-45DB-05038D4A1FF7 disconnected.
+1798635627: Client auto-C03E3478-00AB-BD4A-17D1-F7B4489FE004 disconnected.
+1798635627: Client auto-849CC0B3-66D0-1978-88D7-AE38F2C3F79A disconnected.
+1798635627: Client auto-E8B99DB0-E377-D750-B8D1-F226B12EDDD3 disconnected.
+1798635627: Client auto-248878F1-F0B8-C54D-DEF8-880AE780D0B8 disconnected.
+1798635627: Client auto-CEFCA007-7507-5C6E-B29A-B07924DEAB4C disconnected.
+1798635627: Client auto-92C9E004-1ADA-68B4-4B68-4AF35567B3BB disconnected.
+1798635627: Client auto-92D4CCDA-3AAC-3712-2C17-B0C6D42046C4 disconnected.
+1798635627: New connection from 192.168.56.30:57476 on port 8883.
+1798635627: New client connected from 192.168.56.30:57476 as auto-5F5DF9DA-520B-5FFF-CB17-4316D5F01337 (p5, c1, k60, u'sensor01').
+1798635627: Client auto-5F5DF9DA-520B-5FFF-CB17-4316D5F01337 disconnected.
+1798635628: New connection from 192.168.56.30:57488 on port 8883.
+1798635628: New client connected from 192.168.56.30:57488 as auto-01F8C76F-EB3F-69C1-2AF5-32C5D3311368 (p5, c1, k60, u'sensor01').
+1798635628: Client auto-01F8C76F-EB3F-69C1-2AF5-32C5D3311368 disconnected.
+1798635629: New connection from 192.168.56.30:57498 on port 8883.
+1798635629: New client connected from 192.168.56.30:57498 as auto-6521E2A2-F179-8232-24B6-D3E39370FDC1 (p5, c1, k60, u'sensor01').
+1798635629: Client auto-6521E2A2-F179-8232-24B6-D3E39370FDC1 disconnected.
+1798635631: New connection from 192.168.56.30:57500 on port 8883.
+1798635631: New client connected from 192.168.56.30:57500 as auto-DD107ED3-512D-9CC5-B132-D1C8A4EF2D71 (p5, c1, k60, u'sensor01').
+1798635631: Client auto-DD107ED3-512D-9CC5-B132-D1C8A4EF2D71 disconnected.
+1798635632: New connection from 192.168.56.30:57512 on port 8883.
+1798635632: New client connected from 192.168.56.30:57512 as auto-80523EA8-E94C-D872-EF54-C0F654658BBF (p5, c1, k60, u'sensor01').
+1798635632: Client auto-80523EA8-E94C-D872-EF54-C0F654658BBF disconnected.
+1798635633: New connection from 192.168.56.30:57524 on port 8883.
+1798635633: New client connected from 192.168.56.30:57524 as auto-969BE137-AB5C-2BA9-951B-5EA1ED1AC423 (p5, c1, k60, u'sensor01').
+1798635633: Client auto-969BE137-AB5C-2BA9-951B-5EA1ED1AC423 disconnected.
+1798635634: New connection from 192.168.56.30:57532 on port 8883.
+1798635634: New client connected from 192.168.56.30:57532 as auto-30785630-50A9-79E8-2674-0BB5A2BFD43B (p5, c1, k60, u'sensor01').
+1798635634: Client auto-30785630-50A9-79E8-2674-0BB5A2BFD43B disconnected.
+1798635635: New connection from 192.168.56.30:57534 on port 8883.
+1798635635: New client connected from 192.168.56.30:57534 as auto-C2AD6807-1BF2-7DBE-EFAD-280282CD68C0 (p5, c1, k60, u'sensor01').
+1798635635: Client auto-C2AD6807-1BF2-7DBE-EFAD-280282CD68C0 disconnected.
+1798635636: New connection from 192.168.56.30:57538 on port 8883.
+1798635636: New client connected from 192.168.56.30:57538 as auto-857A7A1C-AB78-CDE1-BD3F-5ADDC22BE236 (p5, c1, k60, u'sensor01').
+1798635636: Client auto-857A7A1C-AB78-CDE1-BD3F-5ADDC22BE236 disconnected.
+1798635637: New connection from 192.168.56.30:38144 on port 8883.
+1798635637: New client connected from 192.168.56.30:38144 as auto-6E3BFF22-2A89-408D-AA41-E3420CA8D882 (p5, c1, k60, u'sensor01').
+1798635637: Client auto-6E3BFF22-2A89-408D-AA41-E3420CA8D882 disconnected.
+1798635638: New connection from 192.168.56.30:38160 on port 8883.
+1798635638: New client connected from 192.168.56.30:38160 as auto-B447A9E8-4CF6-A45B-25B5-3DFBF1272720 (p5, c1, k60, u'sensor01').
+1798635638: Client auto-B447A9E8-4CF6-A45B-25B5-3DFBF1272720 disconnected.
+1798635639: New connection from 192.168.56.30:38174 on port 8883.
+1798635639: New client connected from 192.168.56.30:38174 as auto-F1A494E5-6509-51A7-DBE4-F27936067CCB (p5, c1, k60, u'sensor01').
+1798635639: Client auto-F1A494E5-6509-51A7-DBE4-F27936067CCB disconnected.
+1798635640: New connection from 192.168.56.30:38188 on port 8883.
+1798635640: New client connected from 192.168.56.30:38188 as auto-DEA73C2A-7E1D-6D94-871B-CFA94C20AF1C (p5, c1, k60, u'sensor01').
+1798635640: Client auto-DEA73C2A-7E1D-6D94-871B-CFA94C20AF1C disconnected.
+1798635641: New connection from 192.168.56.30:38192 on port 8883.
+1798635641: New client connected from 192.168.56.30:38192 as auto-3620B23B-A2AE-26DC-30CC-F86CA872F69D (p5, c1, k60, u'sensor01').
+1798635641: Client auto-3620B23B-A2AE-26DC-30CC-F86CA872F69D disconnected.
+1798635643: New connection from 192.168.56.30:38206 on port 8883.
+1798635643: New client connected from 192.168.56.30:38206 as auto-6D9B8F67-D8BC-B492-5826-8CF9807B2570 (p5, c1, k60, u'sensor01').
+1798635643: Client auto-6D9B8F67-D8BC-B492-5826-8CF9807B2570 disconnected.
+1798635644: New connection from 192.168.56.30:38216 on port 8883.
+1798635644: New client connected from 192.168.56.30:38216 as auto-8DE5E309-1A1F-AD74-4A27-08BD6937918E (p5, c1, k60, u'sensor01').
+1798635644: Client auto-8DE5E309-1A1F-AD74-4A27-08BD6937918E disconnected.
+1798635645: New connection from 192.168.56.30:38218 on port 8883.
+1798635645: New client connected from 192.168.56.30:38218 as auto-F3EA1BF9-7E63-766E-FE0D-EDA8A8A3522C (p5, c1, k60, u'sensor01').
+1798635645: Client auto-F3EA1BF9-7E63-766E-FE0D-EDA8A8A3522C disconnected.
+1798635646: New connection from 192.168.56.30:38230 on port 8883.
+1798635646: New client connected from 192.168.56.30:38230 as auto-FEDACC91-D925-8CB3-ECDF-D8C07DB1061C (p5, c1, k60, u'sensor01').
+1798635646: Client auto-FEDACC91-D925-8CB3-ECDF-D8C07DB1061C disconnected.
+1798635647: New connection from 192.168.56.30:35892 on port 8883.
+1798635647: New client connected from 192.168.56.30:35892 as auto-9B88B193-D081-B820-4D1F-EAD1D93A37B9 (p5, c1, k60, u'sensor01').
+1798635647: Client auto-9B88B193-D081-B820-4D1F-EAD1D93A37B9 disconnected.
+1798635648: New connection from 192.168.56.30:35904 on port 8883.
+1798635648: New client connected from 192.168.56.30:35904 as auto-94E3FF10-F9E9-CC8C-06FE-0C310441F198 (p5, c1, k60, u'sensor01').
+1798635648: Client auto-94E3FF10-F9E9-CC8C-06FE-0C310441F198 disconnected.
+1798635649: New connection from 192.168.56.30:35920 on port 8883.
+1798635649: New client connected from 192.168.56.30:35920 as auto-7E4344D5-46F7-FF03-1A48-C1E7FECA7ABF (p5, c1, k60, u'sensor01').
+1798635649: Client auto-7E4344D5-46F7-FF03-1A48-C1E7FECA7ABF disconnected.
+1798635650: New connection from 192.168.56.30:35930 on port 8883.
+1798635650: New client connected from 192.168.56.30:35930 as auto-FE52F735-0C2E-5684-1FA0-209B71D06190 (p5, c1, k60, u'sensor01').
+1798635650: Client auto-FE52F735-0C2E-5684-1FA0-209B71D06190 disconnected.
+1798635651: New connection from 192.168.56.30:35940 on port 8883.
+1798635651: New client connected from 192.168.56.30:35940 as auto-BD4B65E3-50BB-CC3C-8B94-B6A2EBE83CC8 (p5, c1, k60, u'sensor01').
+1798635651: Client auto-BD4B65E3-50BB-CC3C-8B94-B6A2EBE83CC8 disconnected.
+1798635652: New connection from 192.168.56.30:35946 on port 8883.
+1798635652: New client connected from 192.168.56.30:35946 as auto-FFC4BC8D-2B55-99B9-67C4-9C74E3B8ED58 (p5, c1, k60, u'sensor01').
+1798635653: Client auto-FFC4BC8D-2B55-99B9-67C4-9C74E3B8ED58 disconnected.
+1798635654: New connection from 192.168.56.30:35950 on port 8883.
+1798635654: New client connected from 192.168.56.30:35950 as auto-BD5A6855-4A0B-0290-14EF-0543F44E2DA7 (p5, c1, k60, u'sensor01').
+1798635654: Client auto-BD5A6855-4A0B-0290-14EF-0543F44E2DA7 disconnected.
+1798635655: New connection from 192.168.56.30:35952 on port 8883.
+1798635655: New client connected from 192.168.56.30:35952 as auto-606B1730-6F48-C62C-B71D-525D7ADC2A58 (p5, c1, k60, u'sensor01').
+1798635655: Client auto-606B1730-6F48-C62C-B71D-525D7ADC2A58 disconnected.
+1798635656: New connection from 192.168.56.30:35954 on port 8883.
+1798635656: New client connected from 192.168.56.30:35954 as auto-486C1C0F-3F54-540B-147B-D8B19A997BE5 (p5, c1, k60, u'sensor01').
+1798635656: Client auto-486C1C0F-3F54-540B-147B-D8B19A997BE5 disconnected.
+1798635657: New connection from 192.168.56.30:36376 on port 8883.
+1798635657: New client connected from 192.168.56.30:36376 as auto-65E7724F-F783-F2A3-1830-13E67AC6D06F (p5, c1, k60, u'sensor01').
+1798635657: Client auto-65E7724F-F783-F2A3-1830-13E67AC6D06F disconnected.
+1798635658: New connection from 192.168.56.30:36386 on port 8883.
+1798635658: New client connected from 192.168.56.30:36386 as auto-3A2239ED-D5BA-F52B-2948-ABC3F3D0AE65 (p5, c1, k60, u'sensor01').
+1798635658: Client auto-3A2239ED-D5BA-F52B-2948-ABC3F3D0AE65 disconnected.
+1798635659: New connection from 192.168.56.30:36388 on port 8883.
+1798635659: New client connected from 192.168.56.30:36388 as auto-FE33A34D-A593-DE06-695E-DEB01188ABFE (p5, c1, k60, u'sensor01').
+1798635659: Client auto-FE33A34D-A593-DE06-695E-DEB01188ABFE disconnected.
+1798635660: New connection from 192.168.56.30:36392 on port 8883.
+1798635660: New client connected from 192.168.56.30:36392 as auto-08BE6DD8-C860-F3F5-328C-3E1F68CCB1B8 (p5, c1, k60, u'sensor01').
+1798635660: Client auto-08BE6DD8-C860-F3F5-328C-3E1F68CCB1B8 disconnected.
+1798635661: New connection from 192.168.56.30:36402 on port 8883.
+1798635661: New client connected from 192.168.56.30:36402 as auto-3E0DF889-09E1-680A-7BFF-8FBFD57AFC83 (p5, c1, k60, u'sensor01').
+1798635661: Client auto-3E0DF889-09E1-680A-7BFF-8FBFD57AFC83 disconnected.
+1798635662: New connection from 192.168.56.30:36404 on port 8883.
+1798635662: New client connected from 192.168.56.30:36404 as auto-9BC74B5D-7FBD-7733-9CA7-110205A22EF7 (p5, c1, k60, u'sensor01').
+1798635662: Client auto-9BC74B5D-7FBD-7733-9CA7-110205A22EF7 disconnected.
+1798635663: New connection from 192.168.56.30:36412 on port 8883.
+1798635663: New client connected from 192.168.56.30:36412 as auto-FE59F970-0F7E-D01B-63BE-038940EE1D3A (p5, c1, k60, u'sensor01').
+1798635663: Client auto-FE59F970-0F7E-D01B-63BE-038940EE1D3A disconnected.
+1798635665: New connection from 192.168.56.30:36414 on port 8883.
+1798635665: New client connected from 192.168.56.30:36414 as auto-1BBBABA2-CC9E-6C6F-5EC8-8C23C93522F4 (p5, c1, k60, u'sensor01').
+1798635665: Client auto-1BBBABA2-CC9E-6C6F-5EC8-8C23C93522F4 disconnected.
+1798635666: New connection from 192.168.56.30:36428 on port 8883.
+1798635666: New client connected from 192.168.56.30:36428 as auto-E8FD3409-EBBA-C8A0-C161-AF0F6619F761 (p5, c1, k60, u'sensor01').
+1798635666: Client auto-E8FD3409-EBBA-C8A0-C161-AF0F6619F761 disconnected.
+1798635667: New connection from 192.168.56.30:46226 on port 8883.
+1798635667: New client connected from 192.168.56.30:46226 as auto-5E5FB05F-145C-4A17-71F2-D1F48F469418 (p5, c1, k60, u'sensor01').
+1798635667: Client auto-5E5FB05F-145C-4A17-71F2-D1F48F469418 disconnected.
+1798635668: New connection from 192.168.56.30:46228 on port 8883.
+1798635668: New client connected from 192.168.56.30:46228 as auto-7D2C221F-0DE1-4CED-44D5-D5E2DA555333 (p5, c1, k60, u'sensor01').
+1798635668: Client auto-7D2C221F-0DE1-4CED-44D5-D5E2DA555333 disconnected.
+1798635669: New connection from 192.168.56.30:46230 on port 8883.
+1798635669: New client connected from 192.168.56.30:46230 as auto-23D55E25-B546-D898-AA4B-008D442CAD39 (p5, c1, k60, u'sensor01').
+1798635669: Client auto-23D55E25-B546-D898-AA4B-008D442CAD39 disconnected.
+1798635670: New connection from 192.168.56.30:46244 on port 8883.
+1798635670: New client connected from 192.168.56.30:46244 as auto-281836C0-7B0A-B979-7072-161509F52E5B (p5, c1, k60, u'sensor01').
+1798635670: Client auto-281836C0-7B0A-B979-7072-161509F52E5B disconnected.
+1798635671: New connection from 192.168.56.30:46254 on port 8883.
+1798635671: New client connected from 192.168.56.30:46254 as auto-14353AF5-7475-5A02-6C80-966C045A439E (p5, c1, k60, u'sensor01').
+1798635671: Client auto-14353AF5-7475-5A02-6C80-966C045A439E disconnected.
+1798635672: New connection from 192.168.56.30:46260 on port 8883.
+1798635672: New client connected from 192.168.56.30:46260 as auto-98084075-BFBF-C880-02D6-A1529C500D2F (p5, c1, k60, u'sensor01').
+1798635672: Client auto-98084075-BFBF-C880-02D6-A1529C500D2F disconnected.
+1798635673: New connection from 192.168.56.30:46268 on port 8883.
+1798635673: New client connected from 192.168.56.30:46268 as auto-62A9CCD4-418E-EF37-738B-5894DFF92CEC (p5, c1, k60, u'sensor01').
+1798635673: Client auto-62A9CCD4-418E-EF37-738B-5894DFF92CEC disconnected.
+1798635674: New connection from 192.168.56.30:46284 on port 8883.
+1798635674: New client connected from 192.168.56.30:46284 as auto-5B800AC3-30C7-191C-7B53-D03961CF4D6A (p5, c1, k60, u'sensor01').
+1798635674: Client auto-5B800AC3-30C7-191C-7B53-D03961CF4D6A disconnected.
+1798635675: New connection from 192.168.56.30:46298 on port 8883.
+1798635675: New client connected from 192.168.56.30:46298 as auto-DDBA6B33-D7F8-B26A-7133-41659BEC53FE (p5, c1, k60, u'sensor01').
+1798635675: Client auto-DDBA6B33-D7F8-B26A-7133-41659BEC53FE disconnected.
+1798635677: New connection from 192.168.56.30:60720 on port 8883.
+1798635677: New client connected from 192.168.56.30:60720 as auto-DA675003-EB96-CC07-C90B-99F67D32235E (p5, c1, k60, u'sensor01').
+1798635677: Client auto-DA675003-EB96-CC07-C90B-99F67D32235E disconnected.
+1798635678: New connection from 192.168.56.30:60730 on port 8883.
+1798635678: New client connected from 192.168.56.30:60730 as auto-47C3C352-C874-9F37-FCA5-62CEA3F5A434 (p5, c1, k60, u'sensor01').
+1798635678: Client auto-47C3C352-C874-9F37-FCA5-62CEA3F5A434 disconnected.
+1798635679: New connection from 192.168.56.30:60734 on port 8883.
+1798635679: New client connected from 192.168.56.30:60734 as auto-93442817-CFDD-B660-65E8-CD4C78C4E138 (p5, c1, k60, u'sensor01').
+1798635679: Client auto-93442817-CFDD-B660-65E8-CD4C78C4E138 disconnected.
+1798635680: New connection from 192.168.56.30:60744 on port 8883.
+1798635680: New client connected from 192.168.56.30:60744 as auto-FDC0BA22-D4A8-35ED-3567-4EE87F39E003 (p5, c1, k60, u'sensor01').
+1798635680: Client auto-FDC0BA22-D4A8-35ED-3567-4EE87F39E003 disconnected.
+1798635681: New connection from 192.168.56.30:60748 on port 8883.
+1798635681: New client connected from 192.168.56.30:60748 as auto-D3B5A7AB-E5EB-4CD6-698B-25438CAD9522 (p5, c1, k60, u'sensor01').
+1798635681: Client auto-D3B5A7AB-E5EB-4CD6-698B-25438CAD9522 disconnected.
+1798635682: New connection from 192.168.56.30:60754 on port 8883.
+1798635682: New client connected from 192.168.56.30:60754 as auto-D7B6AA62-D55C-6E04-DC6B-5D6DEAFCE0BB (p5, c1, k60, u'sensor01').
+1798635682: Client auto-D7B6AA62-D55C-6E04-DC6B-5D6DEAFCE0BB disconnected.
+1798635683: New connection from 192.168.56.30:60762 on port 8883.
+1798635683: New client connected from 192.168.56.30:60762 as auto-21268897-F991-62CB-FE00-C8D17132923D (p5, c1, k60, u'sensor01').
+1798635683: Client auto-21268897-F991-62CB-FE00-C8D17132923D disconnected.
+1798635684: New connection from 192.168.56.30:60778 on port 8883.
+1798635684: New client connected from 192.168.56.30:60778 as auto-098F6AED-7E3C-EB2C-4A8A-47E8F3C43655 (p5, c1, k60, u'sensor01').
+1798635684: Client auto-098F6AED-7E3C-EB2C-4A8A-47E8F3C43655 disconnected.
+1798635685: New connection from 192.168.56.30:60788 on port 8883.
+1798635685: New client connected from 192.168.56.30:60788 as auto-DBAAEFD8-1B84-9371-2A9F-A06513B51493 (p5, c1, k60, u'sensor01').
+1798635685: Client auto-DBAAEFD8-1B84-9371-2A9F-A06513B51493 disconnected.
+1798635686: New connection from 192.168.56.30:37412 on port 8883.
+1798635686: New client connected from 192.168.56.30:37412 as auto-04ED95A7-11B6-9BEA-494F-B20FE448DF58 (p5, c1, k60, u'sensor01').
+1798635686: Client auto-04ED95A7-11B6-9BEA-494F-B20FE448DF58 disconnected.
+1798635687: New connection from 192.168.56.30:37414 on port 8883.
+1798635687: New client connected from 192.168.56.30:37414 as auto-8E1F7FDC-5E36-6FF4-87E0-69CF17567B91 (p5, c1, k60, u'sensor01').
+1798635687: Client auto-8E1F7FDC-5E36-6FF4-87E0-69CF17567B91 disconnected.
+1798635689: New connection from 192.168.56.30:37416 on port 8883.
+1798635689: New client connected from 192.168.56.30:37416 as auto-A3B018CB-0E60-E43D-81AC-5E06AB7E24AA (p5, c1, k60, u'sensor01').
+1798635689: Client auto-A3B018CB-0E60-E43D-81AC-5E06AB7E24AA disconnected.
+1798635690: New connection from 192.168.56.30:37428 on port 8883.
+1798635690: New client connected from 192.168.56.30:37428 as auto-7FAA0D00-B167-15AE-E504-F85AAD19162B (p5, c1, k60, u'sensor01').
+1798635690: Client auto-7FAA0D00-B167-15AE-E504-F85AAD19162B disconnected.
+1798635691: New connection from 192.168.56.30:37440 on port 8883.
+1798635691: New client connected from 192.168.56.30:37440 as auto-99810757-9751-6F34-26CD-05977E5500A9 (p5, c1, k60, u'sensor01').
+1798635691: Client auto-99810757-9751-6F34-26CD-05977E5500A9 disconnected.
+1798635692: New connection from 192.168.56.30:37454 on port 8883.
+1798635692: New client connected from 192.168.56.30:37454 as auto-29EE60CB-D4EC-6A86-6786-3A3C3AE90C7A (p5, c1, k60, u'sensor01').
+1798635692: Client auto-29EE60CB-D4EC-6A86-6786-3A3C3AE90C7A disconnected.
+1798635693: New connection from 192.168.56.30:37468 on port 8883.
+1798635693: New client connected from 192.168.56.30:37468 as auto-83236FEF-4491-ED5B-2271-BDD4C1F2360D (p5, c1, k60, u'sensor01').
+1798635693: Client auto-83236FEF-4491-ED5B-2271-BDD4C1F2360D disconnected.
+1798635694: New connection from 192.168.56.30:37484 on port 8883.
+1798635694: New client connected from 192.168.56.30:37484 as auto-A19472F8-FD3F-8F32-1BF9-D8EE7B28E5AE (p5, c1, k60, u'sensor01').
+1798635694: Client auto-A19472F8-FD3F-8F32-1BF9-D8EE7B28E5AE disconnected.
+1798635695: New connection from 192.168.56.30:37496 on port 8883.
+1798635695: New client connected from 192.168.56.30:37496 as auto-8E32EC66-4D6E-3D00-D207-A0535B26C496 (p5, c1, k60, u'sensor01').
+1798635695: Client auto-8E32EC66-4D6E-3D00-D207-A0535B26C496 disconnected.
+1798635696: New connection from 192.168.56.30:35082 on port 8883.
+1798635696: New client connected from 192.168.56.30:35082 as auto-FAE38B58-41E3-D1F6-58F1-20C9938256B6 (p5, c1, k60, u'sensor01').
+1798635696: Client auto-FAE38B58-41E3-D1F6-58F1-20C9938256B6 disconnected.
+1798635697: New connection from 192.168.56.30:35086 on port 8883.
+1798635697: New client connected from 192.168.56.30:35086 as auto-A55FAB69-D84B-6791-0D71-29A023D297D9 (p5, c1, k60, u'sensor01').
+1798635697: Client auto-A55FAB69-D84B-6791-0D71-29A023D297D9 disconnected.
+1798635698: New connection from 192.168.56.30:35090 on port 8883.
+1798635698: New client connected from 192.168.56.30:35090 as auto-83778C7B-135D-C429-EE7E-E9FE5B45424A (p5, c1, k60, u'sensor01').
+1798635698: Client auto-83778C7B-135D-C429-EE7E-E9FE5B45424A disconnected.
+1798635699: New connection from 192.168.56.30:35092 on port 8883.
+1798635699: New client connected from 192.168.56.30:35092 as auto-EA922EC0-88E2-57FC-4545-79B40D1C51E6 (p5, c1, k60, u'sensor01').
+1798635700: Client auto-EA922EC0-88E2-57FC-4545-79B40D1C51E6 disconnected.
+1798635701: New connection from 192.168.56.30:35096 on port 8883.
+1798635701: New client connected from 192.168.56.30:35096 as auto-C6AFFF15-E048-7C11-AF52-1827081D40FE (p5, c1, k60, u'sensor01').
+1798635701: Client auto-C6AFFF15-E048-7C11-AF52-1827081D40FE disconnected.
+1798635702: New connection from 192.168.56.30:35110 on port 8883.
+1798635702: New client connected from 192.168.56.30:35110 as auto-D5993528-3227-5243-3E68-5AA503897C65 (p5, c1, k60, u'sensor01').
+1798635702: Client auto-D5993528-3227-5243-3E68-5AA503897C65 disconnected.
+1798635703: New connection from 192.168.56.30:35122 on port 8883.
+1798635703: New client connected from 192.168.56.30:35122 as auto-B995ACC5-AA42-AB3F-770C-7DB4E074F64E (p5, c1, k60, u'sensor01').
+1798635703: Client auto-B995ACC5-AA42-AB3F-770C-7DB4E074F64E disconnected.
+1798635704: New connection from 192.168.56.30:35126 on port 8883.
+1798635704: New client connected from 192.168.56.30:35126 as auto-53D22293-128F-6D53-08DA-8CEF564C4499 (p5, c1, k60, u'sensor01').
+1798635704: Client auto-53D22293-128F-6D53-08DA-8CEF564C4499 disconnected.
+1798635705: New connection from 192.168.56.30:35138 on port 8883.
+1798635705: New client connected from 192.168.56.30:35138 as auto-AB206015-309B-1311-F0E7-1853A364871B (p5, c1, k60, u'sensor01').
+1798635705: Client auto-AB206015-309B-1311-F0E7-1853A364871B disconnected.
+1798635706: New connection from 192.168.56.30:35154 on port 8883.
+1798635706: New client connected from 192.168.56.30:35154 as auto-C6886A60-2AC3-2328-EAF0-F5E1DF858785 (p5, c1, k60, u'sensor01').
+1798635706: Client auto-C6886A60-2AC3-2328-EAF0-F5E1DF858785 disconnected.
+1798635707: New connection from 192.168.56.30:42688 on port 8883.
+1798635707: New client connected from 192.168.56.30:42688 as auto-A475B5A3-ED61-D14D-8759-A876EBC30EFC (p5, c1, k60, u'sensor01').
+1798635707: Client auto-A475B5A3-ED61-D14D-8759-A876EBC30EFC disconnected.
+1798635708: New connection from 192.168.56.30:42700 on port 8883.
+1798635708: New client connected from 192.168.56.30:42700 as auto-5DB456F8-9E55-4BF1-E8EF-1DA243B88615 (p5, c1, k60, u'sensor01').
+1798635708: Client auto-5DB456F8-9E55-4BF1-E8EF-1DA243B88615 disconnected.
+1798635709: New connection from 192.168.56.30:42702 on port 8883.
+1798635709: New client connected from 192.168.56.30:42702 as auto-57D725A2-B175-4024-575C-04BE1340C050 (p5, c1, k60, u'sensor01').
+1798635709: Client auto-57D725A2-B175-4024-575C-04BE1340C050 disconnected.
+1798635710: New connection from 192.168.56.30:42716 on port 8883.
+1798635710: New client connected from 192.168.56.30:42716 as auto-79002944-8BE2-DA9A-ADB2-311787AF5CF2 (p5, c1, k60, u'sensor01').
+1798635710: Client auto-79002944-8BE2-DA9A-ADB2-311787AF5CF2 disconnected.
+1798635711: New connection from 192.168.56.30:42726 on port 8883.
+1798635711: New client connected from 192.168.56.30:42726 as auto-DE9FF774-D8E7-689B-AA9B-2C4AB655CF2B (p5, c1, k60, u'sensor01').
+1798635711: Client auto-DE9FF774-D8E7-689B-AA9B-2C4AB655CF2B disconnected.
+1798635712: New connection from 192.168.56.30:42738 on port 8883.
+1798635713: New client connected from 192.168.56.30:42738 as auto-054F384E-6FCF-21B4-EABE-E4485170D685 (p5, c1, k60, u'sensor01').
+1798635713: Client auto-054F384E-6FCF-21B4-EABE-E4485170D685 disconnected.
+1798635714: New connection from 192.168.56.30:42742 on port 8883.
+1798635714: New client connected from 192.168.56.30:42742 as auto-80423B64-358D-F044-0A56-0078BBC70135 (p5, c1, k60, u'sensor01').
+1798635714: Client auto-80423B64-358D-F044-0A56-0078BBC70135 disconnected.
+1798635715: New connection from 192.168.56.30:42758 on port 8883.
+1798635715: New client connected from 192.168.56.30:42758 as auto-DF2EE034-33BA-C216-9601-F4C612900CA8 (p5, c1, k60, u'sensor01').
+1798635715: Client auto-DF2EE034-33BA-C216-9601-F4C612900CA8 disconnected.
+1798635716: New connection from 192.168.56.30:42772 on port 8883.
+1798635716: New client connected from 192.168.56.30:42772 as auto-C2ECA127-2433-ABE5-EC02-26B2139E3F7E (p5, c1, k60, u'sensor01').
+1798635716: Client auto-C2ECA127-2433-ABE5-EC02-26B2139E3F7E disconnected.
+1798635717: New connection from 192.168.56.30:52666 on port 8883.
+1798635717: New client connected from 192.168.56.30:52666 as auto-546A0F0F-226C-96AD-9771-33ED32C35F26 (p5, c1, k60, u'sensor01').
+1798635717: Client auto-546A0F0F-226C-96AD-9771-33ED32C35F26 disconnected.

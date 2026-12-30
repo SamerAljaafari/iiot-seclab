@@ -1,0 +1,1272 @@
+1798252980: New connection from 192.168.56.30:49564 on port 1883.
+1798252980: New client connected from 192.168.56.30:49564 as auto-0DE460BA-4D02-266F-F416-5484E22DFCD0 (p2, c1, k60).
+1798252980: Client auto-0DE460BA-4D02-266F-F416-5484E22DFCD0 disconnected.
+1798252981: New connection from 192.168.56.30:49574 on port 1883.
+1798252981: New client connected from 192.168.56.30:49574 as auto-68487F95-593B-BCB6-3F2C-2108592CCA53 (p2, c1, k60).
+1798252981: Client auto-68487F95-593B-BCB6-3F2C-2108592CCA53 disconnected.
+1798252982: New connection from 192.168.56.30:49584 on port 1883.
+1798252982: New client connected from 192.168.56.30:49584 as auto-1BCF8943-4988-2BC8-5068-1D38EDC40845 (p2, c1, k60).
+1798252982: Client auto-1BCF8943-4988-2BC8-5068-1D38EDC40845 disconnected.
+1798252983: New connection from 192.168.56.30:49590 on port 1883.
+1798252983: New client connected from 192.168.56.30:49590 as auto-33204B4F-0C1A-AE89-2EC2-A9C080726D51 (p2, c1, k60).
+1798252983: Client auto-33204B4F-0C1A-AE89-2EC2-A9C080726D51 disconnected.
+1798252984: New connection from 192.168.56.30:32850 on port 1883.
+1798252984: New client connected from 192.168.56.30:32850 as auto-B877A4EA-C6FE-AB91-CD29-7CBAA1FF2885 (p2, c1, k60).
+1798252984: Client auto-B877A4EA-C6FE-AB91-CD29-7CBAA1FF2885 disconnected.
+1798252985: New connection from 192.168.56.30:32860 on port 1883.
+1798252985: New client connected from 192.168.56.30:32860 as auto-0E737391-9523-2B75-6BF1-078242703537 (p2, c1, k60).
+1798252985: Client auto-0E737391-9523-2B75-6BF1-078242703537 disconnected.
+1798252986: New connection from 192.168.56.30:32866 on port 1883.
+1798252986: New client connected from 192.168.56.30:32866 as auto-BEFA0503-FF8B-2E7B-959F-3237CD289D36 (p2, c1, k60).
+1798252986: Client auto-BEFA0503-FF8B-2E7B-959F-3237CD289D36 disconnected.
+1798252988: New connection from 192.168.56.30:32874 on port 1883.
+1798252988: New client connected from 192.168.56.30:32874 as auto-EAA29AD5-C263-7200-1D4D-86A151A74AA6 (p2, c1, k60).
+1798252988: Client auto-EAA29AD5-C263-7200-1D4D-86A151A74AA6 disconnected.
+1798252989: New connection from 192.168.56.30:32880 on port 1883.
+1798252989: New client connected from 192.168.56.30:32880 as auto-8B00708F-C562-65BF-3355-D26B6C5EF400 (p2, c1, k60).
+1798252989: Client auto-8B00708F-C562-65BF-3355-D26B6C5EF400 disconnected.
+1798252990: New connection from 192.168.56.30:32892 on port 1883.
+1798252990: New client connected from 192.168.56.30:32892 as auto-3A4FB0DE-DC65-4DBC-AB51-761983C92FCF (p2, c1, k60).
+1798252990: Client auto-3A4FB0DE-DC65-4DBC-AB51-761983C92FCF disconnected.
+1798252991: New connection from 192.168.56.30:32900 on port 1883.
+1798252991: New client connected from 192.168.56.30:32900 as auto-0EC0E933-C795-09EB-6C1C-77AFB0F9B92A (p2, c1, k60).
+1798252991: Client auto-0EC0E933-C795-09EB-6C1C-77AFB0F9B92A disconnected.
+1798252992: New connection from 192.168.56.20:44406 on port 1883.
+1798252992: New connection from 192.168.56.20:44404 on port 1883.
+1798252992: New connection from 192.168.56.20:44430 on port 1883.
+1798252992: New client connected from 192.168.56.20:44404 as auto-3D4C3147-1AF9-6D92-F49A-3217E55C163F (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44436 on port 1883.
+1798252992: New client connected from 192.168.56.20:44436 as auto-EE0E4E87-91FB-8B73-BE98-9A2053819BDC (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44448 on port 1883.
+1798252992: New client connected from 192.168.56.20:44448 as auto-7C658B88-501F-6D9C-F2D6-690FB748BE49 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44406 as auto-E76AC206-7DC3-0890-1972-BAFCBA95088B (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44430 as auto-1AFF119E-334F-B522-0F8D-89D01FA8576B (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44458 on port 1883.
+1798252992: New connection from 192.168.56.20:44472 on port 1883.
+1798252992: New client connected from 192.168.56.20:44472 as auto-16E31808-CA29-F36E-FE3B-562D3E7367DE (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44480 on port 1883.
+1798252992: New client connected from 192.168.56.20:44480 as auto-47F6A13B-0B85-EF4A-D108-C42DC9C5A703 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44458 as auto-8B512C90-67DE-35E4-2295-2D71855724F6 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44492 on port 1883.
+1798252992: New connection from 192.168.56.30:32908 on port 1883.
+1798252992: New connection from 192.168.56.20:44496 on port 1883.
+1798252992: New connection from 192.168.56.20:44502 on port 1883.
+1798252992: New connection from 192.168.56.20:44510 on port 1883.
+1798252992: New client connected from 192.168.56.30:32908 as auto-E65ABD25-FB5B-50EC-0FF9-5624F521A509 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44492 as auto-35952D34-FA13-A300-BB25-5434EFF24E1E (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44522 on port 1883.
+1798252992: New client connected from 192.168.56.20:44496 as auto-D07C8D13-3117-6168-43C1-D4B60F883C14 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44510 as auto-2781A397-0EE3-67D2-DD02-32127EBB6F56 (p2, c1, k60).
+1798252992: Client auto-E65ABD25-FB5B-50EC-0FF9-5624F521A509 disconnected.
+1798252992: New client connected from 192.168.56.20:44502 as auto-291BA6DA-8A07-E9AF-D971-B65F677E6F2D (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44522 as auto-CD98A2F0-5433-1D50-9DF9-599453C32042 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44532 on port 1883.
+1798252992: New client connected from 192.168.56.20:44532 as auto-CCA6DDE1-7D56-7456-7E4A-760367F01C33 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44534 on port 1883.
+1798252992: New client connected from 192.168.56.20:44534 as auto-AEAF40AF-E7CA-9161-6C32-7DE3C62C29BA (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44558 on port 1883.
+1798252992: New connection from 192.168.56.20:44572 on port 1883.
+1798252992: New client connected from 192.168.56.20:44558 as auto-D24073CD-A619-3D71-2549-F04497578061 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44586 on port 1883.
+1798252992: New connection from 192.168.56.20:44598 on port 1883.
+1798252992: New connection from 192.168.56.20:44596 on port 1883.
+1798252992: New client connected from 192.168.56.20:44586 as auto-029E17B7-3D52-F145-52F3-06576D300336 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44598 as auto-2E1A69AD-1DB0-CC06-45B3-2114CB2DD96C (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44572 as auto-DC7115EC-08C0-2D72-131B-7E983AEB527A (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44618 on port 1883.
+1798252992: New client connected from 192.168.56.20:44596 as auto-A22C2DB6-97A9-FC27-784D-B6DDD205FAA9 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44624 on port 1883.
+1798252992: New connection from 192.168.56.20:44544 on port 1883.
+1798252992: New client connected from 192.168.56.20:44544 as auto-B9A9274B-D57B-187F-6259-3E91F4563B89 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44630 on port 1883.
+1798252992: New client connected from 192.168.56.20:44624 as auto-7D55A93B-2B1D-A7BC-252F-19C31394EB4E (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44618 as auto-B37D7F0F-19C1-2197-C1B9-E17CF78B7852 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44630 as auto-9357302D-AD7B-31FC-D210-E4AE72282F51 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44642 on port 1883.
+1798252992: New connection from 192.168.56.20:44662 on port 1883.
+1798252992: New connection from 192.168.56.20:44674 on port 1883.
+1798252992: New connection from 192.168.56.20:44658 on port 1883.
+1798252992: New connection from 192.168.56.20:44688 on port 1883.
+1798252992: New client connected from 192.168.56.20:44688 as auto-89C9C0D4-E3B3-965A-77F5-C37E40FC390C (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44694 on port 1883.
+1798252992: New connection from 192.168.56.20:44698 on port 1883.
+1798252992: New client connected from 192.168.56.20:44642 as auto-FE5F528C-739E-007A-1844-BB9DACDFCAE4 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44658 as auto-44FE7BF1-C09C-461D-0150-D2C7689EAC5F (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44706 on port 1883.
+1798252992: New client connected from 192.168.56.20:44674 as auto-F03D1FEC-43F2-76AE-7FDB-9C180C1B21EF (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44712 on port 1883.
+1798252992: New client connected from 192.168.56.20:44662 as auto-4FF260F9-5C9F-859C-9866-12480D0BE8C5 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44698 as auto-79B2D649-3817-3597-E9AF-C06C7D58B8AD (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44724 on port 1883.
+1798252992: New client connected from 192.168.56.20:44694 as auto-ED82B3C0-5172-1CFE-D93C-B24A1DDAA3DF (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44712 as auto-42EC4D2A-4B30-4584-A59C-AB9241E5A062 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44706 as auto-9C776986-26D1-4E2C-180F-F1E12F7D0561 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44740 on port 1883.
+1798252992: New connection from 192.168.56.20:44744 on port 1883.
+1798252992: New client connected from 192.168.56.20:44744 as auto-5CAB8769-D534-60A6-6B77-3E4C42A9CF30 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44724 as auto-FF25EF69-E330-BF73-2969-38FA6106E0D4 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44750 on port 1883.
+1798252992: New client connected from 192.168.56.20:44750 as auto-122BAD87-1C8C-6317-D2D1-6558ECBF1B9B (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44760 on port 1883.
+1798252992: New connection from 192.168.56.20:44766 on port 1883.
+1798252992: New client connected from 192.168.56.20:44740 as auto-53FB5930-227B-4742-A622-24B9630AA946 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44774 on port 1883.
+1798252992: New connection from 192.168.56.20:44788 on port 1883.
+1798252992: New connection from 192.168.56.20:44800 on port 1883.
+1798252992: New connection from 192.168.56.20:44808 on port 1883.
+1798252992: New client connected from 192.168.56.20:44774 as auto-E4A38849-1ED2-C782-E1BC-9636E1104BB4 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44812 on port 1883.
+1798252992: New client connected from 192.168.56.20:44812 as auto-CD73163E-003A-55C1-7065-0FE1FC2662E6 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44808 as auto-B378D637-80C4-A434-C615-7C77F9109327 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44800 as auto-7C8CD56E-EE79-39BE-4E50-B8A5AA559BE7 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44788 as auto-D3103317-078C-B440-32E0-08E9FFB1049B (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44820 on port 1883.
+1798252992: New client connected from 192.168.56.20:44766 as auto-F6C11EA4-7924-3DDF-907C-C826C1511ED4 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44834 on port 1883.
+1798252992: New client connected from 192.168.56.20:44760 as auto-5BF25D90-C69D-2FF8-245E-6D34738DA3FB (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44838 on port 1883.
+1798252992: New client connected from 192.168.56.20:44838 as auto-53393918-6849-8683-9B41-344B9E692D06 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44854 on port 1883.
+1798252992: New connection from 192.168.56.20:44868 on port 1883.
+1798252992: New client connected from 192.168.56.20:44834 as auto-860E109A-3C5C-0C16-BCE9-85340001F0C1 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44820 as auto-70F09B22-55E8-D0BD-C88C-F6774424A586 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44878 on port 1883.
+1798252992: New client connected from 192.168.56.20:44868 as auto-BE4F8B5F-2EC5-9C08-AE06-CA56B0D83DC9 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44854 as auto-2A28AE04-05C0-0FE5-78E8-5829449CD299 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44878 as auto-D02FD3BB-1F94-1AE4-D932-0856B6BC8A4C (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44892 on port 1883.
+1798252992: New connection from 192.168.56.20:44896 on port 1883.
+1798252992: New client connected from 192.168.56.20:44892 as auto-6E21C976-84BF-9624-7C5E-6941B83B950D (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44900 on port 1883.
+1798252992: New connection from 192.168.56.20:44916 on port 1883.
+1798252992: New connection from 192.168.56.20:44924 on port 1883.
+1798252992: New connection from 192.168.56.20:44930 on port 1883.
+1798252992: New client connected from 192.168.56.20:44896 as auto-E88DE259-7BEF-7111-2E4B-876D331D4BCE (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44916 as auto-9F183C79-0B94-B181-C67A-0C354FC9A128 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44900 as auto-B82B8F8D-25DA-3497-F3E3-325F06157B98 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44936 on port 1883.
+1798252992: New client connected from 192.168.56.20:44930 as auto-0DC318C2-D18B-257C-CCD1-5EDE3B9FF3D6 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44942 on port 1883.
+1798252992: New client connected from 192.168.56.20:44924 as auto-17564E07-2E65-46E0-B932-DAF1A7BF9720 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44942 as auto-287FEA84-A38C-2EAB-141E-CC376009660C (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44956 on port 1883.
+1798252992: New client connected from 192.168.56.20:44956 as auto-EF50B8F4-8CF7-177D-9189-114E5A17381C (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44972 on port 1883.
+1798252992: New client connected from 192.168.56.20:44972 as auto-C547D334-F828-A7F8-B5E9-35A00CFDC219 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44982 on port 1883.
+1798252992: New connection from 192.168.56.20:44988 on port 1883.
+1798252992: New connection from 192.168.56.20:44994 on port 1883.
+1798252992: New client connected from 192.168.56.20:44988 as auto-F5D45C23-381E-9E21-B5C7-FDDA049F0530 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:44996 on port 1883.
+1798252992: New connection from 192.168.56.20:45000 on port 1883.
+1798252992: New connection from 192.168.56.20:45004 on port 1883.
+1798252992: New client connected from 192.168.56.20:45000 as auto-5D91EBF2-1A18-6A19-C22D-CDB84DBCCFC7 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45004 as auto-0F365A50-16BE-26B6-FC5F-D6E788B4418C (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44996 as auto-32E40A64-EBE9-7520-84D3-DE7FE5AD5EBA (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45010 on port 1883.
+1798252992: New client connected from 192.168.56.20:44982 as auto-0CDDE09E-E0AF-560B-73A4-A13917C5E8B5 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45010 as auto-A9743A2D-D5C5-6E0F-7C16-D301AACF9DC7 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44994 as auto-138191C4-86F9-5D84-E936-BBB8107101D7 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:44936 as auto-7702CAD9-91D8-EF78-62E0-3CCB461130FA (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45022 on port 1883.
+1798252992: New connection from 192.168.56.20:45024 on port 1883.
+1798252992: New connection from 192.168.56.20:45042 on port 1883.
+1798252992: New connection from 192.168.56.20:45044 on port 1883.
+1798252992: New connection from 192.168.56.20:45032 on port 1883.
+1798252992: New connection from 192.168.56.20:45054 on port 1883.
+1798252992: New connection from 192.168.56.20:45060 on port 1883.
+1798252992: New client connected from 192.168.56.20:45054 as auto-1FFB193B-0EDB-3F76-3F7D-A92240149F20 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45068 on port 1883.
+1798252992: New client connected from 192.168.56.20:45044 as auto-F3C6929A-DD4D-810E-BBE3-E0873B06EA9A (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45074 on port 1883.
+1798252992: New client connected from 192.168.56.20:45022 as auto-077DA76D-4C9B-7B55-8DB2-4584F0AE4521 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45024 as auto-C1C88E57-F423-84D1-D3B0-560CB3EFD020 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45080 on port 1883.
+1798252992: New client connected from 192.168.56.20:45074 as auto-53139DF5-DDFD-BD18-1215-355A24C6509E (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45042 as auto-3CA9F9CB-5E36-FDF4-B863-A0E56E1127C8 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45032 as auto-681C3CC2-5D7E-14DD-EE7C-478C0843604B (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45068 as auto-494550C5-ACD9-C0E0-6D3A-85AC21A6635C (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45090 on port 1883.
+1798252992: New client connected from 192.168.56.20:45080 as auto-29A906F5-C947-2280-CD67-56B1C6CB275A (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45060 as auto-328A0E24-6D1A-9409-81AA-1CB992C4793E (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45090 as auto-112A2BE1-0A6F-3476-899C-743A3693D03F (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45096 on port 1883.
+1798252992: New client connected from 192.168.56.20:45096 as auto-54F09F48-D04C-183C-5F3D-FC03ACB23F64 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45112 on port 1883.
+1798252992: New connection from 192.168.56.20:45120 on port 1883.
+1798252992: New client connected from 192.168.56.20:45112 as auto-60ACD440-D8A5-A4DD-D7FA-4C5180E030F9 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45136 on port 1883.
+1798252992: New connection from 192.168.56.20:45148 on port 1883.
+1798252992: New connection from 192.168.56.20:45156 on port 1883.
+1798252992: New connection from 192.168.56.20:45168 on port 1883.
+1798252992: New connection from 192.168.56.20:45184 on port 1883.
+1798252992: New connection from 192.168.56.20:45188 on port 1883.
+1798252992: New connection from 192.168.56.20:45204 on port 1883.
+1798252992: New client connected from 192.168.56.20:45156 as auto-55FD5D39-46B2-E4E5-0045-CE95F3F66DF6 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45188 as auto-7239E877-5BF0-6F7D-92BA-0462391B0639 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45136 as auto-64FF3682-C734-5FF6-D8FC-CBAECC104E45 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45120 as auto-348C764A-51D5-8FBE-9EF7-5D3BA331FDC2 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45208 on port 1883.
+1798252992: New client connected from 192.168.56.20:45168 as auto-44B78D1F-4488-30B9-B3FA-33632E1BBEE0 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45184 as auto-D5034023-D635-AAB6-7082-97DCFB0A58C8 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45148 as auto-796080FF-C12B-3E08-BCC1-990271140509 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45204 as auto-0AE2BA88-84B6-E5D6-4FBB-348BE4AA5091 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45208 as auto-DCEC5502-B28A-CE2A-7D8C-A4DE802CCCA2 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45220 on port 1883.
+1798252992: New connection from 192.168.56.20:45234 on port 1883.
+1798252992: New connection from 192.168.56.20:45238 on port 1883.
+1798252992: New client connected from 192.168.56.20:45220 as auto-CF38EFA0-4EEF-C907-ED28-AA3990EB92F8 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45244 on port 1883.
+1798252992: New connection from 192.168.56.20:45260 on port 1883.
+1798252992: New client connected from 192.168.56.20:45238 as auto-E1EA7764-54AD-0E55-3668-2AE14AAFB52A (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45260 as auto-EF10592C-52E6-3729-C461-7466DFFC882C (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45234 as auto-6705AAC2-D98C-DDE8-A370-00BF41A94EEC (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45264 on port 1883.
+1798252992: New connection from 192.168.56.20:45268 on port 1883.
+1798252992: New connection from 192.168.56.20:45280 on port 1883.
+1798252992: New client connected from 192.168.56.20:45264 as auto-DA2E586A-2B85-FFE9-F0A6-741CDCFA3867 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45280 as auto-89CF3566-89F8-D0F1-E9B5-EE4523319C31 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45268 as auto-33EFDDFD-7CAC-6A58-AD97-DFED596A6AA9 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45244 as auto-785BF97C-3E35-AF16-8621-6E32611042CC (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45296 on port 1883.
+1798252992: New connection from 192.168.56.20:45300 on port 1883.
+1798252992: New client connected from 192.168.56.20:45300 as auto-FCB2AC72-80D1-7C66-BF29-9449F8446D4A (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45310 on port 1883.
+1798252992: New connection from 192.168.56.20:45304 on port 1883.
+1798252992: New connection from 192.168.56.20:45314 on port 1883.
+1798252992: New client connected from 192.168.56.20:45296 as auto-D34D4689-81B7-F339-E9CF-61BD63ACB371 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45310 as auto-FAD3F616-2429-D023-E52A-0E339ACAE929 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45320 on port 1883.
+1798252992: New client connected from 192.168.56.20:45314 as auto-F5587513-59C1-AB20-9C8F-7E0CEBB41A3A (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45320 as auto-5B783D32-EDC1-D233-4BCC-C03742B8D884 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45324 on port 1883.
+1798252992: New connection from 192.168.56.20:45338 on port 1883.
+1798252992: New connection from 192.168.56.20:45342 on port 1883.
+1798252992: New client connected from 192.168.56.20:45342 as auto-BB3DADFF-E1C8-9F7A-821D-8AA6C5D2065F (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45344 on port 1883.
+1798252992: New client connected from 192.168.56.20:45304 as auto-31715F07-92D1-20D0-125A-DAD9394DD5F0 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45338 as auto-CC2AEED5-E173-BE95-8ADD-2763025EEA9F (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45344 as auto-E637E7A4-DDAD-0DA8-CA2B-9E0A1B0BAED0 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45324 as auto-94093188-7F82-CB59-8E4B-8C148EFBD8CC (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45346 on port 1883.
+1798252992: New connection from 192.168.56.20:45352 on port 1883.
+1798252992: New client connected from 192.168.56.20:45352 as auto-781B672C-3547-19BC-3500-9888924C4704 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45346 as auto-1E494C30-A64A-15EC-9A39-4B31A891DCA8 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45366 on port 1883.
+1798252992: New client connected from 192.168.56.20:45366 as auto-D071C826-AC65-453A-19BA-9A9D2934D395 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45372 on port 1883.
+1798252992: New connection from 192.168.56.20:45374 on port 1883.
+1798252992: New connection from 192.168.56.20:45384 on port 1883.
+1798252992: New connection from 192.168.56.20:45392 on port 1883.
+1798252992: New client connected from 192.168.56.20:45392 as auto-FAE7EA32-2CFF-ECDB-8495-E565E218041F (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45374 as auto-BF416B58-1188-F400-80B4-02DF8BBB533F (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45384 as auto-0FF95F8C-E45A-EB07-CE3B-E4FC79CE66FD (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45398 on port 1883.
+1798252992: New connection from 192.168.56.20:45400 on port 1883.
+1798252992: New client connected from 192.168.56.20:45400 as auto-5BAAA558-4C76-3333-9A64-9EA7CC2B3905 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45372 as auto-793F1F9E-F5FB-AE51-F6BB-F0A47B70AB18 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45398 as auto-2F0B6FFB-DA8B-B941-8EC3-03498824557A (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45416 on port 1883.
+1798252992: New client connected from 192.168.56.20:45416 as auto-09F381D6-4582-F067-4274-C7331499EE8E (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45422 on port 1883.
+1798252992: New connection from 192.168.56.20:45436 on port 1883.
+1798252992: New client connected from 192.168.56.20:45436 as auto-7D2BC91E-97B1-BB40-736A-3DDEB9471E5B (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45456 on port 1883.
+1798252992: New client connected from 192.168.56.20:45456 as auto-50695F26-FCD1-1E68-EC96-B22FC8663DBB (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45468 on port 1883.
+1798252992: New client connected from 192.168.56.20:45468 as auto-FAD5B167-FCF9-7464-B43C-183E78ABD248 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45422 as auto-21A9F688-88DC-97B3-344E-6B2BA090EE09 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45476 on port 1883.
+1798252992: New connection from 192.168.56.20:45450 on port 1883.
+1798252992: New client connected from 192.168.56.20:45450 as auto-685717A1-CDC8-1AF3-1117-457A28B41D1D (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45486 on port 1883.
+1798252992: New connection from 192.168.56.20:45492 on port 1883.
+1798252992: New client connected from 192.168.56.20:45476 as auto-6BA42260-4A6B-E75E-50E2-9205CDA9FC5D (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45486 as auto-98923CE7-8E56-E8A5-577D-654CBC8145C9 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45508 on port 1883.
+1798252992: New connection from 192.168.56.20:45520 on port 1883.
+1798252992: New connection from 192.168.56.20:45534 on port 1883.
+1798252992: New connection from 192.168.56.20:45538 on port 1883.
+1798252992: New client connected from 192.168.56.20:45520 as auto-CCFE7959-360D-8201-74F2-2F8663F59BCD (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45508 as auto-28C6ECE9-E758-A490-701F-94F774C6F6D5 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45538 as auto-6D0AF29E-F5DE-25DD-C26F-FBB4EB033E28 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45550 on port 1883.
+1798252992: New client connected from 192.168.56.20:45492 as auto-85F90F77-89C2-7C02-17C4-4A699973FC3E (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45558 on port 1883.
+1798252992: New client connected from 192.168.56.20:45534 as auto-63444A4A-58F5-C3BD-CB8A-625C77A7EBF0 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45550 as auto-528F9E69-5188-DD4C-8927-99457970610C (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45562 on port 1883.
+1798252992: New connection from 192.168.56.20:45578 on port 1883.
+1798252992: New client connected from 192.168.56.20:45578 as auto-2DFC39AC-43E8-A19E-679F-D2349E355707 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45562 as auto-987A3C9B-EEFA-57AA-9A28-80BF95462ED2 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45582 on port 1883.
+1798252992: New client connected from 192.168.56.20:45582 as auto-1BF76354-0207-C648-AB01-FE3D1DE4A3CA (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45558 as auto-ACE5E2BF-2376-9F6E-AA0B-A7BA0F1FF863 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45592 on port 1883.
+1798252992: New connection from 192.168.56.20:45596 on port 1883.
+1798252992: New connection from 192.168.56.20:45608 on port 1883.
+1798252992: New client connected from 192.168.56.20:45592 as auto-D4AEC675-DFA6-7247-C496-0DFBB6326144 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45596 as auto-5078FBBF-6E26-86F2-3DF0-420C8E4F5CEC (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45612 on port 1883.
+1798252992: New connection from 192.168.56.20:45628 on port 1883.
+1798252992: New client connected from 192.168.56.20:45628 as auto-1317AD8D-030E-4A51-92FB-6E22DD8B6CE1 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45640 on port 1883.
+1798252992: New client connected from 192.168.56.20:45640 as auto-AB676B92-4F2C-6692-49A3-97B44C403624 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45608 as auto-0DF6FD88-43D8-403E-0C48-1446A5A4EF03 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45612 as auto-2E770410-AF29-6FF0-8596-29D4AF52B221 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45648 on port 1883.
+1798252992: New connection from 192.168.56.20:45650 on port 1883.
+1798252992: New connection from 192.168.56.20:45662 on port 1883.
+1798252992: New connection from 192.168.56.20:45672 on port 1883.
+1798252992: New connection from 192.168.56.20:45678 on port 1883.
+1798252992: New client connected from 192.168.56.20:45662 as auto-92241E13-00E5-861F-0EBF-09ACCFCEDB9A (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45650 as auto-DF7B67EA-60F8-BDB4-B291-B938F2F1C358 (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45672 as auto-20BD283A-78C8-0381-DB2D-3392A1758DF4 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45680 on port 1883.
+1798252992: New connection from 192.168.56.20:45684 on port 1883.
+1798252992: New client connected from 192.168.56.20:45648 as auto-576ECE34-C0EF-9131-F396-B70D6C31A39E (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45684 as auto-A225D14B-05A5-0329-E081-D2342B559C40 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45686 on port 1883.
+1798252992: New connection from 192.168.56.20:45688 on port 1883.
+1798252992: New client connected from 192.168.56.20:45688 as auto-4607B01F-A7E5-CC77-2B9D-5DD785617152 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45690 on port 1883.
+1798252992: New client connected from 192.168.56.20:45678 as auto-F95790B2-530F-73EC-2F16-8D3EBC75F50C (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45690 as auto-EC3724B1-B480-0E20-DCE6-DE6D01167DEF (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45686 as auto-F2B2CD33-5ACC-09EA-608D-4336BE92B8DB (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45704 on port 1883.
+1798252992: New client connected from 192.168.56.20:45704 as auto-CDF6B592-5F8F-2673-C32A-9D8890E78E77 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45712 on port 1883.
+1798252992: New connection from 192.168.56.20:45728 on port 1883.
+1798252992: New client connected from 192.168.56.20:45680 as auto-671DD29F-4E2B-C56D-E738-F05DFDC41EFF (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45712 as auto-B485392F-1BBA-2675-E2B2-19DE37F4440B (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45738 on port 1883.
+1798252992: New connection from 192.168.56.20:45754 on port 1883.
+1798252992: New client connected from 192.168.56.20:45728 as auto-7D356902-1A88-B4F2-E499-0113D4DA887F (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45738 as auto-C478CF13-784C-C643-634C-40755FF74CFB (p2, c1, k60).
+1798252992: New client connected from 192.168.56.20:45754 as auto-B706BC8B-695F-4176-A8E1-F503DEADF218 (p2, c1, k60).
+1798252992: New connection from 192.168.56.20:45762 on port 1883.
+1798252992: New client connected from 192.168.56.20:45762 as auto-69C2AD0F-9026-D744-49DB-573883BD53CF (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:45766 on port 1883.
+1798252993: New client connected from 192.168.56.20:45766 as auto-EEB57A94-530C-EF02-151B-6432F3814CD9 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:45776 on port 1883.
+1798252993: New connection from 192.168.56.20:45790 on port 1883.
+1798252993: New client connected from 192.168.56.20:45790 as auto-45E0F8B4-8DD7-3F14-9D08-6688B931CC3C (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:45820 on port 1883.
+1798252993: New client connected from 192.168.56.20:45820 as auto-21D5552A-C1E1-F75F-6B9B-92A7755C3B0D (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:45824 on port 1883.
+1798252993: New connection from 192.168.56.20:45804 on port 1883.
+1798252993: New client connected from 192.168.56.20:45804 as auto-4480E266-D941-ADC7-4664-8A042BC62F13 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:45824 as auto-41DF5024-1017-EEC6-3916-AABF77A9FAF6 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:45776 as auto-6AB772DE-59D0-6BE7-DD83-1A9A4A14F973 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:45834 on port 1883.
+1798252993: New client connected from 192.168.56.20:45834 as auto-87952374-3330-9DA3-5F06-BE907D69D618 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:45842 on port 1883.
+1798252993: New connection from 192.168.56.20:45844 on port 1883.
+1798252993: New connection from 192.168.56.20:45854 on port 1883.
+1798252993: New client connected from 192.168.56.20:45842 as auto-607F7CDB-AEE2-91FE-E96C-F67782CEF4EC (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:45868 on port 1883.
+1798252993: New client connected from 192.168.56.20:45854 as auto-371E8DFC-082D-665D-24B3-7B5E87B22BED (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:45880 on port 1883.
+1798252993: New connection from 192.168.56.20:45894 on port 1883.
+1798252993: New connection from 192.168.56.20:45910 on port 1883.
+1798252993: New connection from 192.168.56.20:45916 on port 1883.
+1798252993: New client connected from 192.168.56.20:45880 as auto-4EE55089-4461-A522-48CA-A07870000298 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:45868 as auto-2B9FE5EE-FA4E-E17E-8342-8B501B791F8C (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:45910 as auto-C12B7E8A-EF60-10AB-2C3E-BFBD8AF3B36A (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:45844 as auto-76F4CFC0-4F15-8F34-0B2B-6B351CDF14BC (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:45894 as auto-060D4573-618D-8133-6A3C-807CB37F2275 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:45916 as auto-4DBBFB25-C443-514C-EB9B-25B03A78F59C (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:45926 on port 1883.
+1798252993: New client connected from 192.168.56.20:45926 as auto-7833489C-29E7-8BA5-BF9A-0BD0CF768845 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:45928 on port 1883.
+1798252993: New connection from 192.168.56.20:45938 on port 1883.
+1798252993: New client connected from 192.168.56.20:45928 as auto-2AEFFFD7-7220-DFE8-1333-90AEE3037340 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:45946 on port 1883.
+1798252993: New client connected from 192.168.56.20:45938 as auto-F464E015-CFF9-D487-24E5-51C74F5FA7BF (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:45950 on port 1883.
+1798252993: New connection from 192.168.56.20:45964 on port 1883.
+1798252993: New client connected from 192.168.56.20:45964 as auto-E861502B-4F3E-F85F-1A9B-D7A8D4232C12 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:45968 on port 1883.
+1798252993: New client connected from 192.168.56.20:45968 as auto-BBB56D17-02CE-4CC5-12E4-8BBC61D48F59 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:45946 as auto-2282CB14-D79B-6165-47B5-601099B93298 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:45982 on port 1883.
+1798252993: New client connected from 192.168.56.20:45982 as auto-364F3DE8-8F97-C129-3314-801E205ADFEA (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:45950 as auto-DAD7741A-F61B-0FA9-9D46-22C26E231EFC (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:45984 on port 1883.
+1798252993: New client connected from 192.168.56.20:45984 as auto-DEA5A4AC-AB14-9B9D-CCCC-C7AA06C338E3 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:45992 on port 1883.
+1798252993: New client connected from 192.168.56.20:45992 as auto-DFF9A8E9-D8CD-8CEA-72A0-F51FD5F37E44 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46006 on port 1883.
+1798252993: New connection from 192.168.56.20:46014 on port 1883.
+1798252993: New connection from 192.168.56.20:46026 on port 1883.
+1798252993: New client connected from 192.168.56.20:46026 as auto-69AF49C4-7CFD-26AD-6ABB-D55305EC2E94 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46014 as auto-5ECE3122-CB57-E139-FAAA-AC41E4A8EB70 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46006 as auto-43B4A204-0B47-6BF5-12D8-8060F878A091 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46034 on port 1883.
+1798252993: New connection from 192.168.56.20:46038 on port 1883.
+1798252993: New client connected from 192.168.56.20:46034 as auto-B6B9C2FA-1282-1FBF-3D0E-80A5B61BF8DD (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46052 on port 1883.
+1798252993: New connection from 192.168.56.20:46062 on port 1883.
+1798252993: New connection from 192.168.56.20:46076 on port 1883.
+1798252993: New client connected from 192.168.56.20:46062 as auto-8FBD13EA-97E5-A81E-D574-C53E3DEDD746 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46052 as auto-C79C3EAB-03CA-620E-5921-45DEFDC48AB8 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46038 as auto-684883B5-0B8B-5AFA-8D31-421C8A8E0B7B (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46076 as auto-D42D0D80-6864-F2C0-60D4-CFD2EE4ADD3E (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46090 on port 1883.
+1798252993: New connection from 192.168.56.20:46106 on port 1883.
+1798252993: New client connected from 192.168.56.20:46106 as auto-86598783-DBF0-01F1-0227-F9D07563B702 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46090 as auto-70EDE3DB-2763-D4E1-ACB3-FD9D907824B5 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46110 on port 1883.
+1798252993: New client connected from 192.168.56.20:46110 as auto-B018FC95-87AC-EEF7-FC40-1A0A9F737328 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46116 on port 1883.
+1798252993: New connection from 192.168.56.20:46124 on port 1883.
+1798252993: New client connected from 192.168.56.20:46116 as auto-37B0A9FD-8F1B-1F12-5DD8-94AA81FE6AE7 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46124 as auto-6E354D2B-6866-1539-5E2B-7BE4584AA55D (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46140 on port 1883.
+1798252993: New client connected from 192.168.56.20:46140 as auto-4B896D1D-EE99-99D8-DB3B-78C12DB92E01 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46142 on port 1883.
+1798252993: New connection from 192.168.56.20:46150 on port 1883.
+1798252993: New client connected from 192.168.56.20:46150 as auto-02460452-09C9-6401-A9CB-BADCCF43CC60 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46164 on port 1883.
+1798252993: New connection from 192.168.56.20:46166 on port 1883.
+1798252993: New client connected from 192.168.56.20:46142 as auto-3F9473AC-5BBD-6BA2-3AD2-D30ADA6A2904 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46178 on port 1883.
+1798252993: New client connected from 192.168.56.20:46178 as auto-AEEBEC8B-2B7E-3A6A-B842-0F140FFDF952 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46164 as auto-533BD17C-97F0-C996-B9C6-C5AAC56CBAF0 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46166 as auto-6609BC6D-79A3-687B-4F45-1472EEEADCEE (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46184 on port 1883.
+1798252993: New connection from 192.168.56.20:46200 on port 1883.
+1798252993: New connection from 192.168.56.20:46206 on port 1883.
+1798252993: New client connected from 192.168.56.20:46184 as auto-7882BA99-29B7-D24B-9DBC-5DBF26524D1A (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46214 on port 1883.
+1798252993: New client connected from 192.168.56.20:46206 as auto-23FD6D99-E407-459F-689A-A308129241A8 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46220 on port 1883.
+1798252993: New connection from 192.168.56.20:46224 on port 1883.
+1798252993: New client connected from 192.168.56.20:46200 as auto-E0B2B1B0-10C9-63CD-7F29-EF0CD773C556 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46226 on port 1883.
+1798252993: New client connected from 192.168.56.20:46214 as auto-BC9D1E4C-5C95-F460-CFA1-4885985C1C10 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46228 on port 1883.
+1798252993: New client connected from 192.168.56.20:46226 as auto-8BBEE1D1-2B69-080F-C749-C010CAFF5194 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46244 on port 1883.
+1798252993: New client connected from 192.168.56.20:46224 as auto-A35BF21F-B4DC-31A6-FFBC-6E40BFA69F01 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46220 as auto-8B36B4F0-E617-7893-629E-F1472EED19BC (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46228 as auto-1D0A4253-F877-09AB-7B23-153BE88A73F5 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46244 as auto-968477E2-5265-1E1E-2673-24CC1E2672B4 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46252 on port 1883.
+1798252993: New client connected from 192.168.56.20:46252 as auto-DFDE1F6B-E5C2-12F8-5F08-711445B1539A (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46264 on port 1883.
+1798252993: New client connected from 192.168.56.20:46264 as auto-0B4DD265-D52F-88AE-069B-33CB7132DDF1 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46266 on port 1883.
+1798252993: New client connected from 192.168.56.20:46266 as auto-183F82B8-F4F7-9200-54B0-DF6EA8C9BA08 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46274 on port 1883.
+1798252993: New connection from 192.168.56.20:46280 on port 1883.
+1798252993: New client connected from 192.168.56.20:46274 as auto-488539B2-D5B3-59D8-48D3-26C4DABB45CE (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46280 as auto-86D5FA98-A7C7-F18F-8F8D-B839F82A1E26 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46282 on port 1883.
+1798252993: New client connected from 192.168.56.20:46282 as auto-2A1AA07F-DF41-2846-3B0E-9433667D82F5 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46294 on port 1883.
+1798252993: New client connected from 192.168.56.20:46294 as auto-6856CD0A-09E6-DB47-50D0-54004A4DA21A (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46302 on port 1883.
+1798252993: New client connected from 192.168.56.20:46302 as auto-67799A64-508A-55FB-1F02-C760B628A6E5 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46304 on port 1883.
+1798252993: New client connected from 192.168.56.20:46304 as auto-BC8099B2-9600-533F-5BE8-FD503BF52821 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46320 on port 1883.
+1798252993: New connection from 192.168.56.20:46324 on port 1883.
+1798252993: New connection from 192.168.56.20:46328 on port 1883.
+1798252993: New connection from 192.168.56.30:32924 on port 1883.
+1798252993: New client connected from 192.168.56.30:32924 as auto-F2CD4FD3-7091-584F-06C2-8D489539CA40 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46324 as auto-1BA4473D-8EFD-D34E-49F7-B99D6EE96320 (p2, c1, k60).
+1798252993: Client auto-F2CD4FD3-7091-584F-06C2-8D489539CA40 disconnected.
+1798252993: New client connected from 192.168.56.20:46320 as auto-D90FCE21-615F-880E-04B5-670003325055 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46338 on port 1883.
+1798252993: New client connected from 192.168.56.20:46338 as auto-8B9AE2C2-812C-DE23-30BA-F709CD106AA7 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46342 on port 1883.
+1798252993: New connection from 192.168.56.20:46346 on port 1883.
+1798252993: New client connected from 192.168.56.20:46342 as auto-2C92FD0B-4066-E8BC-7886-ACF463C7702C (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46346 as auto-E96972CF-5596-CEEF-1719-D3B15AC25500 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46328 as auto-22C09A75-B324-C136-A15F-6052C2163237 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46360 on port 1883.
+1798252993: New client connected from 192.168.56.20:46360 as auto-9DF10D47-778E-BB6D-2B34-4CE280EBB800 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46374 on port 1883.
+1798252993: New connection from 192.168.56.20:46390 on port 1883.
+1798252993: New client connected from 192.168.56.20:46374 as auto-37D7549B-415B-11F7-932E-81D16099D7DC (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46390 as auto-B639519B-0E19-E448-2AD6-82614FF24F5E (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46396 on port 1883.
+1798252993: New connection from 192.168.56.20:46402 on port 1883.
+1798252993: New client connected from 192.168.56.20:46402 as auto-5DA7915C-1EE1-3872-32DA-A2DF35495317 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46396 as auto-5DAB0545-7F5C-9728-6F79-57AF2DC50954 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46406 on port 1883.
+1798252993: New client connected from 192.168.56.20:46406 as auto-F6AF6095-EAA1-A8BE-C990-0040D081DB4C (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46416 on port 1883.
+1798252993: New client connected from 192.168.56.20:46416 as auto-0DD562F4-7034-9BB0-06DA-A64B00F1D26D (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46424 on port 1883.
+1798252993: New connection from 192.168.56.20:46428 on port 1883.
+1798252993: New client connected from 192.168.56.20:46424 as auto-5930F9D1-2AD3-B593-7E56-DFD903922C27 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46438 on port 1883.
+1798252993: New connection from 192.168.56.20:46444 on port 1883.
+1798252993: New client connected from 192.168.56.20:46444 as auto-A849AD3F-1629-918D-3F4E-97579DD75BAA (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46438 as auto-9569A068-8A88-7D39-BF5A-AD1A79F60A04 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46454 on port 1883.
+1798252993: New client connected from 192.168.56.20:46454 as auto-D5083E80-B04F-05E5-9F7B-A8631586070B (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46428 as auto-BCC318C3-23A6-9760-CBE2-6AB53B2BCAF4 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46472 on port 1883.
+1798252993: New connection from 192.168.56.20:46460 on port 1883.
+1798252993: New client connected from 192.168.56.20:46472 as auto-0AF27431-882B-7B07-61A0-A603636F967D (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46460 as auto-698D4022-EBE3-BD7A-23CF-A4040EA3A64E (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46476 on port 1883.
+1798252993: New client connected from 192.168.56.20:46476 as auto-BB6FEC70-3EB0-A0B2-09BA-659A7A4A199D (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46480 on port 1883.
+1798252993: New connection from 192.168.56.20:46482 on port 1883.
+1798252993: New client connected from 192.168.56.20:46480 as auto-04341C0B-8219-7C47-287C-BB3221C3C539 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46482 as auto-BF0588D7-984A-1444-0119-F59CE00B0A57 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46486 on port 1883.
+1798252993: New client connected from 192.168.56.20:46486 as auto-CDD17D19-A45E-7DD5-A665-AC9D87331714 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46498 on port 1883.
+1798252993: New client connected from 192.168.56.20:46498 as auto-13BB04F6-B5DE-13E2-5F5C-EBE0C135188B (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46514 on port 1883.
+1798252993: New client connected from 192.168.56.20:46514 as auto-B968D032-86E8-1AF3-1814-EBB69D1C88BA (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46524 on port 1883.
+1798252993: New connection from 192.168.56.20:46528 on port 1883.
+1798252993: New client connected from 192.168.56.20:46528 as auto-70B317A4-AF10-02C3-81F2-9558142B024F (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46524 as auto-2E8414B3-6267-3857-619D-CC80B6E10B0F (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46534 on port 1883.
+1798252993: New client connected from 192.168.56.20:46534 as auto-7C5E1392-A51B-E307-68D1-3F26F4B15471 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46548 on port 1883.
+1798252993: New connection from 192.168.56.20:46552 on port 1883.
+1798252993: New client connected from 192.168.56.20:46548 as auto-59D4F9AF-92E9-D9FD-B803-32FE84D16C55 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46552 as auto-C7C138F7-CBB9-F120-5BB7-132DA73DE579 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46560 on port 1883.
+1798252993: New client connected from 192.168.56.20:46560 as auto-E6B32E75-2A25-7ABD-9550-61D9060935C6 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46576 on port 1883.
+1798252993: New client connected from 192.168.56.20:46576 as auto-623497AD-1410-D2B4-24C3-E9775FAE9960 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46582 on port 1883.
+1798252993: New connection from 192.168.56.20:46596 on port 1883.
+1798252993: New client connected from 192.168.56.20:46582 as auto-641D41A8-EE8A-C801-98D6-E1DA5981166C (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46596 as auto-3F909673-FE85-3C75-7573-F759A7115776 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46604 on port 1883.
+1798252993: New client connected from 192.168.56.20:46604 as auto-F4D65AF3-FCCD-BE52-E7F9-434C4C09D491 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46610 on port 1883.
+1798252993: New client connected from 192.168.56.20:46610 as auto-7C287D2D-D151-993C-4F33-AD2BFB9D1818 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46612 on port 1883.
+1798252993: New client connected from 192.168.56.20:46612 as auto-7951C08D-8C7C-9A11-6046-ED10AE383A1B (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46614 on port 1883.
+1798252993: New connection from 192.168.56.20:46622 on port 1883.
+1798252993: New client connected from 192.168.56.20:46614 as auto-FA9476AF-FD46-1C31-4568-9904FC86CCDC (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46622 as auto-49F91E68-1762-3CF1-21E8-5A290346E872 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46630 on port 1883.
+1798252993: New client connected from 192.168.56.20:46630 as auto-3FB28BFD-52FD-D005-95EA-86091B59E7CF (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46644 on port 1883.
+1798252993: New client connected from 192.168.56.20:46644 as auto-AF780D7F-D7D8-B968-5DD0-6DF1E56AF174 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46648 on port 1883.
+1798252993: New client connected from 192.168.56.20:46648 as auto-01BE3E84-830C-69B4-AF46-E1AE76EFFFB2 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46652 on port 1883.
+1798252993: New client connected from 192.168.56.20:46652 as auto-9BA77071-6FD0-C6F3-0F03-6C08C14B9728 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46654 on port 1883.
+1798252993: New client connected from 192.168.56.20:46654 as auto-E5EA029D-2AE5-B869-9C12-DAEA01A4C423 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46664 on port 1883.
+1798252993: New client connected from 192.168.56.20:46664 as auto-D3EEA808-F814-FF33-6A6B-5C3FFD74F5F2 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46666 on port 1883.
+1798252993: New connection from 192.168.56.20:46676 on port 1883.
+1798252993: New client connected from 192.168.56.20:46676 as auto-20FDE0C0-6D12-A2F0-9FA8-C0D81BECBE11 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46666 as auto-5ACEDA0A-6145-542B-2BD8-B67CFB40A7B2 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46688 on port 1883.
+1798252993: New connection from 192.168.56.20:46690 on port 1883.
+1798252993: New client connected from 192.168.56.20:46688 as auto-15BB478F-D310-55FC-41F5-A572B91A8F9D (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46706 on port 1883.
+1798252993: New client connected from 192.168.56.20:46690 as auto-CA74BB2F-C65A-2B9A-FA83-54CE7ED100C3 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46708 on port 1883.
+1798252993: New client connected from 192.168.56.20:46708 as auto-9A379320-F36F-0C5D-9698-DD7211A4455A (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46706 as auto-AA5AD9F3-A607-3AF0-4094-007B9522978E (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46712 on port 1883.
+1798252993: New client connected from 192.168.56.20:46712 as auto-9666CFA0-39A6-02B0-0106-AA4524A13C16 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46700 on port 1883.
+1798252993: New client connected from 192.168.56.20:46700 as auto-73DF5404-856C-68C3-FD0E-5CC36356A88D (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46724 on port 1883.
+1798252993: New connection from 192.168.56.20:46726 on port 1883.
+1798252993: New connection from 192.168.56.20:46738 on port 1883.
+1798252993: New connection from 192.168.56.20:46752 on port 1883.
+1798252993: New connection from 192.168.56.20:46758 on port 1883.
+1798252993: New client connected from 192.168.56.20:46724 as auto-46DFAAC1-CC44-9ACF-9717-842DE3A81341 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46752 as auto-1EC825B8-290A-83AD-A6A7-969396E8B968 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46758 as auto-06BB4533-42DD-F37D-A6F3-4DE7BE2D42DA (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46726 as auto-559D0404-CD80-C33E-CED9-322F8E795415 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46762 on port 1883.
+1798252993: New client connected from 192.168.56.20:46738 as auto-957D1993-3F85-5446-1FA7-3900CF1039B0 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46772 on port 1883.
+1798252993: New client connected from 192.168.56.20:46772 as auto-B8D247EC-BBCB-5321-FA3F-6EFCDCDBF2A4 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46762 as auto-A2A696B5-E918-7994-DC91-4932D4D71371 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46786 on port 1883.
+1798252993: New client connected from 192.168.56.20:46786 as auto-8A2FD5BE-950E-8560-B428-A8141870069A (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46816 on port 1883.
+1798252993: New connection from 192.168.56.20:46802 on port 1883.
+1798252993: New connection from 192.168.56.20:46824 on port 1883.
+1798252993: New connection from 192.168.56.20:46830 on port 1883.
+1798252993: New client connected from 192.168.56.20:46802 as auto-C8574D8A-170B-E03F-76AE-0C943FE67928 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46816 as auto-E8E5CB01-A2EE-A694-87EA-13084B1FF67B (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46838 on port 1883.
+1798252993: New client connected from 192.168.56.20:46830 as auto-033506C9-1273-AC74-343A-F8957B4B15B4 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46842 on port 1883.
+1798252993: New client connected from 192.168.56.20:46842 as auto-0C89AF9F-BC2D-7A64-76B4-77D17D6DA82D (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46858 on port 1883.
+1798252993: New client connected from 192.168.56.20:46838 as auto-5B226A3D-C2FF-12B8-F1B8-DA0C13DE63AA (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46862 on port 1883.
+1798252993: New client connected from 192.168.56.20:46824 as auto-9EEF1474-BEAF-EEA9-4E6E-7F366AA20EE4 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46864 on port 1883.
+1798252993: New client connected from 192.168.56.20:46862 as auto-8C54BC65-9FE7-2804-37C3-60F3BC254F26 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46864 as auto-9A4FAC73-8925-FF91-19B3-6E94D27CC71B (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46858 as auto-73B96F7D-38CF-2374-C742-FBB561B2D6AD (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46874 on port 1883.
+1798252993: New connection from 192.168.56.20:46890 on port 1883.
+1798252993: New client connected from 192.168.56.20:46874 as auto-CFC5BE98-D3AF-C08C-500E-19729302B62A (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46890 as auto-35F54A21-5922-B789-AB48-F661EC4F821C (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46896 on port 1883.
+1798252993: New client connected from 192.168.56.20:46896 as auto-30BD19E8-789F-7466-2A25-46C5FFE6B597 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46912 on port 1883.
+1798252993: New connection from 192.168.56.20:46928 on port 1883.
+1798252993: New connection from 192.168.56.20:46934 on port 1883.
+1798252993: New connection from 192.168.56.20:46944 on port 1883.
+1798252993: New client connected from 192.168.56.20:46934 as auto-E6D22FF1-C8EB-DC63-7FB6-5CE1974C8F20 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46962 on port 1883.
+1798252993: New client connected from 192.168.56.20:46944 as auto-F2454308-EF45-EB22-7C54-0F1491219CF7 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46964 on port 1883.
+1798252993: New client connected from 192.168.56.20:46912 as auto-9D3CF51A-BA10-B995-156B-816B4A84287E (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46928 as auto-AB15E824-5C5D-7A78-4E57-FC6B8DF67170 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46964 as auto-54D1A4ED-C623-2415-1DE0-48FDF3C74B39 (p2, c1, k60).
+1798252993: New client connected from 192.168.56.20:46962 as auto-453E47D9-5DD8-C474-8E99-B8F67E2F11D4 (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46978 on port 1883.
+1798252993: New client connected from 192.168.56.20:46978 as auto-59E1603E-63A4-1198-5524-9951673978ED (p2, c1, k60).
+1798252993: New connection from 192.168.56.20:46958 on port 1883.
+1798252993: New client connected from 192.168.56.20:46958 as auto-E0069151-3F93-F528-25B6-63261DDE29A6 (p2, c1, k60).
+1798252994: New connection from 192.168.56.30:32932 on port 1883.
+1798252994: New client connected from 192.168.56.30:32932 as auto-24F7CDE4-EE80-AD0C-ECF5-06A47C63FDD4 (p2, c1, k60).
+1798252994: Client auto-24F7CDE4-EE80-AD0C-ECF5-06A47C63FDD4 disconnected.
+1798252995: New connection from 192.168.56.30:58926 on port 1883.
+1798252995: New client connected from 192.168.56.30:58926 as auto-E29D9893-4ECB-A3FB-3171-A1E38AECB7A6 (p2, c1, k60).
+1798252995: Client auto-E29D9893-4ECB-A3FB-3171-A1E38AECB7A6 disconnected.
+1798252996: New connection from 192.168.56.30:58936 on port 1883.
+1798252996: New client connected from 192.168.56.30:58936 as auto-FC8E6B1B-40A2-0BA1-DBE4-731216262D66 (p2, c1, k60).
+1798252996: Client auto-FC8E6B1B-40A2-0BA1-DBE4-731216262D66 disconnected.
+1798252997: New connection from 192.168.56.30:58944 on port 1883.
+1798252997: New client connected from 192.168.56.30:58944 as auto-0F2DB90E-7EB8-036C-07C9-46CDD4E9278B (p2, c1, k60).
+1798252997: Client auto-0F2DB90E-7EB8-036C-07C9-46CDD4E9278B disconnected.
+1798252998: New connection from 192.168.56.30:58956 on port 1883.
+1798252998: New client connected from 192.168.56.30:58956 as auto-3601F603-ECE9-BB36-2796-9BB3DD6D54B6 (p2, c1, k60).
+1798252998: Client auto-3601F603-ECE9-BB36-2796-9BB3DD6D54B6 disconnected.
+1798252999: New connection from 192.168.56.30:58972 on port 1883.
+1798252999: New client connected from 192.168.56.30:58972 as auto-B22B61E2-1A19-A784-741D-3D2B5C773264 (p2, c1, k60).
+1798252999: Client auto-B22B61E2-1A19-A784-741D-3D2B5C773264 disconnected.
+1798253000: New connection from 192.168.56.30:58980 on port 1883.
+1798253000: New client connected from 192.168.56.30:58980 as auto-0B90077D-8BDA-301B-1DC7-CD11B68489FB (p2, c1, k60).
+1798253000: Client auto-0B90077D-8BDA-301B-1DC7-CD11B68489FB disconnected.
+1798253001: New connection from 192.168.56.30:58996 on port 1883.
+1798253001: New client connected from 192.168.56.30:58996 as auto-1B24AEEC-751B-3453-20E1-BE441ADCAB40 (p2, c1, k60).
+1798253001: Client auto-1B24AEEC-751B-3453-20E1-BE441ADCAB40 disconnected.
+1798253002: New connection from 192.168.56.30:59006 on port 1883.
+1798253002: New client connected from 192.168.56.30:59006 as auto-C8C552C7-F112-D9C5-4E89-D705C7B30C0C (p2, c1, k60).
+1798253002: Client auto-C8C552C7-F112-D9C5-4E89-D705C7B30C0C disconnected.
+1798253003: New connection from 192.168.56.30:59022 on port 1883.
+1798253003: New client connected from 192.168.56.30:59022 as auto-BC2253BD-43D4-7759-BAEC-AE020152EA34 (p2, c1, k60).
+1798253003: Client auto-BC2253BD-43D4-7759-BAEC-AE020152EA34 disconnected.
+1798253004: New connection from 192.168.56.30:59872 on port 1883.
+1798253004: New client connected from 192.168.56.30:59872 as auto-C7B4E08B-32B2-3CA0-0833-0A8297362F36 (p2, c1, k60).
+1798253004: Client auto-C7B4E08B-32B2-3CA0-0833-0A8297362F36 disconnected.
+1798253005: New connection from 192.168.56.30:59882 on port 1883.
+1798253005: New client connected from 192.168.56.30:59882 as auto-202F5CE1-3A9B-E2A1-F294-FB0744EC6EEC (p2, c1, k60).
+1798253005: Client auto-202F5CE1-3A9B-E2A1-F294-FB0744EC6EEC disconnected.
+1798253006: New connection from 192.168.56.30:59896 on port 1883.
+1798253006: New client connected from 192.168.56.30:59896 as auto-49B09201-C16D-A6A1-F3BB-88EA5D7ABB92 (p2, c1, k60).
+1798253006: Client auto-49B09201-C16D-A6A1-F3BB-88EA5D7ABB92 disconnected.
+1798253007: New connection from 192.168.56.30:59908 on port 1883.
+1798253007: New client connected from 192.168.56.30:59908 as auto-1EA611AD-AE80-850F-3E37-45AE9F876BA9 (p2, c1, k60).
+1798253007: Client auto-1EA611AD-AE80-850F-3E37-45AE9F876BA9 disconnected.
+1798253009: New connection from 192.168.56.30:59924 on port 1883.
+1798253009: New client connected from 192.168.56.30:59924 as auto-C0FB0542-79D7-11DC-E7E1-F126A8896C5E (p2, c1, k60).
+1798253009: Client auto-C0FB0542-79D7-11DC-E7E1-F126A8896C5E disconnected.
+1798253010: New connection from 192.168.56.30:59928 on port 1883.
+1798253010: New client connected from 192.168.56.30:59928 as auto-8247C49B-DCEF-E27F-5A36-91FD20758619 (p2, c1, k60).
+1798253010: Client auto-8247C49B-DCEF-E27F-5A36-91FD20758619 disconnected.
+1798253011: New connection from 192.168.56.30:59944 on port 1883.
+1798253011: New client connected from 192.168.56.30:59944 as auto-61787C5D-6A09-407E-E380-0A7EBBE6ACBC (p2, c1, k60).
+1798253011: Client auto-61787C5D-6A09-407E-E380-0A7EBBE6ACBC disconnected.
+1798253012: New connection from 192.168.56.30:59950 on port 1883.
+1798253012: New client connected from 192.168.56.30:59950 as auto-4B7B197A-E01D-3825-D9E1-159387449453 (p2, c1, k60).
+1798253012: Client auto-4B7B197A-E01D-3825-D9E1-159387449453 disconnected.
+1798253013: New connection from 192.168.56.30:59960 on port 1883.
+1798253013: New client connected from 192.168.56.30:59960 as auto-88E2CE1B-639B-CFB1-EB41-9FBDCBB4BDA3 (p2, c1, k60).
+1798253013: Client auto-88E2CE1B-639B-CFB1-EB41-9FBDCBB4BDA3 disconnected.
+1798253014: New connection from 192.168.56.30:59964 on port 1883.
+1798253014: New client connected from 192.168.56.30:59964 as auto-FBD77A46-1E00-63ED-5697-6CC5781C9088 (p2, c1, k60).
+1798253014: Client auto-FBD77A46-1E00-63ED-5697-6CC5781C9088 disconnected.
+1798253015: New connection from 192.168.56.30:56820 on port 1883.
+1798253015: New client connected from 192.168.56.30:56820 as auto-3B55E94C-DC93-9C3F-9906-E8AAE19243C8 (p2, c1, k60).
+1798253015: Client auto-3B55E94C-DC93-9C3F-9906-E8AAE19243C8 disconnected.
+1798253016: New connection from 192.168.56.30:56836 on port 1883.
+1798253016: New client connected from 192.168.56.30:56836 as auto-FD2C2648-2BF2-C2C0-3684-1DFD28CFB292 (p2, c1, k60).
+1798253016: Client auto-FD2C2648-2BF2-C2C0-3684-1DFD28CFB292 disconnected.
+1798253017: New connection from 192.168.56.30:56850 on port 1883.
+1798253017: New client connected from 192.168.56.30:56850 as auto-5A461DE3-37CC-231B-2AEC-1C260D07066A (p2, c1, k60).
+1798253017: Client auto-5A461DE3-37CC-231B-2AEC-1C260D07066A disconnected.
+1798253018: New connection from 192.168.56.30:56858 on port 1883.
+1798253018: New client connected from 192.168.56.30:56858 as auto-E8CA75EE-976E-7E47-1218-6B996B3F9976 (p2, c1, k60).
+1798253018: Client auto-E8CA75EE-976E-7E47-1218-6B996B3F9976 disconnected.
+1798253019: New connection from 192.168.56.30:56862 on port 1883.
+1798253019: New client connected from 192.168.56.30:56862 as auto-F7F5CB1F-045B-A8EB-3FFF-EEAFF283DB1D (p2, c1, k60).
+1798253019: Client auto-F7F5CB1F-045B-A8EB-3FFF-EEAFF283DB1D disconnected.
+1798253020: New connection from 192.168.56.30:56874 on port 1883.
+1798253020: New client connected from 192.168.56.30:56874 as auto-4B1F8283-6D6F-3BF6-B99D-38E4A8D3FED4 (p2, c1, k60).
+1798253020: Client auto-4B1F8283-6D6F-3BF6-B99D-38E4A8D3FED4 disconnected.
+1798253021: New connection from 192.168.56.30:56880 on port 1883.
+1798253021: New client connected from 192.168.56.30:56880 as auto-C63904EB-CBD6-C65B-3DC3-AD60431C5417 (p2, c1, k60).
+1798253021: Client auto-C63904EB-CBD6-C65B-3DC3-AD60431C5417 disconnected.
+1798253022: New connection from 192.168.56.30:56882 on port 1883.
+1798253022: New client connected from 192.168.56.30:56882 as auto-2405B9E2-ECC4-0903-C910-C0F4FCD06FE3 (p2, c1, k60).
+1798253022: Client auto-2405B9E2-ECC4-0903-C910-C0F4FCD06FE3 disconnected.
+1798253023: New connection from 192.168.56.30:56886 on port 1883.
+1798253023: New client connected from 192.168.56.30:56886 as auto-77F3ABC7-D857-1DB5-A5E0-EC73958ADCDF (p2, c1, k60).
+1798253023: Client auto-77F3ABC7-D857-1DB5-A5E0-EC73958ADCDF disconnected.
+1798253024: New connection from 192.168.56.30:50020 on port 1883.
+1798253024: New client connected from 192.168.56.30:50020 as auto-784D8694-7A47-039E-A526-19A3AFEB53C8 (p2, c1, k60).
+1798253024: Client auto-784D8694-7A47-039E-A526-19A3AFEB53C8 disconnected.
+1798253025: New connection from 192.168.56.30:50022 on port 1883.
+1798253025: New client connected from 192.168.56.30:50022 as auto-16EC4B1B-26BC-D416-B6A1-DC090B2EF817 (p2, c1, k60).
+1798253025: Client auto-16EC4B1B-26BC-D416-B6A1-DC090B2EF817 disconnected.
+1798253026: New connection from 192.168.56.30:50026 on port 1883.
+1798253026: New client connected from 192.168.56.30:50026 as auto-4CA718E8-CAC9-4E66-5A32-1BD4298871E8 (p2, c1, k60).
+1798253026: Client auto-4CA718E8-CAC9-4E66-5A32-1BD4298871E8 disconnected.
+1798253027: New connection from 192.168.56.30:50038 on port 1883.
+1798253027: New client connected from 192.168.56.30:50038 as auto-FDCB57FB-E3CD-3E27-2431-42BF1B810E5A (p2, c1, k60).
+1798253027: Client auto-FDCB57FB-E3CD-3E27-2431-42BF1B810E5A disconnected.
+1798253028: New connection from 192.168.56.30:50046 on port 1883.
+1798253028: New client connected from 192.168.56.30:50046 as auto-380C0BC4-34EC-29DA-306E-77CB94727FA9 (p2, c1, k60).
+1798253028: Client auto-380C0BC4-34EC-29DA-306E-77CB94727FA9 disconnected.
+1798253030: New connection from 192.168.56.30:50058 on port 1883.
+1798253030: New client connected from 192.168.56.30:50058 as auto-410F1F89-2663-E2B7-B514-79A2FE893527 (p2, c1, k60).
+1798253030: Client auto-410F1F89-2663-E2B7-B514-79A2FE893527 disconnected.
+1798253031: New connection from 192.168.56.30:50064 on port 1883.
+1798253031: New client connected from 192.168.56.30:50064 as auto-644DC65B-F86D-EF2D-DF87-52AEF33721AC (p2, c1, k60).
+1798253031: Client auto-644DC65B-F86D-EF2D-DF87-52AEF33721AC disconnected.
+1798253032: New connection from 192.168.56.30:50066 on port 1883.
+1798253032: New client connected from 192.168.56.30:50066 as auto-5A384285-C2AA-BB24-93B2-6DDD1D2D4640 (p2, c1, k60).
+1798253032: Client auto-5A384285-C2AA-BB24-93B2-6DDD1D2D4640 disconnected.
+1798253033: New connection from 192.168.56.30:50070 on port 1883.
+1798253033: New client connected from 192.168.56.30:50070 as auto-93D9D2AC-1B68-68C5-791A-237812FDF6F1 (p2, c1, k60).
+1798253033: Client auto-93D9D2AC-1B68-68C5-791A-237812FDF6F1 disconnected.
+1798253034: New connection from 192.168.56.30:40344 on port 1883.
+1798253034: New client connected from 192.168.56.30:40344 as auto-49CF780E-B7AD-2A0B-BCEB-A0ECB0ACE92D (p2, c1, k60).
+1798253034: Client auto-49CF780E-B7AD-2A0B-BCEB-A0ECB0ACE92D disconnected.
+1798253035: New connection from 192.168.56.30:40356 on port 1883.
+1798253035: New client connected from 192.168.56.30:40356 as auto-F092119E-2B84-4A3D-B4A2-6BE911EBA6B4 (p2, c1, k60).
+1798253035: Client auto-F092119E-2B84-4A3D-B4A2-6BE911EBA6B4 disconnected.
+1798253036: New connection from 192.168.56.30:40368 on port 1883.
+1798253036: New client connected from 192.168.56.30:40368 as auto-7F02BA4A-E5D2-7E26-DC1F-A86BCC9865AF (p2, c1, k60).
+1798253036: Client auto-7F02BA4A-E5D2-7E26-DC1F-A86BCC9865AF disconnected.
+1798253038: New connection from 192.168.56.30:40380 on port 1883.
+1798253038: New client connected from 192.168.56.30:40380 as auto-3F21E887-278E-8EF9-FF66-FAB76A1589AF (p2, c1, k60).
+1798253038: Client auto-3F21E887-278E-8EF9-FF66-FAB76A1589AF disconnected.
+1798253039: New connection from 192.168.56.30:40386 on port 1883.
+1798253039: New client connected from 192.168.56.30:40386 as auto-D4683F56-95BF-8CBF-B788-049D91467991 (p2, c1, k60).
+1798253039: Client auto-D4683F56-95BF-8CBF-B788-049D91467991 disconnected.
+1798253040: New connection from 192.168.56.30:40398 on port 1883.
+1798253040: New client connected from 192.168.56.30:40398 as auto-F9E68923-280A-CB81-7D44-EFDC2C1B1F21 (p2, c1, k60).
+1798253040: Client auto-F9E68923-280A-CB81-7D44-EFDC2C1B1F21 disconnected.
+1798253041: New connection from 192.168.56.30:40404 on port 1883.
+1798253041: New client connected from 192.168.56.30:40404 as auto-5D50825A-FA24-A757-D4F6-1C1E6500D3C2 (p2, c1, k60).
+1798253041: Client auto-5D50825A-FA24-A757-D4F6-1C1E6500D3C2 disconnected.
+1798253042: New connection from 192.168.56.30:40420 on port 1883.
+1798253042: New client connected from 192.168.56.30:40420 as auto-8102325F-1CF3-5E81-AEC0-531C8CB4CFD6 (p2, c1, k60).
+1798253042: Client auto-8102325F-1CF3-5E81-AEC0-531C8CB4CFD6 disconnected.
+1798253043: New connection from 192.168.56.30:40430 on port 1883.
+1798253043: New client connected from 192.168.56.30:40430 as auto-F11F228E-6956-5F3E-834B-E6E84329A5EB (p2, c1, k60).
+1798253043: Client auto-F11F228E-6956-5F3E-834B-E6E84329A5EB disconnected.
+1798253044: New connection from 192.168.56.30:40446 on port 1883.
+1798253044: New client connected from 192.168.56.30:40446 as auto-5FFAB28A-17A4-7458-75B1-4797D677D349 (p2, c1, k60).
+1798253044: Client auto-5FFAB28A-17A4-7458-75B1-4797D677D349 disconnected.
+1798253045: New connection from 192.168.56.30:59942 on port 1883.
+1798253045: New client connected from 192.168.56.30:59942 as auto-021336EB-8AEB-530C-071F-9B0B6F7557D0 (p2, c1, k60).
+1798253045: Client auto-021336EB-8AEB-530C-071F-9B0B6F7557D0 disconnected.
+1798253046: New connection from 192.168.56.30:59956 on port 1883.
+1798253046: New client connected from 192.168.56.30:59956 as auto-A5758F56-B716-3DE2-54DA-6FCA9469A606 (p2, c1, k60).
+1798253046: Client auto-A5758F56-B716-3DE2-54DA-6FCA9469A606 disconnected.
+1798253047: New connection from 192.168.56.30:59966 on port 1883.
+1798253047: New client connected from 192.168.56.30:59966 as auto-78382EF7-D9F7-7F7C-8088-225650AF4B38 (p2, c1, k60).
+1798253047: Client auto-78382EF7-D9F7-7F7C-8088-225650AF4B38 disconnected.
+1798253048: New connection from 192.168.56.30:59980 on port 1883.
+1798253048: New client connected from 192.168.56.30:59980 as auto-20BC4642-5C16-7E32-01C1-4A498C9A16F9 (p2, c1, k60).
+1798253048: Client auto-20BC4642-5C16-7E32-01C1-4A498C9A16F9 disconnected.
+1798253049: New connection from 192.168.56.30:59982 on port 1883.
+1798253049: New client connected from 192.168.56.30:59982 as auto-D1748F04-2EE1-797A-9830-68CD11095198 (p2, c1, k60).
+1798253049: Client auto-D1748F04-2EE1-797A-9830-68CD11095198 disconnected.
+1798253050: New connection from 192.168.56.30:59988 on port 1883.
+1798253050: New client connected from 192.168.56.30:59988 as auto-DACD3F10-E2AD-501F-295C-33CEB8D84805 (p2, c1, k60).
+1798253050: Client auto-DACD3F10-E2AD-501F-295C-33CEB8D84805 disconnected.
+1798253051: New connection from 192.168.56.30:59990 on port 1883.
+1798253051: New client connected from 192.168.56.30:59990 as auto-9BB7E0AD-45EC-2828-58C5-8DFAC577AD46 (p2, c1, k60).
+1798253051: Client auto-9BB7E0AD-45EC-2828-58C5-8DFAC577AD46 disconnected.
+1798253052: New connection from 192.168.56.30:60000 on port 1883.
+1798253052: New client connected from 192.168.56.30:60000 as auto-5F1F7ECB-A857-3107-DAD1-92F0450623FA (p2, c1, k60).
+1798253052: Client auto-5F1F7ECB-A857-3107-DAD1-92F0450623FA disconnected.
+1798253053: New connection from 192.168.56.30:60006 on port 1883.
+1798253053: New client connected from 192.168.56.30:60006 as auto-B990591E-CA12-4958-AF30-9006DFDD0BE1 (p2, c1, k60).
+1798253053: Client auto-B990591E-CA12-4958-AF30-9006DFDD0BE1 disconnected.
+1798253053: Client auto-291BA6DA-8A07-E9AF-D971-B65F677E6F2D disconnected.
+1798253053: Client auto-1AFF119E-334F-B522-0F8D-89D01FA8576B disconnected.
+1798253053: Client auto-8B512C90-67DE-35E4-2295-2D71855724F6 disconnected.
+1798253053: Client auto-3D4C3147-1AF9-6D92-F49A-3217E55C163F disconnected.
+1798253053: Client auto-122BAD87-1C8C-6317-D2D1-6558ECBF1B9B disconnected.
+1798253053: Client auto-ED82B3C0-5172-1CFE-D93C-B24A1DDAA3DF disconnected.
+1798253053: Client auto-DC7115EC-08C0-2D72-131B-7E983AEB527A disconnected.
+1798253053: Client auto-44FE7BF1-C09C-461D-0150-D2C7689EAC5F disconnected.
+1798253053: Client auto-2781A397-0EE3-67D2-DD02-32127EBB6F56 disconnected.
+1798253053: Client auto-B37D7F0F-19C1-2197-C1B9-E17CF78B7852 disconnected.
+1798253053: Client auto-42EC4D2A-4B30-4584-A59C-AB9241E5A062 disconnected.
+1798253053: Client auto-AEAF40AF-E7CA-9161-6C32-7DE3C62C29BA disconnected.
+1798253053: Client auto-7D55A93B-2B1D-A7BC-252F-19C31394EB4E disconnected.
+1798253053: Client auto-FE5F528C-739E-007A-1844-BB9DACDFCAE4 disconnected.
+1798253053: Client auto-B9A9274B-D57B-187F-6259-3E91F4563B89 disconnected.
+1798253053: Client auto-CCA6DDE1-7D56-7456-7E4A-760367F01C33 disconnected.
+1798253053: Client auto-F03D1FEC-43F2-76AE-7FDB-9C180C1B21EF disconnected.
+1798253053: Client auto-9C776986-26D1-4E2C-180F-F1E12F7D0561 disconnected.
+1798253053: Client auto-47F6A13B-0B85-EF4A-D108-C42DC9C5A703 disconnected.
+1798253053: Client auto-287FEA84-A38C-2EAB-141E-CC376009660C disconnected.
+1798253053: Client auto-17564E07-2E65-46E0-B932-DAF1A7BF9720 disconnected.
+1798253053: Client auto-55FD5D39-46B2-E4E5-0045-CE95F3F66DF6 disconnected.
+1798253053: Client auto-2A28AE04-05C0-0FE5-78E8-5829449CD299 disconnected.
+1798253053: Client auto-D3103317-078C-B440-32E0-08E9FFB1049B disconnected.
+1798253053: Client auto-35952D34-FA13-A300-BB25-5434EFF24E1E disconnected.
+1798253053: Client auto-681C3CC2-5D7E-14DD-EE7C-478C0843604B disconnected.
+1798253053: Client auto-494550C5-ACD9-C0E0-6D3A-85AC21A6635C disconnected.
+1798253053: Client auto-328A0E24-6D1A-9409-81AA-1CB992C4793E disconnected.
+1798253053: Client auto-348C764A-51D5-8FBE-9EF7-5D3BA331FDC2 disconnected.
+1798253053: Client auto-29A906F5-C947-2280-CD67-56B1C6CB275A disconnected.
+1798253053: Client auto-E88DE259-7BEF-7111-2E4B-876D331D4BCE disconnected.
+1798253053: Client auto-9357302D-AD7B-31FC-D210-E4AE72282F51 disconnected.
+1798253053: Client auto-6E21C976-84BF-9624-7C5E-6941B83B950D disconnected.
+1798253053: Client auto-1FFB193B-0EDB-3F76-3F7D-A92240149F20 disconnected.
+1798253053: Client auto-4FF260F9-5C9F-859C-9866-12480D0BE8C5 disconnected.
+1798253053: Client auto-860E109A-3C5C-0C16-BCE9-85340001F0C1 disconnected.
+1798253053: Client auto-F6C11EA4-7924-3DDF-907C-C826C1511ED4 disconnected.
+1798253053: Client auto-E4A38849-1ED2-C782-E1BC-9636E1104BB4 disconnected.
+1798253053: Client auto-E76AC206-7DC3-0890-1972-BAFCBA95088B disconnected.
+1798253053: Client auto-B82B8F8D-25DA-3497-F3E3-325F06157B98 disconnected.
+1798253053: Client auto-D5034023-D635-AAB6-7082-97DCFB0A58C8 disconnected.
+1798253053: Client auto-0F365A50-16BE-26B6-FC5F-D6E788B4418C disconnected.
+1798253053: Client auto-112A2BE1-0A6F-3476-899C-743A3693D03F disconnected.
+1798253053: Client auto-DCEC5502-B28A-CE2A-7D8C-A4DE802CCCA2 disconnected.
+1798253053: Client auto-64FF3682-C734-5FF6-D8FC-CBAECC104E45 disconnected.
+1798253053: Client auto-3CA9F9CB-5E36-FDF4-B863-A0E56E1127C8 disconnected.
+1798253053: Client auto-53393918-6849-8683-9B41-344B9E692D06 disconnected.
+1798253053: Client auto-2E1A69AD-1DB0-CC06-45B3-2114CB2DD96C disconnected.
+1798253053: Client auto-5BF25D90-C69D-2FF8-245E-6D34738DA3FB disconnected.
+1798253053: Client auto-54F09F48-D04C-183C-5F3D-FC03ACB23F64 disconnected.
+1798253053: Client auto-C1C88E57-F423-84D1-D3B0-560CB3EFD020 disconnected.
+1798253053: Client auto-53FB5930-227B-4742-A622-24B9630AA946 disconnected.
+1798253053: Client auto-EF50B8F4-8CF7-177D-9189-114E5A17381C disconnected.
+1798253053: Client auto-5CAB8769-D534-60A6-6B77-3E4C42A9CF30 disconnected.
+1798253053: Client auto-A9743A2D-D5C5-6E0F-7C16-D301AACF9DC7 disconnected.
+1798253053: Client auto-53139DF5-DDFD-BD18-1215-355A24C6509E disconnected.
+1798253053: Client auto-CD73163E-003A-55C1-7065-0FE1FC2662E6 disconnected.
+1798253053: Client auto-0CDDE09E-E0AF-560B-73A4-A13917C5E8B5 disconnected.
+1798253053: Client auto-077DA76D-4C9B-7B55-8DB2-4584F0AE4521 disconnected.
+1798253053: Client auto-B378D637-80C4-A434-C615-7C77F9109327 disconnected.
+1798253053: Client auto-32E40A64-EBE9-7520-84D3-DE7FE5AD5EBA disconnected.
+1798253053: Client auto-7C8CD56E-EE79-39BE-4E50-B8A5AA559BE7 disconnected.
+1798253053: Client auto-89C9C0D4-E3B3-965A-77F5-C37E40FC390C disconnected.
+1798253053: Client auto-D24073CD-A619-3D71-2549-F04497578061 disconnected.
+1798253053: Client auto-138191C4-86F9-5D84-E936-BBB8107101D7 disconnected.
+1798253053: Client auto-70F09B22-55E8-D0BD-C88C-F6774424A586 disconnected.
+1798253053: Client auto-A22C2DB6-97A9-FC27-784D-B6DDD205FAA9 disconnected.
+1798253053: Client auto-029E17B7-3D52-F145-52F3-06576D300336 disconnected.
+1798253053: Client auto-79B2D649-3817-3597-E9AF-C06C7D58B8AD disconnected.
+1798253053: Client auto-796080FF-C12B-3E08-BCC1-990271140509 disconnected.
+1798253053: Client auto-D07C8D13-3117-6168-43C1-D4B60F883C14 disconnected.
+1798253053: Client auto-16E31808-CA29-F36E-FE3B-562D3E7367DE disconnected.
+1798253053: Client auto-EE0E4E87-91FB-8B73-BE98-9A2053819BDC disconnected.
+1798253053: Client auto-F5587513-59C1-AB20-9C8F-7E0CEBB41A3A disconnected.
+1798253053: Client auto-4607B01F-A7E5-CC77-2B9D-5DD785617152 disconnected.
+1798253053: Client auto-CC2AEED5-E173-BE95-8ADD-2763025EEA9F disconnected.
+1798253053: Client auto-B018FC95-87AC-EEF7-FC40-1A0A9F737328 disconnected.
+1798253053: Client auto-63444A4A-58F5-C3BD-CB8A-625C77A7EBF0 disconnected.
+1798253053: Client auto-7239E877-5BF0-6F7D-92BA-0462391B0639 disconnected.
+1798253053: Client auto-73B96F7D-38CF-2374-C742-FBB561B2D6AD disconnected.
+1798253053: Client auto-ACE5E2BF-2376-9F6E-AA0B-A7BA0F1FF863 disconnected.
+1798253053: Client auto-528F9E69-5188-DD4C-8927-99457970610C disconnected.
+1798253053: Client auto-AF780D7F-D7D8-B968-5DD0-6DF1E56AF174 disconnected.
+1798253053: Client auto-F2B2CD33-5ACC-09EA-608D-4336BE92B8DB disconnected.
+1798253053: Client auto-15BB478F-D310-55FC-41F5-A572B91A8F9D disconnected.
+1798253053: Client auto-F95790B2-530F-73EC-2F16-8D3EBC75F50C disconnected.
+1798253053: Client auto-89CF3566-89F8-D0F1-E9B5-EE4523319C31 disconnected.
+1798253053: Client auto-0FF95F8C-E45A-EB07-CE3B-E4FC79CE66FD disconnected.
+1798253053: Client auto-7702CAD9-91D8-EF78-62E0-3CCB461130FA disconnected.
+1798253053: Client auto-7C658B88-501F-6D9C-F2D6-690FB748BE49 disconnected.
+1798253053: Client auto-30BD19E8-789F-7466-2A25-46C5FFE6B597 disconnected.
+1798253053: Client auto-FF25EF69-E330-BF73-2969-38FA6106E0D4 disconnected.
+1798253053: Client auto-9569A068-8A88-7D39-BF5A-AD1A79F60A04 disconnected.
+1798253053: Client auto-09F381D6-4582-F067-4274-C7331499EE8E disconnected.
+1798253053: Client auto-1BF76354-0207-C648-AB01-FE3D1DE4A3CA disconnected.
+1798253053: Client auto-BF0588D7-984A-1444-0119-F59CE00B0A57 disconnected.
+1798253053: Client auto-AB676B92-4F2C-6692-49A3-97B44C403624 disconnected.
+1798253053: Client auto-C547D334-F828-A7F8-B5E9-35A00CFDC219 disconnected.
+1798253053: Client auto-CD98A2F0-5433-1D50-9DF9-599453C32042 disconnected.
+1798253053: Client auto-C8574D8A-170B-E03F-76AE-0C943FE67928 disconnected.
+1798253053: Client auto-D071C826-AC65-453A-19BA-9A9D2934D395 disconnected.
+1798253053: Client auto-488539B2-D5B3-59D8-48D3-26C4DABB45CE disconnected.
+1798253053: Client auto-0DC318C2-D18B-257C-CCD1-5EDE3B9FF3D6 disconnected.
+1798253053: Client auto-671DD29F-4E2B-C56D-E738-F05DFDC41EFF disconnected.
+1798253053: Client auto-73DF5404-856C-68C3-FD0E-5CC36356A88D disconnected.
+1798253053: Client auto-B6B9C2FA-1282-1FBF-3D0E-80A5B61BF8DD disconnected.
+1798253053: Client auto-8C54BC65-9FE7-2804-37C3-60F3BC254F26 disconnected.
+1798253053: Client auto-3F9473AC-5BBD-6BA2-3AD2-D30ADA6A2904 disconnected.
+1798253053: Client auto-D42D0D80-6864-F2C0-60D4-CFD2EE4ADD3E disconnected.
+1798253053: Client auto-44B78D1F-4488-30B9-B3FA-33632E1BBEE0 disconnected.
+1798253053: Client auto-E0069151-3F93-F528-25B6-63261DDE29A6 disconnected.
+1798253053: Client auto-6856CD0A-09E6-DB47-50D0-54004A4DA21A disconnected.
+1798253053: Client auto-AA5AD9F3-A607-3AF0-4094-007B9522978E disconnected.
+1798253053: Client auto-D3EEA808-F814-FF33-6A6B-5C3FFD74F5F2 disconnected.
+1798253053: Client auto-2B9FE5EE-FA4E-E17E-8342-8B501B791F8C disconnected.
+1798253053: Client auto-6E354D2B-6866-1539-5E2B-7BE4584AA55D disconnected.
+1798253053: Client auto-C7C138F7-CBB9-F120-5BB7-132DA73DE579 disconnected.
+1798253053: Client auto-86D5FA98-A7C7-F18F-8F8D-B839F82A1E26 disconnected.
+1798253053: Client auto-9A379320-F36F-0C5D-9698-DD7211A4455A disconnected.
+1798253053: Client auto-968477E2-5265-1E1E-2673-24CC1E2672B4 disconnected.
+1798253053: Client auto-50695F26-FCD1-1E68-EC96-B22FC8663DBB disconnected.
+1798253053: Client auto-E861502B-4F3E-F85F-1A9B-D7A8D4232C12 disconnected.
+1798253053: Client auto-EC3724B1-B480-0E20-DCE6-DE6D01167DEF disconnected.
+1798253053: Client auto-E8E5CB01-A2EE-A694-87EA-13084B1FF67B disconnected.
+1798253053: Client auto-B639519B-0E19-E448-2AD6-82614FF24F5E disconnected.
+1798253053: Client auto-BE4F8B5F-2EC5-9C08-AE06-CA56B0D83DC9 disconnected.
+1798253053: Client auto-9A4FAC73-8925-FF91-19B3-6E94D27CC71B disconnected.
+1798253053: Client auto-8A2FD5BE-950E-8560-B428-A8141870069A disconnected.
+1798253053: Client auto-54D1A4ED-C623-2415-1DE0-48FDF3C74B39 disconnected.
+1798253053: Client auto-5D91EBF2-1A18-6A19-C22D-CDB84DBCCFC7 disconnected.
+1798253053: Client auto-5B226A3D-C2FF-12B8-F1B8-DA0C13DE63AA disconnected.
+1798253053: Client auto-7882BA99-29B7-D24B-9DBC-5DBF26524D1A disconnected.
+1798253053: Client auto-9D3CF51A-BA10-B995-156B-816B4A84287E disconnected.
+1798253053: Client auto-D02FD3BB-1F94-1AE4-D932-0856B6BC8A4C disconnected.
+1798253053: Client auto-E6D22FF1-C8EB-DC63-7FB6-5CE1974C8F20 disconnected.
+1798253053: Client auto-9F183C79-0B94-B181-C67A-0C354FC9A128 disconnected.
+1798253053: Client auto-453E47D9-5DD8-C474-8E99-B8F67E2F11D4 disconnected.
+1798253053: Client auto-59E1603E-63A4-1198-5524-9951673978ED disconnected.
+1798253053: Client auto-D4AEC675-DFA6-7247-C496-0DFBB6326144 disconnected.
+1798253053: Client auto-D90FCE21-615F-880E-04B5-670003325055 disconnected.
+1798253053: Client auto-69AF49C4-7CFD-26AD-6ABB-D55305EC2E94 disconnected.
+1798253053: Client auto-DA2E586A-2B85-FFE9-F0A6-741CDCFA3867 disconnected.
+1798253053: Client auto-CA74BB2F-C65A-2B9A-FA83-54CE7ED100C3 disconnected.
+1798253053: Client auto-37B0A9FD-8F1B-1F12-5DD8-94AA81FE6AE7 disconnected.
+1798253053: Client auto-1317AD8D-030E-4A51-92FB-6E22DD8B6CE1 disconnected.
+1798253053: Client auto-76F4CFC0-4F15-8F34-0B2B-6B351CDF14BC disconnected.
+1798253053: Client auto-13BB04F6-B5DE-13E2-5F5C-EBE0C135188B disconnected.
+1798253053: Client auto-7D2BC91E-97B1-BB40-736A-3DDEB9471E5B disconnected.
+1798253053: Client auto-5B783D32-EDC1-D233-4BCC-C03742B8D884 disconnected.
+1798253053: Client auto-B968D032-86E8-1AF3-1814-EBB69D1C88BA disconnected.
+1798253053: Client auto-698D4022-EBE3-BD7A-23CF-A4040EA3A64E disconnected.
+1798253053: Client auto-21A9F688-88DC-97B3-344E-6B2BA090EE09 disconnected.
+1798253053: Client auto-7C5E1392-A51B-E307-68D1-3F26F4B15471 disconnected.
+1798253053: Client auto-A225D14B-05A5-0329-E081-D2342B559C40 disconnected.
+1798253053: Client auto-E6B32E75-2A25-7ABD-9550-61D9060935C6 disconnected.
+1798253053: Client auto-33EFDDFD-7CAC-6A58-AD97-DFED596A6AA9 disconnected.
+1798253053: Client auto-685717A1-CDC8-1AF3-1117-457A28B41D1D disconnected.
+1798253053: Client auto-641D41A8-EE8A-C801-98D6-E1DA5981166C disconnected.
+1798253053: Client auto-A2A696B5-E918-7994-DC91-4932D4D71371 disconnected.
+1798253053: Client auto-781B672C-3547-19BC-3500-9888924C4704 disconnected.
+1798253053: Client auto-3F909673-FE85-3C75-7573-F759A7115776 disconnected.
+1798253053: Client auto-FAE7EA32-2CFF-ECDB-8495-E565E218041F disconnected.
+1798253053: Client auto-F4D65AF3-FCCD-BE52-E7F9-434C4C09D491 disconnected.
+1798253053: Client auto-FA9476AF-FD46-1C31-4568-9904FC86CCDC disconnected.
+1798253053: Client auto-957D1993-3F85-5446-1FA7-3900CF1039B0 disconnected.
+1798253053: Client auto-49F91E68-1762-3CF1-21E8-5A290346E872 disconnected.
+1798253053: Client auto-01BE3E84-830C-69B4-AF46-E1AE76EFFFB2 disconnected.
+1798253054: Client auto-04341C0B-8219-7C47-287C-BB3221C3C539 disconnected.
+1798253054: Client auto-9BA77071-6FD0-C6F3-0F03-6C08C14B9728 disconnected.
+1798253054: Client auto-E5EA029D-2AE5-B869-9C12-DAEA01A4C423 disconnected.
+1798253054: Client auto-92241E13-00E5-861F-0EBF-09ACCFCEDB9A disconnected.
+1798253054: Client auto-23FD6D99-E407-459F-689A-A308129241A8 disconnected.
+1798253054: Client auto-5DAB0545-7F5C-9728-6F79-57AF2DC50954 disconnected.
+1798253054: Client auto-2C92FD0B-4066-E8BC-7886-ACF463C7702C disconnected.
+1798253054: Client auto-20FDE0C0-6D12-A2F0-9FA8-C0D81BECBE11 disconnected.
+1798253054: Client auto-67799A64-508A-55FB-1F02-C760B628A6E5 disconnected.
+1798253054: Client auto-1BA4473D-8EFD-D34E-49F7-B99D6EE96320 disconnected.
+1798253054: Client auto-86598783-DBF0-01F1-0227-F9D07563B702 disconnected.
+1798253054: Client auto-7D356902-1A88-B4F2-E499-0113D4DA887F disconnected.
+1798253054: Client auto-F6AF6095-EAA1-A8BE-C990-0040D081DB4C disconnected.
+1798253054: Client auto-987A3C9B-EEFA-57AA-9A28-80BF95462ED2 disconnected.
+1798253054: Client auto-E96972CF-5596-CEEF-1719-D3B15AC25500 disconnected.
+1798253054: Client auto-4EE55089-4461-A522-48CA-A07870000298 disconnected.
+1798253054: Client auto-1EC825B8-290A-83AD-A6A7-969396E8B968 disconnected.
+1798253054: Client auto-CDD17D19-A45E-7DD5-A665-AC9D87331714 disconnected.
+1798253054: Client auto-AB15E824-5C5D-7A78-4E57-FC6B8DF67170 disconnected.
+1798253054: Client auto-CCFE7959-360D-8201-74F2-2F8663F59BCD disconnected.
+1798253054: Client auto-F2454308-EF45-EB22-7C54-0F1491219CF7 disconnected.
+1798253054: Client auto-2A1AA07F-DF41-2846-3B0E-9433667D82F5 disconnected.
+1798253054: Client auto-559D0404-CD80-C33E-CED9-322F8E795415 disconnected.
+1798253054: Client auto-183F82B8-F4F7-9200-54B0-DF6EA8C9BA08 disconnected.
+1798253054: Client auto-0DF6FD88-43D8-403E-0C48-1446A5A4EF03 disconnected.
+1798253054: Client auto-1D0A4253-F877-09AB-7B23-153BE88A73F5 disconnected.
+1798253054: Client auto-033506C9-1273-AC74-343A-F8957B4B15B4 disconnected.
+1798253054: Client auto-94093188-7F82-CB59-8E4B-8C148EFBD8CC disconnected.
+1798253054: Client auto-0B4DD265-D52F-88AE-069B-33CB7132DDF1 disconnected.
+1798253054: Client auto-5ACEDA0A-6145-542B-2BD8-B67CFB40A7B2 disconnected.
+1798253054: Client auto-6609BC6D-79A3-687B-4F45-1472EEEADCEE disconnected.
+1798253054: Client auto-70B317A4-AF10-02C3-81F2-9558142B024F disconnected.
+1798253054: Client auto-8BBEE1D1-2B69-080F-C749-C010CAFF5194 disconnected.
+1798253054: Client auto-E637E7A4-DDAD-0DA8-CA2B-9E0A1B0BAED0 disconnected.
+1798253054: Client auto-BCC318C3-23A6-9760-CBE2-6AB53B2BCAF4 disconnected.
+1798253054: Client auto-A35BF21F-B4DC-31A6-FFBC-6E40BFA69F01 disconnected.
+1798253054: Client auto-F464E015-CFF9-D487-24E5-51C74F5FA7BF disconnected.
+1798253054: Client auto-BC9D1E4C-5C95-F460-CFA1-4885985C1C10 disconnected.
+1798253054: Client auto-02460452-09C9-6401-A9CB-BADCCF43CC60 disconnected.
+1798253054: Client auto-8B36B4F0-E617-7893-629E-F1472EED19BC disconnected.
+1798253054: Client auto-CDF6B592-5F8F-2673-C32A-9D8890E78E77 disconnected.
+1798253054: Client auto-C79C3EAB-03CA-620E-5921-45DEFDC48AB8 disconnected.
+1798253054: Client auto-BF416B58-1188-F400-80B4-02DF8BBB533F disconnected.
+1798253054: Client auto-EEB57A94-530C-EF02-151B-6432F3814CD9 disconnected.
+1798253054: Client auto-5ECE3122-CB57-E139-FAAA-AC41E4A8EB70 disconnected.
+1798253054: Client auto-DF7B67EA-60F8-BDB4-B291-B938F2F1C358 disconnected.
+1798253054: Client auto-060D4573-618D-8133-6A3C-807CB37F2275 disconnected.
+1798253054: Client auto-5BAAA558-4C76-3333-9A64-9EA7CC2B3905 disconnected.
+1798253054: Client auto-20BD283A-78C8-0381-DB2D-3392A1758DF4 disconnected.
+1798253054: Client auto-607F7CDB-AEE2-91FE-E96C-F67782CEF4EC disconnected.
+1798253054: Client auto-69C2AD0F-9026-D744-49DB-573883BD53CF disconnected.
+1798253054: Client auto-371E8DFC-082D-665D-24B3-7B5E87B22BED disconnected.
+1798253054: Client auto-CFC5BE98-D3AF-C08C-500E-19729302B62A disconnected.
+1798253054: Client auto-DAD7741A-F61B-0FA9-9D46-22C26E231EFC disconnected.
+1798253054: Client auto-2282CB14-D79B-6165-47B5-601099B93298 disconnected.
+1798253054: Client auto-35F54A21-5922-B789-AB48-F661EC4F821C disconnected.
+1798253054: Client auto-FAD3F616-2429-D023-E52A-0E339ACAE929 disconnected.
+1798253054: Client auto-2AEFFFD7-7220-DFE8-1333-90AEE3037340 disconnected.
+1798253054: Client auto-EF10592C-52E6-3729-C461-7466DFFC882C disconnected.
+1798253054: Client auto-B485392F-1BBA-2675-E2B2-19DE37F4440B disconnected.
+1798253054: Client auto-9EEF1474-BEAF-EEA9-4E6E-7F366AA20EE4 disconnected.
+1798253054: Client auto-6D0AF29E-F5DE-25DD-C26F-FBB4EB033E28 disconnected.
+1798253054: Client auto-45E0F8B4-8DD7-3F14-9D08-6688B931CC3C disconnected.
+1798253054: Client auto-21D5552A-C1E1-F75F-6B9B-92A7755C3B0D disconnected.
+1798253054: Client auto-576ECE34-C0EF-9131-F396-B70D6C31A39E disconnected.
+1798253054: Client auto-87952374-3330-9DA3-5F06-BE907D69D618 disconnected.
+1798253054: Client auto-9666CFA0-39A6-02B0-0106-AA4524A13C16 disconnected.
+1798253054: Client auto-4DBBFB25-C443-514C-EB9B-25B03A78F59C disconnected.
+1798253054: Client auto-46DFAAC1-CC44-9ACF-9717-842DE3A81341 disconnected.
+1798253054: Client auto-1E494C30-A64A-15EC-9A39-4B31A891DCA8 disconnected.
+1798253054: Client auto-B8D247EC-BBCB-5321-FA3F-6EFCDCDBF2A4 disconnected.
+1798253054: Client auto-FAD5B167-FCF9-7464-B43C-183E78ABD248 disconnected.
+1798253054: Client auto-06BB4533-42DD-F37D-A6F3-4DE7BE2D42DA disconnected.
+1798253054: Client auto-2F0B6FFB-DA8B-B941-8EC3-03498824557A disconnected.
+1798253054: Client auto-28C6ECE9-E758-A490-701F-94F774C6F6D5 disconnected.
+1798253054: Client auto-793F1F9E-F5FB-AE51-F6BB-F0A47B70AB18 disconnected.
+1798253054: Client auto-0C89AF9F-BC2D-7A64-76B4-77D17D6DA82D disconnected.
+1798253054: Client auto-31715F07-92D1-20D0-125A-DAD9394DD5F0 disconnected.
+1798253054: Client auto-3FB28BFD-52FD-D005-95EA-86091B59E7CF disconnected.
+1798253054: Client auto-623497AD-1410-D2B4-24C3-E9775FAE9960 disconnected.
+1798253054: Client auto-FCB2AC72-80D1-7C66-BF29-9449F8446D4A disconnected.
+1798253054: Client auto-7C287D2D-D151-993C-4F33-AD2BFB9D1818 disconnected.
+1798253054: Client auto-785BF97C-3E35-AF16-8621-6E32611042CC disconnected.
+1798253054: Client auto-DFDE1F6B-E5C2-12F8-5F08-711445B1539A disconnected.
+1798253054: Client auto-0AE2BA88-84B6-E5D6-4FBB-348BE4AA5091 disconnected.
+1798253054: Client auto-7951C08D-8C7C-9A11-6046-ED10AE383A1B disconnected.
+1798253054: Client auto-2E8414B3-6267-3857-619D-CC80B6E10B0F disconnected.
+1798253054: Client auto-59D4F9AF-92E9-D9FD-B803-32FE84D16C55 disconnected.
+1798253054: Client auto-37D7549B-415B-11F7-932E-81D16099D7DC disconnected.
+1798253054: Client auto-60ACD440-D8A5-A4DD-D7FA-4C5180E030F9 disconnected.
+1798253054: Client auto-5DA7915C-1EE1-3872-32DA-A2DF35495317 disconnected.
+1798253054: Client auto-2E770410-AF29-6FF0-8596-29D4AF52B221 disconnected.
+1798253054: Client auto-5078FBBF-6E26-86F2-3DF0-420C8E4F5CEC disconnected.
+1798253054: Client auto-0DD562F4-7034-9BB0-06DA-A64B00F1D26D disconnected.
+1798253054: Client auto-85F90F77-89C2-7C02-17C4-4A699973FC3E disconnected.
+1798253054: Client auto-4B896D1D-EE99-99D8-DB3B-78C12DB92E01 disconnected.
+1798253054: Client auto-2DFC39AC-43E8-A19E-679F-D2349E355707 disconnected.
+1798253054: Client auto-98923CE7-8E56-E8A5-577D-654CBC8145C9 disconnected.
+1798253054: Client auto-5930F9D1-2AD3-B593-7E56-DFD903922C27 disconnected.
+1798253054: Client auto-6BA42260-4A6B-E75E-50E2-9205CDA9FC5D disconnected.
+1798253054: Client auto-D34D4689-81B7-F339-E9CF-61BD63ACB371 disconnected.
+1798253054: Client auto-AEEBEC8B-2B7E-3A6A-B842-0F140FFDF952 disconnected.
+1798253054: Client auto-CF38EFA0-4EEF-C907-ED28-AA3990EB92F8 disconnected.
+1798253054: Client auto-A849AD3F-1629-918D-3F4E-97579DD75BAA disconnected.
+1798253054: Client auto-E0B2B1B0-10C9-63CD-7F29-EF0CD773C556 disconnected.
+1798253054: Client auto-0AF27431-882B-7B07-61A0-A603636F967D disconnected.
+1798253054: Client auto-D5083E80-B04F-05E5-9F7B-A8631586070B disconnected.
+1798253054: Client auto-BC8099B2-9600-533F-5BE8-FD503BF52821 disconnected.
+1798253054: Client auto-22C09A75-B324-C136-A15F-6052C2163237 disconnected.
+1798253054: Client auto-BB6FEC70-3EB0-A0B2-09BA-659A7A4A199D disconnected.
+1798253054: Client auto-9DF10D47-778E-BB6D-2B34-4CE280EBB800 disconnected.
+1798253054: Client auto-8B9AE2C2-812C-DE23-30BA-F709CD106AA7 disconnected.
+1798253054: Client auto-70EDE3DB-2763-D4E1-ACB3-FD9D907824B5 disconnected.
+1798253054: Client auto-C478CF13-784C-C643-634C-40755FF74CFB disconnected.
+1798253054: Client auto-BB3DADFF-E1C8-9F7A-821D-8AA6C5D2065F disconnected.
+1798253054: Client auto-6705AAC2-D98C-DDE8-A370-00BF41A94EEC disconnected.
+1798253054: Client auto-B706BC8B-695F-4176-A8E1-F503DEADF218 disconnected.
+1798253054: Client auto-533BD17C-97F0-C996-B9C6-C5AAC56CBAF0 disconnected.
+1798253054: Client auto-E1EA7764-54AD-0E55-3668-2AE14AAFB52A disconnected.
+1798253054: Client auto-6AB772DE-59D0-6BE7-DD83-1A9A4A14F973 disconnected.
+1798253054: Client auto-8FBD13EA-97E5-A81E-D574-C53E3DEDD746 disconnected.
+1798253054: Client auto-684883B5-0B8B-5AFA-8D31-421C8A8E0B7B disconnected.
+1798253054: Client auto-F3C6929A-DD4D-810E-BBE3-E0873B06EA9A disconnected.
+1798253054: Client auto-DEA5A4AC-AB14-9B9D-CCCC-C7AA06C338E3 disconnected.
+1798253054: Client auto-364F3DE8-8F97-C129-3314-801E205ADFEA disconnected.
+1798253054: Client auto-F5D45C23-381E-9E21-B5C7-FDDA049F0530 disconnected.
+1798253054: Client auto-43B4A204-0B47-6BF5-12D8-8060F878A091 disconnected.
+1798253054: Client auto-BBB56D17-02CE-4CC5-12E4-8BBC61D48F59 disconnected.
+1798253054: Client auto-DFF9A8E9-D8CD-8CEA-72A0-F51FD5F37E44 disconnected.
+1798253054: Client auto-C12B7E8A-EF60-10AB-2C3E-BFBD8AF3B36A disconnected.
+1798253054: Client auto-7833489C-29E7-8BA5-BF9A-0BD0CF768845 disconnected.
+1798253054: Client auto-41DF5024-1017-EEC6-3916-AABF77A9FAF6 disconnected.
+1798253054: Client auto-4480E266-D941-ADC7-4664-8A042BC62F13 disconnected.
+1798253054: New connection from 192.168.56.30:56708 on port 1883.
+1798253054: New client connected from 192.168.56.30:56708 as auto-B8855EEE-6E30-5384-E324-8623C321CC80 (p2, c1, k60).
+1798253054: Client auto-B8855EEE-6E30-5384-E324-8623C321CC80 disconnected.
+1798253055: New connection from 192.168.56.30:56722 on port 1883.
+1798253055: New client connected from 192.168.56.30:56722 as auto-6C411A20-A427-3FF5-5957-0FC91794C53E (p2, c1, k60).
+1798253055: Client auto-6C411A20-A427-3FF5-5957-0FC91794C53E disconnected.
+1798253056: New connection from 192.168.56.30:56732 on port 1883.
+1798253056: New client connected from 192.168.56.30:56732 as auto-B0E0DEB2-0228-0710-833F-58D6C4C04462 (p2, c1, k60).
+1798253056: Client auto-B0E0DEB2-0228-0710-833F-58D6C4C04462 disconnected.
+1798253057: New connection from 192.168.56.30:56742 on port 1883.
+1798253057: New client connected from 192.168.56.30:56742 as auto-DEA73E4B-F766-4E18-1D82-B9089AF212E7 (p2, c1, k60).
+1798253057: Client auto-DEA73E4B-F766-4E18-1D82-B9089AF212E7 disconnected.
+1798253058: New connection from 192.168.56.30:56752 on port 1883.
+1798253058: New client connected from 192.168.56.30:56752 as auto-9CCA27C7-B62F-815B-EC6F-2310B7294FE6 (p2, c1, k60).
+1798253058: Client auto-9CCA27C7-B62F-815B-EC6F-2310B7294FE6 disconnected.
+1798253060: New connection from 192.168.56.30:56756 on port 1883.
+1798253060: New client connected from 192.168.56.30:56756 as auto-6E37C301-5610-DB20-452B-1295DD3565E9 (p2, c1, k60).
+1798253060: Client auto-6E37C301-5610-DB20-452B-1295DD3565E9 disconnected.
+1798253061: New connection from 192.168.56.30:56762 on port 1883.
+1798253061: New client connected from 192.168.56.30:56762 as auto-A257A605-F3E1-53DB-23CD-165026F68032 (p2, c1, k60).
+1798253061: Client auto-A257A605-F3E1-53DB-23CD-165026F68032 disconnected.
+1798253062: New connection from 192.168.56.30:56776 on port 1883.
+1798253062: New client connected from 192.168.56.30:56776 as auto-3756E2AF-C2A0-40F8-9620-6AD1CF73D662 (p2, c1, k60).
+1798253062: Client auto-3756E2AF-C2A0-40F8-9620-6AD1CF73D662 disconnected.
+1798253063: New connection from 192.168.56.30:56790 on port 1883.
+1798253063: New client connected from 192.168.56.30:56790 as auto-36999BC3-C0DF-4277-D522-8D493EAE9AAC (p2, c1, k60).
+1798253063: Client auto-36999BC3-C0DF-4277-D522-8D493EAE9AAC disconnected.
+1798253064: New connection from 192.168.56.30:56792 on port 1883.
+1798253064: New client connected from 192.168.56.30:56792 as auto-1318CCD5-59DA-A8BE-0C67-0A1A996CA2A9 (p2, c1, k60).
+1798253064: Client auto-1318CCD5-59DA-A8BE-0C67-0A1A996CA2A9 disconnected.
+1798253065: New connection from 192.168.56.30:53894 on port 1883.
+1798253065: New client connected from 192.168.56.30:53894 as auto-AE602928-9547-BA6F-8C05-32BBC3BD37FA (p2, c1, k60).
+1798253065: Client auto-AE602928-9547-BA6F-8C05-32BBC3BD37FA disconnected.
+1798253066: New connection from 192.168.56.30:53908 on port 1883.
+1798253066: New client connected from 192.168.56.30:53908 as auto-9A3226D9-64A7-58F8-09E3-018AB4534EF0 (p2, c1, k60).
+1798253066: Client auto-9A3226D9-64A7-58F8-09E3-018AB4534EF0 disconnected.
+1798253067: New connection from 192.168.56.30:53914 on port 1883.
+1798253067: New client connected from 192.168.56.30:53914 as auto-0854AC5D-8082-A001-690B-397AEBD5E0EE (p2, c1, k60).
+1798253067: Client auto-0854AC5D-8082-A001-690B-397AEBD5E0EE disconnected.
+1798253068: New connection from 192.168.56.30:53930 on port 1883.
+1798253068: New client connected from 192.168.56.30:53930 as auto-BB7EF9E3-1ED5-834A-41E6-BB800DCFE4DC (p2, c1, k60).
+1798253068: Client auto-BB7EF9E3-1ED5-834A-41E6-BB800DCFE4DC disconnected.
+1798253069: New connection from 192.168.56.30:53944 on port 1883.
+1798253069: New client connected from 192.168.56.30:53944 as auto-75DD73F5-8F72-7AE3-4224-DB8965EC2E3A (p2, c1, k60).
+1798253069: Client auto-75DD73F5-8F72-7AE3-4224-DB8965EC2E3A disconnected.
+1798253070: New connection from 192.168.56.30:53958 on port 1883.
+1798253070: New client connected from 192.168.56.30:53958 as auto-C281C964-C141-7BCF-787B-59E69CB8A513 (p2, c1, k60).
+1798253070: Client auto-C281C964-C141-7BCF-787B-59E69CB8A513 disconnected.
+1798253071: New connection from 192.168.56.30:53970 on port 1883.
+1798253071: New client connected from 192.168.56.30:53970 as auto-956E4AC1-4E5B-CC82-C293-80E6DF162CA1 (p2, c1, k60).
+1798253071: Client auto-956E4AC1-4E5B-CC82-C293-80E6DF162CA1 disconnected.
+1798253072: New connection from 192.168.56.30:53984 on port 1883.
+1798253072: New client connected from 192.168.56.30:53984 as auto-C5BDFE62-DC16-7EF4-B42D-4C56386F6279 (p2, c1, k60).
+1798253072: Client auto-C5BDFE62-DC16-7EF4-B42D-4C56386F6279 disconnected.
+1798253073: New connection from 192.168.56.30:54000 on port 1883.
+1798253073: New client connected from 192.168.56.30:54000 as auto-9B684644-8EAB-2544-D96F-71B1384EEC92 (p2, c1, k60).
+1798253073: Client auto-9B684644-8EAB-2544-D96F-71B1384EEC92 disconnected.
+1798253074: New connection from 192.168.56.30:39840 on port 1883.
+1798253074: New client connected from 192.168.56.30:39840 as auto-8470F5F9-A4D9-3995-AFCF-6795BAF1EBCF (p2, c1, k60).
+1798253074: Client auto-8470F5F9-A4D9-3995-AFCF-6795BAF1EBCF disconnected.
+1798253075: New connection from 192.168.56.30:39846 on port 1883.
+1798253075: New client connected from 192.168.56.30:39846 as auto-FD037C29-3FE1-2FC6-C0B9-71A072849BB7 (p2, c1, k60).
+1798253075: Client auto-FD037C29-3FE1-2FC6-C0B9-71A072849BB7 disconnected.
+1798253076: New connection from 192.168.56.30:39852 on port 1883.
+1798253076: New client connected from 192.168.56.30:39852 as auto-57D4862A-77E9-8D03-7893-0EF4988F4A01 (p2, c1, k60).
+1798253077: Client auto-57D4862A-77E9-8D03-7893-0EF4988F4A01 disconnected.
+1798253078: New connection from 192.168.56.30:39862 on port 1883.
+1798253078: New client connected from 192.168.56.30:39862 as auto-B6EDF17C-F454-8550-1A12-A017A0F86FBE (p2, c1, k60).
+1798253078: Client auto-B6EDF17C-F454-8550-1A12-A017A0F86FBE disconnected.
+1798253079: New connection from 192.168.56.30:39868 on port 1883.
+1798253079: New client connected from 192.168.56.30:39868 as auto-0A332890-5A08-F95F-B1D1-93EC73178B3C (p2, c1, k60).
+1798253079: Client auto-0A332890-5A08-F95F-B1D1-93EC73178B3C disconnected.
+1798253080: New connection from 192.168.56.30:39878 on port 1883.
+1798253080: New client connected from 192.168.56.30:39878 as auto-34FF38EB-BF98-976B-8985-0A31E8A4C83F (p2, c1, k60).
+1798253080: Client auto-34FF38EB-BF98-976B-8985-0A31E8A4C83F disconnected.
+1798253081: New connection from 192.168.56.30:39888 on port 1883.
+1798253081: New client connected from 192.168.56.30:39888 as auto-2C041351-D4DD-6D7B-F077-C236A23D032D (p2, c1, k60).
+1798253081: Client auto-2C041351-D4DD-6D7B-F077-C236A23D032D disconnected.
+1798253082: New connection from 192.168.56.30:39904 on port 1883.
+1798253082: New client connected from 192.168.56.30:39904 as auto-A8652518-5F76-1207-8597-4369301C7B01 (p2, c1, k60).
+1798253082: Client auto-A8652518-5F76-1207-8597-4369301C7B01 disconnected.
+1798253083: New connection from 192.168.56.30:39920 on port 1883.
+1798253083: New client connected from 192.168.56.30:39920 as auto-170FFE17-34C3-F75D-F649-BFE8CFD6BED8 (p2, c1, k60).
+1798253083: Client auto-170FFE17-34C3-F75D-F649-BFE8CFD6BED8 disconnected.
+1798253084: New connection from 192.168.56.30:34166 on port 1883.
+1798253084: New client connected from 192.168.56.30:34166 as auto-F1B714C0-2789-92CA-DE7A-4B206F3C913E (p2, c1, k60).
+1798253084: Client auto-F1B714C0-2789-92CA-DE7A-4B206F3C913E disconnected.
+1798253085: New connection from 192.168.56.30:34176 on port 1883.
+1798253085: New client connected from 192.168.56.30:34176 as auto-4C2C67EB-2517-E514-5557-A16D60E246D6 (p2, c1, k60).
+1798253085: Client auto-4C2C67EB-2517-E514-5557-A16D60E246D6 disconnected.
+1798253086: New connection from 192.168.56.30:34186 on port 1883.
+1798253086: New client connected from 192.168.56.30:34186 as auto-E1F19D06-0D45-90CB-93CA-2E33000E95E2 (p2, c1, k60).
+1798253086: Client auto-E1F19D06-0D45-90CB-93CA-2E33000E95E2 disconnected.
+1798253087: New connection from 192.168.56.30:34194 on port 1883.
+1798253087: New client connected from 192.168.56.30:34194 as auto-AC65C455-E2E9-87B4-55BA-3F6A69297327 (p2, c1, k60).
+1798253087: Client auto-AC65C455-E2E9-87B4-55BA-3F6A69297327 disconnected.
+1798253088: New connection from 192.168.56.30:34202 on port 1883.
+1798253088: New client connected from 192.168.56.30:34202 as auto-4DA3C947-4A64-6754-1275-C2261DDD0C73 (p2, c1, k60).
+1798253088: Client auto-4DA3C947-4A64-6754-1275-C2261DDD0C73 disconnected.
+1798253089: New connection from 192.168.56.30:34214 on port 1883.
+1798253089: New client connected from 192.168.56.30:34214 as auto-C1956C6D-CB56-563B-788A-973E68AA5E40 (p2, c1, k60).
+1798253089: Client auto-C1956C6D-CB56-563B-788A-973E68AA5E40 disconnected.
+1798253090: New connection from 192.168.56.30:34228 on port 1883.
+1798253090: New client connected from 192.168.56.30:34228 as auto-C9CD9EB7-EC58-2C8C-C84C-63189406055D (p2, c1, k60).
+1798253090: Client auto-C9CD9EB7-EC58-2C8C-C84C-63189406055D disconnected.
+1798253091: New connection from 192.168.56.30:34242 on port 1883.
+1798253091: New client connected from 192.168.56.30:34242 as auto-7A9CCBD7-39FA-E18A-E5B0-377C3CF1545C (p2, c1, k60).
+1798253091: Client auto-7A9CCBD7-39FA-E18A-E5B0-377C3CF1545C disconnected.
+1798253093: New connection from 192.168.56.30:34254 on port 1883.
+1798253093: New client connected from 192.168.56.30:34254 as auto-E9301F33-9B10-2015-D971-7BBF02A794C0 (p2, c1, k60).
+1798253093: Client auto-E9301F33-9B10-2015-D971-7BBF02A794C0 disconnected.
+1798253094: New connection from 192.168.56.30:34270 on port 1883.
+1798253094: New client connected from 192.168.56.30:34270 as auto-EBCA7711-432C-0A76-A488-38709D4842EA (p2, c1, k60).
+1798253094: Client auto-EBCA7711-432C-0A76-A488-38709D4842EA disconnected.
+1798253095: New connection from 192.168.56.30:40772 on port 1883.
+1798253095: New client connected from 192.168.56.30:40772 as auto-2B381431-F814-ADCE-4828-7629D7615C28 (p2, c1, k60).
+1798253095: Client auto-2B381431-F814-ADCE-4828-7629D7615C28 disconnected.
+1798253096: New connection from 192.168.56.30:40776 on port 1883.
+1798253096: New client connected from 192.168.56.30:40776 as auto-AE99C6C6-67C0-D0FA-04FA-24606E53E592 (p2, c1, k60).
+1798253096: Client auto-AE99C6C6-67C0-D0FA-04FA-24606E53E592 disconnected.
+1798253097: New connection from 192.168.56.30:40780 on port 1883.
+1798253097: New client connected from 192.168.56.30:40780 as auto-22605E82-7540-F5CA-F234-A80AD1E0A27C (p2, c1, k60).
+1798253097: Client auto-22605E82-7540-F5CA-F234-A80AD1E0A27C disconnected.
+1798253098: New connection from 192.168.56.30:40782 on port 1883.
+1798253098: New client connected from 192.168.56.30:40782 as auto-F1920865-D254-0316-CAE4-EBFDB387D7C6 (p2, c1, k60).
+1798253098: Client auto-F1920865-D254-0316-CAE4-EBFDB387D7C6 disconnected.
+1798253099: New connection from 192.168.56.30:40784 on port 1883.
+1798253099: New client connected from 192.168.56.30:40784 as auto-29D9DDC8-E392-5EAD-94FA-4FC3968B3212 (p2, c1, k60).
+1798253099: Client auto-29D9DDC8-E392-5EAD-94FA-4FC3968B3212 disconnected.
+1798253100: New connection from 192.168.56.30:40796 on port 1883.
+1798253100: New client connected from 192.168.56.30:40796 as auto-5E234778-C7DD-5AF5-725C-F995BF644001 (p2, c1, k60).
+1798253100: Client auto-5E234778-C7DD-5AF5-725C-F995BF644001 disconnected.
+1798253101: New connection from 192.168.56.30:40810 on port 1883.
+1798253101: New client connected from 192.168.56.30:40810 as auto-86EA66F4-EAC0-2EC3-CA1B-F29D48AEC594 (p2, c1, k60).
+1798253101: Client auto-86EA66F4-EAC0-2EC3-CA1B-F29D48AEC594 disconnected.
+1798253102: New connection from 192.168.56.30:40816 on port 1883.
+1798253102: New client connected from 192.168.56.30:40816 as auto-E2C31213-11C2-4E4F-AA1D-CE715A3D669B (p2, c1, k60).
+1798253102: Client auto-E2C31213-11C2-4E4F-AA1D-CE715A3D669B disconnected.
+1798253103: New connection from 192.168.56.30:40822 on port 1883.
+1798253103: New client connected from 192.168.56.30:40822 as auto-A7E6E3D4-88C2-AF92-713E-60249854E286 (p2, c1, k60).
+1798253103: Client auto-A7E6E3D4-88C2-AF92-713E-60249854E286 disconnected.
+1798253104: New connection from 192.168.56.30:35432 on port 1883.
+1798253104: New client connected from 192.168.56.30:35432 as auto-A6D32BDC-962C-823F-3FF0-F5F80EB6F5FC (p2, c1, k60).
+1798253104: Client auto-A6D32BDC-962C-823F-3FF0-F5F80EB6F5FC disconnected.
+1798253105: New connection from 192.168.56.30:35436 on port 1883.
+1798253105: New client connected from 192.168.56.30:35436 as auto-109F13F7-CAB8-832F-F01E-2EED200AFA6B (p2, c1, k60).
+1798253105: Client auto-109F13F7-CAB8-832F-F01E-2EED200AFA6B disconnected.
+1798253106: New connection from 192.168.56.30:35438 on port 1883.
+1798253106: New client connected from 192.168.56.30:35438 as auto-C98A949A-2D63-FBD0-A5A1-EDDCCCF3431C (p2, c1, k60).
+1798253106: Client auto-C98A949A-2D63-FBD0-A5A1-EDDCCCF3431C disconnected.
+1798253107: New connection from 192.168.56.30:35452 on port 1883.
+1798253107: New client connected from 192.168.56.30:35452 as auto-39AEA4DE-0027-CE9A-0C74-232078F06A21 (p2, c1, k60).
+1798253107: Client auto-39AEA4DE-0027-CE9A-0C74-232078F06A21 disconnected.
+1798253108: New connection from 192.168.56.30:35466 on port 1883.
+1798253108: New client connected from 192.168.56.30:35466 as auto-CE63221D-9530-AD78-7A03-69DA239F53CC (p2, c1, k60).
+1798253108: Client auto-CE63221D-9530-AD78-7A03-69DA239F53CC disconnected.
+1798253361: mosquitto version 2.0.11 terminating
+1798253361: Saving in-memory database to /var/lib/mosquitto//mosquitto.db.
+1798253361: mosquitto version 2.0.11 starting
+1798253361: Config loaded from /etc/mosquitto/mosquitto.conf.
+1798253361: Opening ipv4 listen socket on port 8883.
+1798253361: mosquitto version 2.0.11 running
